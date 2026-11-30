@@ -3,6 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="大学航线：从个人课程与经历出发，探索升学、就业、选校与实践机会，记录行动并对照时间安排。">
+<meta name="theme-color" content="#17392e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317392e'/%3E%3Ccircle cx='32' cy='32' r='23' fill='none' stroke='%23cfdfc7'/%3E%3Cpath d='M32 10L38 29 32 54 26 35Z' fill='%23e9efdc'/%3E%3Cpath d='M10 32L29 26 54 32 35 38Z' fill='%237c9e83'/%3E%3C/svg%3E">
 <title>Course Compass 大学航线 · 航线驾驶舱</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -984,9 +987,598 @@ mark{background:var(--ambersoft);color:var(--amber);border-radius:3px;padding:0 
 @media(max-width:520px){
   .cc-ws-stepper{grid-template-columns:1fr}
 }
+
+/* Home presentation: calm paper, one primary action, four stable routes. */
+:root{--bg:#f4f1ea;--paper:#fcfaf5;--line:#deddd3;--sans:'Manrope','Microsoft YaHei',sans-serif}
+body{background-image:none}
+body::after{opacity:.16}
+.heading-1{font:600 60px/1 var(--sans);letter-spacing:-.045em;text-wrap:balance}
+.heading-5{font:600 24px/32px var(--sans);margin:0}
+.title-3{font:500 16px/24px var(--sans)}
+.body-3{font:400 16px/24px var(--sans)}
+.body-6{font:400 14px/20px var(--sans)}
+.button-md{font:600 16px/24px var(--sans)}
+.button-sm{font:600 14px/20px var(--sans)}
+.caption-3{font:600 12px/16px var(--sans)}
+.caption-4{font:500 12px/16px var(--sans);color:var(--muted)}
+.home-intro{padding:48px 24px 32px;text-align:center}
+.home-intro .kicker{letter-spacing:.16em;margin-bottom:24px}
+.home-intro h1{max-width:680px;margin:0 auto 24px;color:var(--ink)}
+.home-sub{max-width:680px;margin:0 auto;color:var(--muted)}
+.home-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:16px;margin:24px 0 16px}
+.home-actions .btn{padding:8px 12px;min-height:48px;border-radius:9999px;box-shadow:none}
+.home-text-button{border:0;background:transparent;color:var(--ink);padding:8px 12px;border-radius:9999px}
+.home-text-button:hover{background:var(--soft)}
+.home-profile{max-width:680px;margin:32px auto 0;padding:16px 24px;background:var(--paper);border:1px solid var(--line);border-radius:16px;display:flex;align-items:center;justify-content:space-between;gap:16px;text-align:left}
+.home-profile strong{display:block;margin-top:4px}
+.home-next{display:flex;justify-content:space-between;gap:24px;align-items:center;padding:24px;background:var(--soft);border:1px solid var(--line);border-radius:16px;margin-bottom:32px}
+.home-next h2{margin:8px 0}.home-next p{margin:0}
+.home-section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin:0 0 24px}
+.home-section-head h2{margin-top:8px}
+.home-routes{margin:16px 0 48px}
+.home-route-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;perspective:1200px}
+.route-card{display:flex;flex-direction:column;min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 8px 24px -16px #1c2f2826}
+.route-top{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:24px}
+.route-status{font:500 12px/16px var(--sans);color:var(--route-color)}
+.route-status::before{content:'';display:inline-block;width:4px;height:4px;background:currentColor;border-radius:50%;margin-right:4px}
+.route-card h2{margin:0 0 8px}.route-card p{color:var(--muted);margin-bottom:16px}
+.route-deadline{display:flex;align-items:baseline;gap:8px;margin-top:auto;margin-bottom:8px;flex-wrap:wrap}
+.route-deadline strong{font:500 36px/40px var(--sans);letter-spacing:-.04em}.route-deadline span{font:400 12px/16px var(--sans);color:var(--muted)}
+.route-link{display:flex;justify-content:space-between;align-items:center;width:100%;background:transparent;border:0;border-radius:8px;padding:8px 0;color:var(--ink);text-align:left;margin-top:8px}
+.route-link:hover{color:var(--accent)}.home-route-note{margin-top:16px}
+@media(max-width:1100px){.home-route-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.route-card{padding:24px}.home-intro .heading-1{font-size:48px;line-height:1}}
+@media(max-width:600px){.home-intro{padding:32px 0 24px}.home-intro .heading-1{font-size:36px;line-height:40px}.home-actions{gap:8px}.home-profile,.home-next{align-items:flex-start;flex-direction:column;padding:16px}.home-section-head{align-items:flex-start;flex-direction:column}.home-route-grid{gap:8px}.route-card{padding:16px}.route-top{flex-wrap:wrap;margin-bottom:16px}.route-card .body-6{min-height:40px}.route-deadline strong{font-size:30px;line-height:36px}.home-break{display:none}}
+
+
+/* Direction exploration keeps context while revealing a focused summary. */
+.atlas-view-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:24px 0 16px}
+.atlas-view-tools .fchip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.atlas-view-tools>span{margin-left:auto}
+.cc-atlas{background:var(--paper);border-color:var(--line);padding:32px}
+.cc-atlas-map{margin:24px 0}.cc-atlas-map line{stroke:var(--line)}
+.cc-atlas-center{background:var(--ink);padding:16px;border-radius:16px}
+.cc-atlas-star{padding:16px;background:var(--paper);border-color:var(--line);box-shadow:0 8px 24px -16px #1c2f2833}
+.cc-atlas-star small{margin-top:4px}.cc-atlas-star small:first-of-type{white-space:normal}
+.cc-atlas-star.is-focused{border-color:var(--accent);box-shadow:0 0 0 2px #1f6a5222}
+.cc-atlas-map.has-focus .cc-atlas-star:not(.is-focused){opacity:.65}
+.cc-atlas-map.atlas-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;height:auto;min-height:0}
+.cc-atlas-map.atlas-list svg,.cc-atlas-map.atlas-list .cc-atlas-center{display:none}
+.cc-atlas-map.atlas-list .cc-atlas-star{position:static;transform:none;width:100%;min-height:96px}
+.atlas-focus-panel{padding:24px;background:var(--soft);border:1px solid var(--line);border-radius:16px;margin-bottom:24px}
+.atlas-focus-heading{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:16px}
+.atlas-focus-heading h3{margin-top:8px}.atlas-focus-panel p{max-width:680px}
+.atlas-family-tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+.atlas-family-tags span{padding:4px 8px;background:var(--paper);border:1px solid var(--line);border-radius:8px}
+@media(max-width:740px){.cc-atlas{padding:16px}.atlas-view-tools>span{margin-left:0;width:100%}.cc-atlas-map.atlas-list{grid-template-columns:1fr}.atlas-focus-panel{padding:16px}.cc-atlas-map .cc-atlas-star{position:static;transform:none;width:100%;min-height:64px}.cc-atlas-map .cc-atlas-center{position:static;transform:none;width:100%}}
+
+
+/* Small, deliberate motion; controls and reading positions stay stable. */
+#sidebar{background:#17392e}
+.route-card,.route-link,.home-text-button,.home-actions .btn,.cc-atlas-star,.atlas-view-tools .fchip{transition:transform 500ms cubic-bezier(.22,1,.36,1),opacity 300ms cubic-bezier(.22,1,.36,1),background-color 300ms cubic-bezier(.22,1,.36,1),border-color 300ms cubic-bezier(.22,1,.36,1)}
+@media(hover:hover) and (pointer:fine){
+  .route-card:hover,.route-card:focus-within{transform:translateY(-4px) rotateX(1deg);border-color:var(--route-color)}
+  .cc-atlas-map:not(.atlas-list) .cc-atlas-star:hover{transform:translate(-50%,-50%) translateY(-4px)}
+  .cc-atlas-map.atlas-list .cc-atlas-star:hover{transform:translateY(-4px)}
+}
+.route-link:active,.home-text-button:active,.home-actions .btn:active{transform:scale(.98)}
+.atlas-focus-panel{animation:atlas-reveal 500ms cubic-bezier(.22,1,.36,1) both}
+@keyframes atlas-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.home-intro h1,.home-section-head h2,.route-card h2{font-style:normal}
+.home-sub,.route-card p,.atlas-focus-panel p{text-wrap:pretty}
+@media(max-width:740px) and (hover:hover) and (pointer:fine){.cc-atlas-map:not(.atlas-list) .cc-atlas-star:hover{transform:translateY(-4px)}}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .route-card:hover,.route-card:focus-within,.cc-atlas-map.atlas-list .cc-atlas-star:hover{transform:none}
+  .cc-atlas-map:not(.atlas-list) .cc-atlas-star:hover{transform:translate(-50%,-50%)}
+}
+@media(max-width:740px) and (prefers-reduced-motion:reduce){.cc-atlas-map:not(.atlas-list) .cc-atlas-star:hover{transform:none}}
+
+
+/* A living chart: paper typography above a sea-glass illustrated world. */
+.voyage-scene{position:relative;isolation:isolate;min-height:760px;margin:-8px -8px 40px;overflow:hidden;border:1px solid #cfdacf;border-radius:24px;background:#e4ece4;color:#243f35}
+.voyage-world{position:absolute;inset:0;transform:translate(var(--camera-x),var(--camera-y)) scale(var(--camera-zoom));transform-origin:50% 55%;transition:transform 1000ms cubic-bezier(.22,1,.36,1);will-change:transform}
+.voyage-water{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.voyage-wave-layer{animation:voyage-water-drift 18s cubic-bezier(.37,0,.63,1) infinite alternate}
+@keyframes voyage-water-drift{from{transform:translate(-8px,0)}to{transform:translate(14px,8px)}}
+.voyage-copy{position:relative;z-index:3;pointer-events:none;padding:40px;max-width:680px}
+.voyage-copy>*{pointer-events:auto}
+.voyage-eyebrow{font:600 12px/16px var(--sans);letter-spacing:.14em;color:#5b796b;margin-bottom:24px}
+.voyage-copy h1{font-size:48px;line-height:1.12;letter-spacing:-.045em;margin:0 0 16px;color:#254237;font-weight:600}
+.voyage-copy h1 span{color:#6c8c76}
+.voyage-copy p{color:#637c6e;margin-bottom:24px;line-height:24px}
+.voyage-copy .btn{padding:8px 16px;border-radius:9999px;min-height:40px;box-shadow:none;background:#264f3e;border-color:#264f3e}
+.voyage-copy-note{display:block;margin-top:12px;color:#657d6b}
+.voyage-compass{position:absolute;z-index:2;top:32px;right:32px;width:80px;height:96px;color:#728d79;text-align:center;font:500 12px/16px var(--sans);pointer-events:none}
+.voyage-compass svg{width:80px;height:80px}
+.voyage-route{fill:none;stroke:#7c9e8e;stroke-width:1.2;stroke-dasharray:3 8;opacity:.4;transition:opacity 500ms cubic-bezier(.22,1,.36,1)}
+.voyage-route.is-selected{stroke:#345e4e;stroke-width:2;opacity:.9}
+.voyage-route.mobile-route{display:none}
+.voyage-island{position:absolute;left:var(--island-x);top:var(--island-y);width:224px;height:224px;margin:-112px 0 0 -112px;padding:0;border:0;background:none;color:#294b3c;text-align:center;border-radius:24px;z-index:2;transition:opacity 500ms cubic-bezier(.22,1,.36,1)}
+.voyage-island-art{display:block;width:100%;height:168px;transition:transform 600ms cubic-bezier(.22,1,.36,1)}
+.voyage-island-art svg{width:100%;height:100%;overflow:visible}
+.voyage-port-name{display:flex;flex-direction:column;align-items:center;gap:4px;margin-top:-16px;position:relative}
+.voyage-port-name small{font:500 10px/16px var(--sans);letter-spacing:.08em;color:#637d6e}
+.voyage-port-name strong{font:600 20px/28px var(--sans)}
+.voyage-port-name strong span{font-size:14px;opacity:0;display:inline-block;width:0;transition:opacity 300ms cubic-bezier(.22,1,.36,1)}
+.voyage-port-name>span{font:400 12px/16px var(--sans);color:#718674}
+.voyage-island:hover .voyage-island-art,.voyage-island:focus-visible .voyage-island-art,.voyage-island.is-selected .voyage-island-art{transform:translateY(-8px)}
+.voyage-island:hover strong span,.voyage-island.is-selected strong span{opacity:1}
+.voyage-island:focus-visible{outline:2px solid #416c58;outline-offset:0}
+.voyage-island:active .voyage-island-art{transform:translateY(-4px)}
+.voyage-boat{position:absolute;left:51%;top:52.5%;width:128px;height:144px;margin:-72px 0 0 -64px;z-index:2;pointer-events:none;animation:voyage-sail 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+.voyage-boat-art{position:absolute;inset:0;width:100%;height:100%;animation:voyage-rock 5s cubic-bezier(.37,0,.63,1) infinite alternate;transform-origin:50% 70%}
+.voyage-wake{position:absolute;width:160px;height:180px;left:-16px;top:8px;animation:voyage-wake 4s cubic-bezier(.37,0,.63,1) infinite alternate}
+.voyage-boat-label{position:absolute;left:50%;top:124px;transform:translateX(-50%);white-space:nowrap;font:500 12px/16px var(--sans);color:#567565;background:#f6f5e6cc;padding:4px 12px;border-radius:9999px}
+@keyframes voyage-sail{from{transform:translate(-12px,8px)}to{transform:translate(12px,-8px)}}
+@keyframes voyage-rock{from{transform:rotate(-3deg) translateY(2px)}to{transform:rotate(3deg) translateY(-2px)}}
+@keyframes voyage-wake{from{opacity:.35;transform:scale(.92)}to{opacity:.85;transform:scale(1.04)}}
+.voyage-seabirds{animation:voyage-birds 16s cubic-bezier(.37,0,.63,1) infinite alternate}
+@keyframes voyage-birds{from{transform:translate(0,0)}to{transform:translate(32px,-12px)}}
+.voyage-sea-name{position:absolute;top:69%;left:35%;font:500 10px/16px var(--sans);letter-spacing:.26em;color:#6f9281;opacity:.6;transform:rotate(-10deg);pointer-events:none}
+.voyage-scene-footer{position:absolute;bottom:24px;left:32px;right:32px;display:flex;align-items:center;justify-content:space-between;gap:16px;z-index:4;color:#5c7767;font:500 12px/16px var(--sans)}
+.voyage-scene-footer i{display:inline-block;width:4px;height:4px;border-radius:50%;background:#4b7b5c;margin-right:8px}
+.voyage-scene-footer b{font-weight:400;margin:0 8px;color:#9eafa0}
+.voyage-scene-footer button{border:1px solid #aabeac;background:#ecf0e5;padding:8px 12px;border-radius:9999px;font:500 12px/16px var(--sans);white-space:nowrap;color:#416450}
+.voyage-detail{position:absolute;z-index:5;right:24px;bottom:88px;width:320px;max-width:calc(100% - 48px);padding:24px;border:1px solid #c7d2bf;background:#fbfaf1;border-radius:16px;box-shadow:0 16px 40px -24px #22423166;animation:atlas-reveal 500ms cubic-bezier(.22,1,.36,1)}
+.voyage-detail-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:16px}
+.voyage-close{width:32px;height:32px;flex-shrink:0;border:1px solid var(--line);border-radius:50%;background:transparent;font:400 20px/28px var(--sans)}
+.voyage-detail h2{margin-bottom:16px}.voyage-detail p{color:#657866;margin-bottom:16px;text-wrap:pretty}
+.voyage-detail .btn{margin-bottom:16px}.voyage-detail>span{display:block}
+.voyage-scene.has-destination .voyage-island:not(.is-selected){opacity:.4}
+@media(min-width:1500px){.voyage-scene{min-height:800px}.voyage-island{width:256px;height:240px;margin-left:-128px}.voyage-island-art{height:184px}}
+@media(max-width:1100px) and (min-width:741px){.voyage-copy{padding:32px}.voyage-copy h1{font-size:36px;line-height:40px}.voyage-island{width:192px;margin-left:-96px}.voyage-compass{right:24px}.voyage-detail{width:288px;padding:24px}}
+@media(max-width:740px){
+ .voyage-scene{min-height:760px;margin:-8px -8px 32px;border-radius:16px}
+ .voyage-copy{padding:24px;max-width:100%}.voyage-eyebrow{font-size:10px;margin-bottom:16px;letter-spacing:.1em}
+ .voyage-copy h1{font-size:30px;line-height:36px;margin-bottom:12px;letter-spacing:-.03em}.voyage-copy p{font-size:12px;line-height:20px;margin-bottom:16px}
+ .voyage-copy-note{font-size:10px;line-height:16px;margin-top:8px}.voyage-copy .btn{font-size:12px;min-height:40px}
+ .voyage-compass{top:24px;right:16px;width:48px;height:64px}.voyage-compass svg{width:48px;height:48px}.voyage-compass span{font-size:10px}
+ .voyage-world{height:760px;transform:translate(var(--camera-mx),var(--camera-my)) scale(var(--camera-zoom))}
+ .voyage-island{left:var(--island-mx);top:var(--island-my);width:160px;height:176px;margin:-88px 0 0 -80px}
+ .voyage-island-art{height:128px}.voyage-port-name{margin-top:-12px}.voyage-port-name small{font-size:8px;letter-spacing:.03em}.voyage-port-name strong{font-size:18px;line-height:24px}.voyage-port-name>span{font-size:10px;line-height:16px}
+ .voyage-route{display:none}.voyage-route.mobile-route{display:block}
+ .voyage-boat{left:50%;top:60%;width:96px;height:112px;margin:-56px 0 0 -48px}.voyage-wake{width:120px;height:144px;left:-12px}.voyage-boat-label{top:96px;font-size:10px}
+ .voyage-sea-name{display:none}
+ .voyage-scene-footer{left:16px;right:16px;bottom:16px;gap:8px;font-size:10px}.voyage-scene-footer b{margin:0 4px}.voyage-scene-footer button{font-size:10px;padding:8px}
+ .voyage-detail{position:relative;width:auto;max-width:none;right:auto;bottom:auto;margin:464px 16px 72px;padding:24px}
+ .voyage-scene.has-destination{min-height:760px}.voyage-scene.has-destination .voyage-world{transform:translate(var(--camera-mx),-8%) scale(1.04)}
+ .voyage-scene.has-destination .voyage-sea-name{display:none}
+}
+@media(prefers-reduced-motion:reduce){.voyage-scene *, .voyage-scene *::before,.voyage-scene *::after{animation:none!important;transition:none!important}.voyage-island:hover .voyage-island-art,.voyage-island:focus-visible .voyage-island-art,.voyage-island.is-selected .voyage-island-art{transform:none}}
+
+
+/* The home is one continuous chart; reading feeds live in the intel module. */
+.voyage-footer-actions{display:flex;align-items:center;gap:16px}
+.voyage-scene-footer .voyage-intel-link{background:transparent;border-color:transparent;padding:8px 0;border-radius:8px}
+.voyage-scene-footer .voyage-intel-link:hover{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+#weekly-exp-digest{margin-bottom:32px}
+@media(max-width:740px){.voyage-footer-context{display:none}.voyage-footer-actions{gap:12px}}
+
+
+/* Real preparation and checked actions, revealed inside the chart. */
+.voyage-scene,.voyage-world{overflow:clip}
+.voyage-vessel-position{position:absolute;inset:0;transform:translate(var(--boat-x),var(--boat-y));transition:transform 1200ms cubic-bezier(.22,1,.36,1);pointer-events:none;z-index:2}
+.voyage-vessel-position .voyage-boat{left:0;top:0}
+.voyage-boat-label{pointer-events:auto;border:1px solid #c6d4bd;cursor:pointer;box-shadow:0 4px 16px -8px #264c3a33}
+.voyage-boat-label:hover{background:#fbfaf1;color:#274f3e}
+.voyage-log-toggle{position:absolute;top:136px;right:32px;z-index:4;text-align:right;background:#eef1e5b3;border:1px solid #c5d3c0;border-radius:16px;padding:12px 16px;color:#375c49}
+.voyage-log-toggle span{display:block;font:600 14px/20px var(--sans)}
+.voyage-log-toggle small{display:block;font:400 12px/16px var(--sans);color:#6e846e;margin-top:4px}
+.voyage-log-toggle:hover{background:#f7f7ed}
+.voyage-follow-dot{display:inline-block;background:#51785c;width:4px;height:4px;border-radius:50%;margin-right:4px;vertical-align:middle}
+.voyage-action-trail{fill:#567e65;stroke:#63896d;stroke-width:2}
+.voyage-action-trail path{fill:none;stroke-linecap:round;stroke-dasharray:2 6}
+.voyage-action-trail circle{stroke:#edf1e5;stroke-width:2}
+.voyage-trail-mobile{display:none}
+.voyage-log-panel{bottom:72px;max-height:calc(100% - 136px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}
+.voyage-log-panel h2{margin-bottom:24px}
+.voyage-log-readiness{display:grid;gap:12px;margin-bottom:24px}
+.voyage-log-readiness>div{display:flex;gap:8px;align-items:flex-start}
+.voyage-log-check{color:#8d9e87;font:500 14px/20px var(--sans)}
+.voyage-log-check.is-ready{color:#3e6c50}
+.voyage-log-readiness strong{display:block;font:500 12px/16px var(--sans);margin-bottom:4px}
+.voyage-log-readiness small{display:block;font:400 12px/16px var(--sans);color:#71816a;overflow-wrap:anywhere}
+.voyage-log-paths p{margin-top:8px;margin-bottom:16px}
+.voyage-log-count{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;background:#e8eddf;border:1px solid #d9e1cf;border-radius:8px;padding:12px;margin:16px 0}
+.voyage-log-count>strong{font:500 24px/32px var(--sans)}
+.voyage-log-count>span,.voyage-log-count>small{font:400 12px/16px var(--sans)}
+.voyage-log-count>small{color:#76826c;margin-left:auto}
+.voyage-log-task{display:flex;gap:8px;align-items:flex-start;cursor:pointer;border:1px solid #dbe1d1;border-radius:8px;padding:12px;margin:8px 0;background:#f5f5e9}
+.voyage-log-task input{flex-shrink:0;margin:2px 0;width:16px;height:16px;accent-color:#416b4f}
+.voyage-log-task strong{display:block;font:500 12px/20px var(--sans);overflow-wrap:anywhere}
+.voyage-log-task small{display:block;font:400 12px/16px var(--sans);color:#75816b;margin-top:4px;overflow-wrap:anywhere}
+.voyage-log-task.is-done strong{text-decoration:line-through;color:#7b8771}
+.voyage-log-empty{padding:12px 0;color:#71816a}
+.voyage-log-completed{margin:16px 0;font:500 12px/20px var(--sans)}
+.voyage-log-completed summary{cursor:pointer;color:#527159;padding:8px 0}
+.voyage-log-tasks{margin-bottom:16px}.voyage-log-note{font-size:12px;line-height:20px}
+@media(max-width:1100px) and (min-width:741px){.voyage-log-toggle{top:128px;right:24px;padding:8px 12px}}
+@media(max-width:740px){
+ .voyage-vessel-position{transform:translate(var(--boat-mx),var(--boat-my))}
+ .voyage-vessel-position .voyage-boat{left:0;top:0}
+ .voyage-log-toggle{top:208px;right:16px;padding:8px 12px;border-radius:8px}
+ .voyage-log-toggle span{font-size:12px;line-height:16px}.voyage-log-toggle small{font-size:10px;line-height:16px}
+ .voyage-action-trail .voyage-trail-desktop{display:none}.voyage-action-trail .voyage-trail-mobile{display:block}
+ .voyage-log-panel{max-height:560px;bottom:auto;margin:464px 16px 72px}
+}
+
+
+/* One voyage continues across the working pages. */
+.view-enter.voyage-still{animation:none}
+.voyage-context{display:grid;grid-template-columns:160px minmax(0,1fr) auto;align-items:center;gap:24px;position:relative;overflow:clip;border:1px solid #cfdacf;border-radius:16px;background:#e6ece2;margin-bottom:32px;padding:16px 24px 16px 8px;isolation:isolate}
+.voyage-context:focus{outline:none}.voyage-context:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.voyage-context-chart{position:relative;height:96px;overflow:clip}
+.voyage-mini-island{position:absolute;width:120px;height:96px;right:-8px;top:-8px;opacity:.85}
+.voyage-mini-island svg{width:100%;height:100%}
+.voyage-mini-route{position:absolute;left:16px;right:48px;bottom:16px;border:1px dashed #8da78d;border-radius:50%;height:32px;transform:rotate(-12deg);opacity:.65}
+.voyage-mini-boat{position:absolute;left:16px;bottom:8px;width:48px;height:48px;animation:voyage-context-sail 9s cubic-bezier(.37,0,.63,1) infinite alternate}
+.voyage-mini-boat svg{width:100%;height:100%}
+@keyframes voyage-context-sail{from{transform:translate(0,2px) rotate(-3deg)}to{transform:translate(16px,-4px) rotate(3deg)}}
+.voyage-mini-wave{position:absolute;inset:0;z-index:-1;opacity:.25;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='40'%3E%3Cpath d='M8 20q5-4 10 0t10 0' fill='none' stroke='%23799b87'/%3E%3C/svg%3E");animation:voyage-water-drift 16s cubic-bezier(.37,0,.63,1) infinite alternate}
+.voyage-context-copy{min-width:0}
+.voyage-context-eyebrow{font:500 10px/16px var(--sans);letter-spacing:.14em;color:#6c846d}
+.voyage-context-title{font:600 20px/28px var(--sans);color:#294d3a;margin:4px 0 8px;text-wrap:balance}
+.voyage-context-title>span{font:400 12px/20px var(--sans);color:#6f826a;margin-left:8px}
+.voyage-context-note{font:400 12px/20px var(--sans);color:#70816a;margin:0;text-wrap:pretty}
+.voyage-return{align-self:start;white-space:nowrap;font:500 12px/20px var(--sans);color:#45684d;border:1px solid #c2cfb8;border-radius:9999px;background:#f5f6e9;padding:8px 12px;margin-top:8px;transition:background-color 300ms cubic-bezier(.22,1,.36,1),transform 500ms cubic-bezier(.22,1,.36,1)}
+.voyage-return:hover{background:#fcfcf2}.voyage-return:active{transform:scale(.98)}
+.voyage-context-routes{grid-column:1/-1;display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-left:16px}
+.voyage-context-routes button{display:flex;align-items:center;gap:8px;border:1px solid transparent;background:transparent;color:#667e64;padding:8px 12px;border-radius:9999px;font:500 12px/16px var(--sans);transition:background-color 300ms cubic-bezier(.22,1,.36,1)}
+.voyage-context-routes button:hover{background:#f0f3e6}
+.voyage-context-routes button[aria-current="page"]{background:#f8f9ed;border-color:#c4d1ba;color:#335a40}
+.voyage-route-dot{display:inline-block;width:4px;height:4px;background:#9bad91;border-radius:50%}
+.voyage-context-routes button[aria-current="page"] .voyage-route-dot{background:#426f4b}
+.voyage-route-arrow{color:#8a9d80}
+.voyage-context-hint{font:400 12px/16px var(--sans);color:#809074;margin-left:auto}
+.path-opt.voyage-exploring{outline:2px solid #819f7a;outline-offset:4px}
+.voyage-path-note{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:9999px;background:#edf1e2;color:#5a7956;font:500 12px/16px var(--sans);vertical-align:middle}
+.voyage-transition{position:fixed;transform:translateX(-50%);top:80px;left:calc(50% + 124px);z-index:65;display:flex;align-items:center;gap:12px;padding:8px 16px;border-radius:9999px;background:#f9faef;border:1px solid #c8d4be;box-shadow:0 8px 24px -16px #274d3f66;pointer-events:none;font:500 12px/20px var(--sans);color:#496e50;animation:voyage-arrive 1000ms cubic-bezier(.22,1,.36,1) both}
+.voyage-transition-boat{width:32px;height:32px;display:block}
+.voyage-transition-boat svg{width:100%;height:100%}
+@keyframes voyage-arrive{0%{opacity:0;transform:translate(-50%,8px)}18%,65%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,-8px)}}
+@media(max-width:1000px){.voyage-context{grid-template-columns:112px minmax(0,1fr) auto;gap:16px;padding:16px}.voyage-context-title>span{display:block;margin:4px 0 0}.voyage-context-hint{margin-left:0;width:100%;padding:0 12px}.voyage-context-routes{padding-left:0}}
+@media(max-width:740px){.voyage-context{grid-template-columns:80px minmax(0,1fr);gap:12px;padding:16px;margin-bottom:24px}.voyage-context-chart{height:80px}.voyage-mini-island{width:88px;height:72px;right:-16px}.voyage-mini-boat{width:40px;height:40px;left:0}.voyage-mini-route{left:0;right:8px}.voyage-context-title{font-size:18px;line-height:24px}.voyage-context-eyebrow{font-size:10px;letter-spacing:.08em}.voyage-return{grid-column:2;justify-self:start;margin:0;padding:4px 12px}.voyage-context-routes{gap:4px}.voyage-context-routes button{padding:8px;gap:8px}.voyage-context-hint{font-size:10px;padding-left:8px}.voyage-transition{top:72px;left:50%}.voyage-path-note{font-size:10px;padding:2px 4px}}
+
+
+/* Career archipelago: illustrative geography, factual directions and counts. */
+.career-atlas{scroll-margin-top:80px;padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.career-atlas>h2{font:600 24px/32px var(--sans);margin-bottom:8px;color:#294d3b}
+.career-atlas>p{font:400 14px/24px var(--sans);max-width:680px}
+.career-atlas .atlas-view-tools{margin:24px 0 16px}
+.career-chart{position:relative;isolation:isolate;overflow:clip;background:#e4ece2;border:1px solid #d0dccb;border-radius:16px;margin-bottom:24px}
+.career-sea-lines{position:absolute;inset:-24px;z-index:-1;opacity:.3;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='128' height='96'%3E%3Cpath d='M24 48q7-5 14 0t14 0' fill='none' stroke='%23779983' stroke-width='1'/%3E%3C/svg%3E");animation:voyage-water-drift 18s cubic-bezier(.37,0,.63,1) infinite alternate}
+.career-harbor{position:relative;display:flex;align-items:center;gap:16px;margin:24px 32px 8px;min-height:80px}
+.career-harbor-boat{display:block;flex-shrink:0;width:64px;height:64px;animation:voyage-context-sail 10s cubic-bezier(.37,0,.63,1) infinite alternate}
+.career-harbor-boat svg{width:100%;height:100%}
+.career-harbor>div{min-width:0}.career-harbor strong{display:block;font:600 18px/28px var(--sans);color:#315540;margin:4px 0;overflow-wrap:anywhere}
+.career-harbor .caption-4{display:block;font-weight:400;color:#778770}
+.career-chart-eyebrow{font:500 10px/16px var(--sans);color:#6e876c;letter-spacing:.1em}
+.career-chart-number{margin-left:auto;text-align:right;white-space:nowrap;font:500 10px/20px var(--sans);letter-spacing:.12em;color:#8a9b7d}
+.career-islands{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px;margin:0 24px 24px}
+.career-course-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1;overflow:visible}
+.career-course-lines path{fill:none;stroke:#8da78c;stroke-width:1;stroke-dasharray:2 8;vector-effect:non-scaling-stroke;opacity:.3}
+.career-course-lines path.is-focused{stroke:#4c7553;opacity:.85;stroke-width:1.5}
+.career-chart .career-island.cc-atlas-star{position:relative;inset:auto;transform:none;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0;width:100%;min-height:224px;padding:8px 12px 16px;background:transparent;box-shadow:none;border:1px solid transparent;border-radius:16px;color:#36573e;transition:opacity 300ms cubic-bezier(.22,1,.36,1),border-color 300ms cubic-bezier(.22,1,.36,1)}
+.career-island-art{display:block;width:176px;max-width:100%;height:128px;margin-bottom:-8px;transition:transform 500ms cubic-bezier(.22,1,.36,1)}
+.career-island-art svg{width:100%;height:100%;overflow:visible}
+.career-chart .career-island strong{font:600 16px/24px var(--sans);color:#31513b;margin:4px 0;text-wrap:balance;overflow-wrap:anywhere}
+.career-chart .career-island strong::before{content:none}
+.career-island-index{display:flex;justify-content:center;gap:8px;align-items:center;flex-wrap:wrap;font:500 10px/16px var(--sans);letter-spacing:.04em;color:#87977b}
+.career-island-tag{font:500 10px/16px var(--sans);letter-spacing:0;color:#5b7f54;background:#edf2e4;border:1px solid #ccdabc;border-radius:9999px;padding:2px 8px}
+.career-island-count{font:400 12px/20px var(--sans);color:#70846a}
+.career-island-arrow{font:400 12px/20px var(--sans);color:#729068}
+.career-chart .career-island small.career-list-reason{display:none;font:400 12px/20px var(--sans);white-space:normal;overflow:visible;color:#77876d}
+.career-chart .career-island:hover,.career-chart .career-island:focus-visible{border-color:#a0b995;box-shadow:none}
+.career-chart .career-island:hover .career-island-art,.career-chart .career-island:focus-visible .career-island-art,.career-chart .career-island.is-focused .career-island-art{transform:translateY(-4px)}
+.career-chart .career-island.is-focused{border-color:#688c5c;background:#f3f5e980}
+.career-chart.has-focus .career-island:not(.is-focused){opacity:.8}
+.career-chart-legend{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0;padding:0 24px 24px;font-size:10px;line-height:16px;color:#819274}
+.career-chart-legend i{display:inline-block;width:4px;height:4px;border-radius:50%;background:#72996a;margin-right:8px;vertical-align:middle}
+.career-chart-empty{padding:32px;color:#6f8269}
+.career-chart.atlas-list{background:var(--paper);border-color:var(--line)}
+.career-chart.atlas-list .career-sea-lines,.career-chart.atlas-list .career-harbor,.career-chart.atlas-list .career-course-lines,.career-chart.atlas-list .career-island-art{display:none}
+.career-chart.atlas-list .career-islands{grid-template-columns:repeat(2,minmax(0,1fr));margin:16px;gap:16px}
+.career-chart.atlas-list .career-island{min-height:0;align-items:flex-start;text-align:left;background:#f6f5ec;border:1px solid var(--line);padding:16px}
+.career-chart.atlas-list .career-island-index{justify-content:flex-start}
+.career-chart.atlas-list .career-island small.career-list-reason{display:block;margin-top:8px}
+.career-chart.atlas-list .career-island.is-focused{border-color:#688c5c;background:#edf1e5}
+.career-atlas .atlas-focus-panel{background:#edf1e5;border-color:#cbd8c0}
+.career-atlas .atlas-family-tags span{background:#fafbf1;border-color:#d2ddc7}
+@media(max-width:1100px){.career-harbor{margin:24px 24px 8px}.career-islands{margin:0 16px 24px;gap:16px 8px}.career-island-art{width:160px;height:112px}.career-chart .career-island.cc-atlas-star{padding:8px;min-height:208px}.career-chart .career-island strong{font-size:14px;line-height:20px}}
+@media(max-width:740px){
+ .career-atlas{padding:16px}.career-atlas>h2{font-size:20px;line-height:28px}.career-atlas .atlas-view-tools>span{font-size:10px}
+ .career-harbor{margin:16px 12px 8px;gap:12px;min-height:64px}.career-harbor-boat{width:48px;height:48px}.career-harbor strong{font-size:16px;line-height:24px}.career-chart-eyebrow{font-size:8px;line-height:16px;letter-spacing:.04em}.career-harbor .caption-4{font-size:10px;line-height:16px}.career-chart-number{display:none}
+ .career-islands{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 8px 16px;gap:16px 4px}.career-chart .career-island.cc-atlas-star{min-height:208px;padding:4px}.career-island-art{width:144px;height:112px}.career-island-index{gap:4px;font-size:8px;line-height:16px}.career-island-tag{font-size:8px;line-height:16px;padding:0 4px}.career-chart .career-island strong{font-size:14px;line-height:20px;min-height:40px;display:flex;align-items:center;justify-content:center}.career-island-count{font-size:10px;line-height:16px}.career-island-arrow{display:none}
+ .career-chart-legend{font-size:10px;padding:0 12px 16px;gap:8px}.career-chart-legend span:last-child{font-size:8px}
+ .career-chart.atlas-list .career-islands{grid-template-columns:1fr;margin:12px;gap:12px}.career-chart.atlas-list .career-island.cc-atlas-star{min-height:0;padding:16px}.career-chart.atlas-list .career-island strong{display:block;min-height:0}.career-chart.atlas-list .career-island-index{font-size:10px}.career-chart.atlas-list .career-island-count{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.career-chart .career-island:hover .career-island-art,.career-chart .career-island:focus-visible .career-island-art,.career-chart .career-island.is-focused .career-island-art{transform:none}}
+
+
+/* A central vessel with a readable ring of islands on every screen. */
+.career-chart-number{position:absolute;right:24px;top:24px;z-index:2}
+.career-chart-stage{position:relative}
+.career-chart.career-orbit:not(.atlas-list) .career-chart-stage{height:var(--career-orbit-height,640px)}
+.career-orbit:not(.atlas-list) .career-harbor{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;display:flex;flex-direction:column;justify-content:center;gap:8px;width:224px;min-height:0;margin:0;padding:16px;text-align:center;background:#e4ece2;border-radius:48px}
+.career-orbit:not(.atlas-list) .career-harbor-boat{width:96px;height:96px}
+.career-orbit:not(.atlas-list) .career-harbor strong{font-size:18px;line-height:28px;margin:4px 0}
+.career-orbit:not(.atlas-list) .career-harbor .caption-4{font-size:12px;line-height:16px}
+.career-orbit:not(.atlas-list) .career-islands{position:absolute;inset:0;display:block;margin:0}
+.career-chart:not(.atlas-list) .career-island.cc-atlas-star{position:absolute;left:var(--orbit-x);top:var(--orbit-y);width:224px;height:224px;min-height:0;margin:0;transform:translate(-50%,-50%)}
+.career-course-mobile{display:none}
+.career-chart.atlas-list .career-chart-number{display:none}
+.career-sea-pagination{display:flex;align-items:center;justify-content:center;gap:24px;padding:0 16px 24px;color:#6d8365;font:500 12px/20px var(--sans)}
+.career-sea-pagination button{background:#f1f4e7;border:1px solid #c4d3b9;border-radius:9999px;padding:8px 12px;color:#4f7249;font:500 12px/20px var(--sans)}
+.career-sea-pagination button:disabled{opacity:.35;cursor:default}
+.career-sea-pagination button:not(:disabled):hover{background:#fafbf1}
+@media(max-width:1100px){.career-chart:not(.atlas-list) .career-island.cc-atlas-star{width:192px;height:208px}.career-orbit:not(.atlas-list) .career-harbor{width:192px;padding:12px}.career-orbit:not(.atlas-list) .career-harbor-boat{width:80px;height:80px}}
+@media(max-width:740px){
+ .career-chart.career-orbit:not(.atlas-list) .career-chart-stage{height:var(--career-orbit-height,640px)}
+ .career-chart:not(.atlas-list) .career-island.cc-atlas-star{left:var(--orbit-mx);top:var(--orbit-my);width:128px;height:192px;min-height:0;padding:4px}
+ .career-orbit:not(.atlas-list) .career-harbor{width:160px;padding:8px;gap:4px;border-radius:32px}
+ .career-orbit:not(.atlas-list) .career-harbor-boat{width:80px;height:80px}
+ .career-orbit:not(.atlas-list) .career-harbor strong{font-size:14px;line-height:20px;max-width:144px;margin:4px auto}
+ .career-orbit:not(.atlas-list) .career-harbor .caption-4{font-size:10px;line-height:16px}
+ .career-orbit:not(.atlas-list) .career-island-art{height:96px;flex-shrink:0}
+ .career-course-desktop{display:none}.career-course-mobile{display:block}
+ .career-sea-pagination{gap:8px;font-size:10px;padding:0 8px 24px}.career-sea-pagination button{font-size:10px;padding:8px}
+}
+
+
+/* School islands share the same sea and central starting point as career islands. */
+.abroad-archipelago{margin-bottom:32px;padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--paper);scroll-margin-top:80px}
+.abroad-archipelago .home-section-head{margin-bottom:24px}
+.abroad-map-filters{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr) auto;align-items:end;gap:12px;margin-bottom:24px}
+.abroad-map-filters label{display:grid;gap:8px;min-width:0;font:500 12px/16px var(--sans);color:#687d60}
+.abroad-map-filters input,.abroad-map-filters select{width:100%;min-width:0;min-height:40px;border:1px solid #cbd5c0;border-radius:8px;background:#f8f8ef;padding:8px 12px;font:400 12px/20px var(--sans);color:#3c5c43}
+.abroad-map-filters .btn{min-height:40px;white-space:nowrap}
+.abroad-map-inherited-filter{margin:0 0 16px}
+.abroad-chart .career-island-art{height:112px;flex-shrink:0}
+.abroad-chart .career-island strong{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;min-height:48px;max-width:100%;margin:4px 0;font:600 16px/24px var(--sans)}
+.abroad-school-panel{padding:24px;border:1px solid #cbd8c0;border-radius:16px;background:#edf1e5;margin:24px 0 0;scroll-margin-top:80px;animation:atlas-reveal 500ms cubic-bezier(.22,1,.36,1)}
+.abroad-school-panel .atlas-focus-heading{margin-bottom:24px}
+.abroad-school-panel h2{margin:8px 0}.abroad-school-panel .atlas-focus-heading p{margin:0;color:#75836c}
+.abroad-school-panel .atlas-focus-heading>.btn{flex-shrink:0}
+.abroad-map-programs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.abroad-map-program{min-width:0;display:flex;flex-direction:column;padding:16px;background:#fbfbf2;border:1px solid #d4dec9;border-radius:8px}
+.abroad-map-program-top{display:flex;align-items:start;justify-content:space-between;gap:8px;margin-bottom:12px}
+.abroad-map-status{font:500 12px/16px var(--sans);color:#4b6b4d;white-space:nowrap}
+.abroad-map-program h3{margin:0 0 16px;overflow-wrap:anywhere;min-height:48px;color:#36573f}
+.abroad-map-program dl{display:grid;gap:8px;margin:0 0 16px;font:400 12px/20px var(--sans)}
+.abroad-map-program dl>div{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px}
+.abroad-map-program dt{color:#819074}.abroad-map-program dd{margin:0;color:#5f7558}
+.abroad-map-program>p{font:400 12px/20px var(--sans);margin-top:auto}
+.abroad-map-program-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.abroad-map-program-actions .btn{padding:8px;font:500 12px/16px var(--sans);white-space:nowrap}
+.abroad-map-panel-footer{display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.abroad-map-panel-footer>div{display:flex;gap:8px;flex-wrap:wrap}
+.abroad-map-shortlist{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:16px 24px;background:var(--soft);border:1px solid var(--line);border-radius:16px;margin-bottom:24px}
+#abroad-detail{scroll-margin-top:80px}
+@media(max-width:1100px){.abroad-map-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.abroad-map-filters>.btn{justify-self:start}.abroad-map-programs{grid-template-columns:1fr}}
+@media(max-width:740px){
+ .abroad-archipelago{padding:16px}.abroad-archipelago .home-section-head{gap:12px;margin-bottom:16px}.abroad-archipelago .home-section-head h2{font-size:20px;line-height:28px}
+ .abroad-map-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.abroad-map-filters>label:first-child{grid-column:1/-1}.abroad-map-filters label{font-size:10px;gap:4px}.abroad-map-filters input,.abroad-map-filters select{padding:8px;font-size:12px}
+ .abroad-chart .career-island-art{height:96px}.abroad-chart .career-island strong{font-size:14px;line-height:20px;min-height:40px;display:-webkit-box}
+ .abroad-chart .career-island-index{gap:4px;min-height:32px;align-content:center}.abroad-chart .career-island-tag{font-size:8px}
+ .abroad-school-panel{padding:16px}.abroad-school-panel .heading-5{font-size:20px;line-height:28px}.abroad-school-panel .atlas-focus-heading{gap:12px;margin-bottom:16px}.abroad-school-panel .atlas-focus-heading p{font-size:12px;line-height:20px}
+ .abroad-map-program h3{min-height:0}.abroad-map-program-top{flex-wrap:wrap}.abroad-map-program-actions{gap:8px}.abroad-map-program-actions .btn{padding:8px;font-size:10px}
+}
+
+
+/* A readable voyage through dates: reference nodes and personal records stay distinct. */
+.conflict-page .page-title{font:600 36px/40px var(--sans);letter-spacing:-.03em;max-width:680px;text-wrap:balance}
+.conflict-page .page-title em{font-style:normal}
+.conflict-page .page-sub{max-width:680px}
+.conflict-summary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:24px 0 32px}
+.conflict-summary-grid section{padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px}
+.conflict-summary-grid p{font:400 12px/20px var(--sans);color:#79856d;margin:12px 0}
+.conflict-summary-grid p strong{font:500 30px/36px var(--sans);color:#35553e}
+.conflict-calendar{border:1px solid #cbd8c4;border-radius:16px;background:#e7ede3;margin-bottom:32px;padding:24px;isolation:isolate}
+.conflict-calendar-header{display:flex;gap:16px;align-items:center;margin-bottom:24px}
+.conflict-calendar-header h2{font-size:24px;line-height:32px;margin:4px 0 8px}
+.conflict-calendar-header p{margin:0;color:#7d8b72}
+.conflict-calendar-boat{width:64px;height:64px;display:block;flex-shrink:0;animation:voyage-context-sail 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+.conflict-calendar-boat svg{width:100%;height:100%}
+.conflict-chart-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:16px}
+.conflict-chart-tools>div{display:flex;gap:8px;flex-wrap:wrap}
+.conflict-chart-tools .fchip{font:500 12px/20px var(--sans)}
+.conflict-chart-tools .fchip[aria-pressed="true"]{background:#355a40;border-color:#355a40;color:#f7f8eb}
+.conflict-page .lane-toggles{margin:0 0 12px;gap:8px;flex-wrap:wrap}
+.conflict-page .lane-toggle{font:500 12px/20px var(--sans);padding:8px 12px}
+.conflict-chart-caption{margin:0 0 24px;color:#7d8b73}
+.conflict-time-scroll{overflow:auto;border:1px solid #d0dac6;border-radius:8px;background:#f5f7ec;max-width:100%;overscroll-behavior-x:contain;scrollbar-width:thin}
+.conflict-time-table{min-width:1280px}
+.conflict-time-months{display:grid;grid-template-columns:128px minmax(0,1fr);align-items:stretch;background:#e1e9d9;border-bottom:1px solid #c9d6bd}
+.conflict-time-months>strong{position:sticky;left:0;z-index:5;display:grid;align-items:center;padding:16px;background:#e1e9d9;font:500 12px/20px var(--sans);color:#54704d}
+.conflict-time-month-axis{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));min-height:64px}
+.conflict-time-month-axis>span:not(.conflict-today-label){font:500 12px/20px var(--sans);color:#73866a;padding:16px 8px;border-right:1px solid #d0dac6}
+.conflict-time-month-axis .conflict-today-label{position:absolute;bottom:4px;font:600 10px/16px var(--sans);color:#315c41;white-space:nowrap}
+.conflict-time-row{display:grid;grid-template-columns:128px minmax(0,1fr);border-bottom:1px solid #e0e6d8}
+.conflict-time-row:last-child{border-bottom:0}
+.conflict-time-row-label{position:sticky;left:0;z-index:4;display:flex;flex-direction:column;justify-content:center;gap:4px;padding:12px 16px;background:#edf1e4;border-right:1px solid #d0dac6}
+.conflict-time-row-label strong{font:600 14px/20px var(--sans);color:#526c49}
+.conflict-time-row-label small{font:400 10px/16px var(--sans);color:#8a967e}
+.conflict-time-rail{position:relative;min-width:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='64'%3E%3Cpath d='M.5 0V64' stroke='%23dce5d2' stroke-width='1'/%3E%3C/svg%3E")}
+.conflict-now-line{position:absolute;top:0;bottom:0;border-left:1px dashed #6a936f;pointer-events:none;z-index:1}
+.conflict-time-span{position:absolute;height:48px;background:#dbe7d2;border-radius:4px;pointer-events:none}
+.conflict-time-pin{position:absolute;width:4px;height:4px;background:#6a9268;border-radius:50%;transform:translateX(-50%);z-index:2}
+.conflict-time-pin.reference{background:var(--lane-color,#99a789)}
+.conflict-time-node{position:absolute;z-index:2;min-width:0;text-align:left;display:flex;flex-direction:column;padding:4px 8px;border:1px solid #d3ddc8;border-radius:8px;background:#fcfcf3;color:#4b6b47;min-height:40px}
+.conflict-time-node.reference{background:#f1f3e7;border-style:dashed;color:#7d8b6d}
+.conflict-time-node.task{background:#e9f0df;border-color:#b9cbae}
+.conflict-time-node.has-overlap{border-color:#bba779}
+.conflict-time-node strong{display:block;font:500 12px/16px var(--sans);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.conflict-time-node small{font:400 10px/16px var(--sans);color:#88947b}
+.conflict-time-node:hover,.conflict-time-node[aria-expanded="true"]{outline:1px solid #759567;outline-offset:2px}
+.conflict-time-row-empty{display:block;padding:24px 16px;font:400 12px/20px var(--sans);color:#98a48b}
+.conflict-chart-footnote{margin:16px 0 0;color:#87947a;font-size:10px;line-height:16px}
+.conflict-agenda{display:grid;gap:8px}
+.conflict-agenda-item{display:grid;grid-template-columns:176px minmax(0,1fr) auto;gap:16px;align-items:center;text-align:left;padding:16px;border:1px solid #cddac1;background:#f7f8ed;border-radius:8px;color:#496644}
+.conflict-agenda-item.reference{border-style:dashed;background:#edf1e3}
+.conflict-agenda-date{font:500 12px/20px var(--sans);color:#7d8b70;overflow-wrap:anywhere}
+.conflict-agenda-item strong{font:500 14px/20px var(--sans);display:block;overflow-wrap:anywhere}
+.conflict-agenda-item small{font:400 10px/16px var(--sans);color:#8a987e;display:block;margin-top:4px}
+.conflict-no-events{padding:24px;color:#7d8b70}
+.conflict-event-panel{margin-top:24px;padding:24px;border:1px solid #bdcfb1;background:#f9faef;border-radius:16px;scroll-margin-top:80px;animation:atlas-reveal 500ms cubic-bezier(.22,1,.36,1)}
+.conflict-event-panel h2{margin:8px 0}.conflict-event-panel p{color:#75856b}.conflict-event-panel .atlas-focus-heading>.btn{flex-shrink:0}
+.conflict-event-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.conflict-overlap-note{background:#f0e9d7;border:1px solid #ddcfaa;border-radius:8px;padding:16px;margin-top:16px;color:#947b4d}
+.conflict-overlap-note strong{font:600 14px/20px var(--sans)}.conflict-overlap-note p{margin:8px 0;color:#9a855f;font:400 12px/20px var(--sans)}
+.conflict-records{padding:24px;background:var(--paper);border:1px solid var(--line);border-radius:16px;margin-bottom:24px}
+.conflict-records .home-section-head{margin-bottom:24px}
+.conflict-fixed-list{margin-bottom:24px}.conflict-fixed-list summary{cursor:pointer;padding:8px 0 16px;font:500 14px/20px var(--sans);color:#65825c}
+.conflict-record{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:16px;border:1px solid #d9e1cf;background:#f6f7ec;border-radius:8px;margin-bottom:12px;min-width:0}
+.conflict-record>div:first-child{min-width:0}.conflict-record h3{margin:8px 0;color:#4c6945;overflow-wrap:anywhere}.conflict-record p{margin:4px 0;overflow-wrap:anywhere;color:#819071}
+.conflict-record>.btn{flex-shrink:0}.conflict-record-actions{display:flex;gap:8px;flex-wrap:wrap;flex-shrink:0;justify-content:flex-end;max-width:40%}
+.conflict-record-actions .btn{font-size:12px}
+.conflict-date-warning{display:inline-block;margin-top:8px;color:#a18a5a;font:500 12px/20px var(--sans)}
+.conflict-budget,.conflict-reference-comparison,.conflict-missing{padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--paper);margin-bottom:24px}
+.conflict-budget summary{font:500 14px/20px var(--sans);color:#617c57;cursor:pointer}
+.conflict-budget-track{height:8px;border-radius:9999px;background:#e6ebdc;overflow:hidden;margin:16px 0}
+.conflict-budget-track span{display:block;width:100%;height:100%;transform-origin:left center;border-radius:9999px}
+.conflict-reference-comparison h2,.conflict-missing h2{margin-bottom:16px}
+.conflict-reference-comparison>p{color:#819071}.conflict-reference-comparison .calc-grid{margin:24px 0;max-width:680px}
+.conflict-reference-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.conflict-reference-dates>div{padding:16px;border:1px dashed #c7d4ba;border-radius:8px;background:#f2f5e8}
+.conflict-reference-dates strong{font:500 14px/20px var(--sans);display:block;margin-bottom:8px;color:#58794c}
+.conflict-reference-dates span{font:400 12px/20px var(--sans);color:#879579}
+.conflict-reference-dates>p,.conflict-reference-dates>span{grid-column:1/-1;margin:0}
+.conflict-missing ul{padding:0;margin:0;list-style:none;display:grid;gap:12px}
+.conflict-missing li{display:flex;align-items:center;justify-content:space-between;gap:16px;font:400 12px/20px var(--sans);color:#879579}
+.conflict-missing li>.btn{flex-shrink:0;font-size:12px}
+@media(max-width:1100px){.conflict-summary-grid{gap:12px}.conflict-summary-grid section{padding:16px}.conflict-summary-grid p strong{font-size:24px;line-height:32px}.conflict-record{align-items:flex-start;flex-direction:column;gap:12px}.conflict-record-actions{max-width:100%;justify-content:flex-start}}
+@media(max-width:740px){
+ .conflict-page .page-title{font-size:30px;line-height:36px}.conflict-summary-grid{grid-template-columns:1fr;gap:8px;margin:16px 0 24px}.conflict-summary-grid section{padding:16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}.conflict-summary-grid p{grid-column:2;grid-row:1/3;margin:0}.conflict-summary-grid p strong{font-size:24px}.conflict-summary-grid .caption-4{font-size:10px;line-height:16px}
+ .conflict-calendar,.conflict-records,.conflict-budget,.conflict-reference-comparison,.conflict-missing{padding:16px;margin-bottom:24px}.conflict-calendar-header{gap:12px}.conflict-calendar-boat{width:48px;height:48px}.conflict-calendar-header h2{font-size:20px;line-height:28px}.conflict-calendar-header .caption-4{font-size:10px;line-height:16px}
+ .conflict-chart-tools{gap:12px}.conflict-chart-tools .fchip{font-size:10px;line-height:16px;padding:8px}.conflict-page .lane-toggle{font-size:10px;padding:8px}.conflict-chart-caption{font-size:10px;line-height:16px}
+ .conflict-agenda-item{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:12px}.conflict-agenda-date{grid-column:1/-1;font-size:10px}.conflict-agenda-item strong{font-size:12px}.conflict-agenda-item small{font-size:10px}
+ .conflict-event-panel{padding:16px}.conflict-event-panel .heading-5{font-size:20px;line-height:28px}.conflict-event-panel .atlas-focus-heading{gap:8px}.conflict-event-panel .body-6{font-size:12px;line-height:20px}
+ .conflict-records .heading-5,.conflict-reference-comparison .heading-5,.conflict-missing .heading-5{font-size:20px;line-height:28px}.conflict-record{padding:12px}.conflict-record .body-6{font-size:12px;line-height:20px}.conflict-record .caption-4{font-size:10px;line-height:16px}
+ .conflict-reference-dates{grid-template-columns:1fr}.conflict-reference-comparison .calc-grid{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px}.conflict-reference-comparison .field{font-size:12px}.conflict-reference-comparison select{min-width:0;width:100%;padding:8px}.conflict-reference-comparison .btn{padding:8px}
+ .conflict-missing li{align-items:flex-start}.conflict-missing li>.btn{font-size:10px;padding:8px}
+}
+
+
+/* Final workspace system: quiet working surfaces within a continuous voyage. */
+#view[data-page] .page-title{font-family:var(--sans);font-weight:600;font-size:36px;line-height:40px;letter-spacing:-.03em;max-width:680px;text-wrap:balance}
+#view[data-page] .page-title em{font-style:normal}
+#view[data-page] .page-sub{font-size:14px;line-height:24px;max-width:680px;text-wrap:pretty}
+#view[data-page] :is(h2,h3){text-wrap:balance}
+#view[data-page] :is(p,.hint,.muted){text-wrap:pretty}
+#view[data-page] .btn{border-radius:8px;box-shadow:none;transition:transform 500ms cubic-bezier(.22,1,.36,1),background-color 300ms cubic-bezier(.22,1,.36,1),border-color 300ms cubic-bezier(.22,1,.36,1),opacity 300ms cubic-bezier(.22,1,.36,1)}
+#view[data-page] .btn:active{transform:scale(.98)}
+#view[data-page] :is(.card,.cc-subcard){box-shadow:0 8px 24px -24px #2d4d3b55}
+#view[data-page] :is(input,textarea,select){accent-color:#446e50}
+#view[data-page] :is(input,textarea,select):focus-visible{outline:2px solid #6b9165;outline-offset:2px}
+#view[data-page] :is(.seg,.filter-row,.scenario-row,.intel-chips){max-width:100%;flex-wrap:wrap}
+#view[data-page] :is(.seg button,.fchip,.sc-chip){white-space:normal;overflow-wrap:anywhere}
+#view[data-page] .page-sub+div{max-width:100%}
+#view[data-page="tech"] :is(pre,.table-wrap){max-width:100%;overflow:auto}
+#view[data-page="tech"] :is(.tech-card,.tech-list,.tech-formula){min-width:0}
+#view[data-page="tech"] .tech-h{font-family:var(--sans);font-weight:600}
+.voyage-preparation{padding:16px 24px;border:1px solid #cedac4;background:#edf1e5;border-radius:16px;margin-bottom:24px}
+.voyage-prep-caption{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}
+.voyage-prep-caption .caption-4{font-size:10px;line-height:16px;color:#7b8b6d}
+.voyage-prep-steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.voyage-prep-steps button{display:flex;gap:8px;align-items:center;text-align:left;min-width:0;padding:12px 8px;background:transparent;border:1px solid transparent;border-radius:8px;color:#657f58;transition:background-color 300ms cubic-bezier(.22,1,.36,1),border-color 300ms cubic-bezier(.22,1,.36,1)}
+.voyage-prep-steps button[aria-current="step"]{background:#fbfcf1;border-color:#becfaf}
+.voyage-prep-steps button:hover{background:#f4f7e9}
+.voyage-step-number{font:500 12px/20px var(--sans);display:grid;place-items:center;width:24px;height:24px;border:1px solid #c6d5b8;border-radius:50%;color:#7b946d;flex-shrink:0}
+.voyage-prep-steps strong{font:500 12px/20px var(--sans);display:block;overflow-wrap:anywhere}
+.voyage-prep-steps small{font:400 10px/16px var(--sans);display:block;color:#8a987c;overflow-wrap:anywhere}
+#view[data-page="profile"] :is(.pager,.card),#view[data-page="preview"] :is(.card,.cc-subcard){border-color:#d5ddcb}
+#view[data-page="profile"] .field>label{font-family:var(--sans);font-weight:500}
+#view[data-page="profile"] :is(.form-grid,.grid2,.grid3){gap:16px}
+#view[data-page="profile"] .pager{margin-top:24px}
+#view[data-page="evidence"] .ev-in,#view[data-page="evidence"] .ev-out{background:#fafaf1;border-color:#d0dcc5;box-shadow:none}
+#view[data-page="evidence"] .ev-in{border-radius:16px}
+#view[data-page="evidence"] .ev-out{border-radius:16px}
+#view[data-page="evidence"] .cc-ws-stepper{gap:8px}
+#view[data-page="evidence"] .cc-ws-step{background:#f2f5e7;border:1px solid #d5dfc8;border-radius:8px;color:#829273}
+#view[data-page="evidence"] .cc-ws-step.active{background:#e4ecd8;border-color:#aebf9b;color:#526f44}
+#view[data-page="evidence"] .cc-ws-step b{font-family:var(--sans);font-weight:600}
+#view[data-page="evidence"] .ev-hidden{background:#edf2e3;border:1px solid #d0ddc1;color:#6c815e}
+.voyage-action-route{position:relative;padding:24px;border:1px solid #cbd8c1;border-radius:16px;background:#e8eee0;margin:24px 0}
+.voyage-route-heading{display:flex;gap:16px;align-items:center;margin-bottom:24px}
+.voyage-route-heading p{margin:8px 0 0;color:#59754c}
+.voyage-route-heading>.caption-4,.voyage-route-heading .caption-4{font-size:10px;color:#8b9a7b}
+.voyage-route-boat{display:block;width:64px;height:64px;flex-shrink:0;animation:voyage-context-sail 12s cubic-bezier(.37,0,.63,1) infinite alternate}
+.voyage-route-boat svg{width:100%;height:100%}
+.voyage-action-route nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.voyage-action-route nav button{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;background:#f6f8eb;border:1px solid #cbd9bb;border-radius:8px;padding:16px;color:#5b7950;min-width:0;transition:transform 500ms cubic-bezier(.22,1,.36,1),background-color 300ms cubic-bezier(.22,1,.36,1)}
+.voyage-action-route nav button:hover{background:#fbfcf1;transform:translateY(-2px)}
+.voyage-action-route nav strong{font:500 14px/20px var(--sans)}
+.voyage-action-route nav small{font:400 12px/20px var(--sans);color:#839576;overflow-wrap:anywhere}
+.voyage-action-route>p{font-size:10px;line-height:16px;margin:16px 0 0;color:#8b987c}
+#view[data-page="roadmap"] [tabindex="-1"]{scroll-margin-top:80px}
+#view[data-page="roadmap"] :is(.cc-section,.cc-nextbar,.cc-copilot-card){border-radius:16px}
+#view[data-page="roadmap"] :is(.cc-section h2,.cc-nextbar-title){font-family:var(--sans);font-weight:600}
+.voyage-station{display:flex;align-items:center;gap:16px;padding:16px 24px;margin:24px 0;background:#e9eee0;border:1px solid #d0dcc3;border-radius:16px;min-width:0}
+.voyage-station-art{display:block;width:112px;height:80px;flex-shrink:0}
+.voyage-station-art svg{width:100%;height:100%}
+.voyage-station-copy{min-width:0;flex:1}
+.voyage-station-copy p{margin:8px 0;color:#57784b}
+.voyage-station-copy .caption-4{font-size:10px;line-height:16px;color:#879879}
+.voyage-station-stats{display:flex;gap:24px;flex-shrink:0;align-items:center}
+.voyage-station-stats>span,.voyage-station-stats>button{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
+.voyage-station-stats>button{border:1px solid transparent;border-radius:8px;padding:8px;background:transparent;color:inherit;text-align:left}
+.voyage-station-stats>button:hover,.voyage-station-stats>button[aria-pressed="true"]{border-color:#bfceae;background:#f5f8e9}
+.voyage-station-stats strong{font:500 24px/32px var(--sans);color:#547b46}
+.voyage-station-stats small{font:400 10px/16px var(--sans);color:#8b9b7a}
+.voyage-practice-directory,.voyage-method-notes{padding:16px 24px;border:1px solid #d5deca;border-radius:16px;background:#f3f6e9;margin:0 0 24px}
+.voyage-practice-directory summary,.voyage-method-notes summary{cursor:pointer;font:500 12px/20px var(--sans);color:#69855a}
+.voyage-practice-directory nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.voyage-practice-directory nav button{text-align:left;padding:16px;border:1px solid #d1ddc2;background:#fcfcf3;border-radius:8px;color:#5c7d4c;min-width:0}
+.voyage-practice-directory nav button[aria-pressed="true"]{border-color:#9fb58b;background:#e9f0dc}
+.voyage-practice-directory nav strong{font:500 14px/20px var(--sans);display:block}
+.voyage-practice-directory nav span{font:400 12px/20px var(--sans);color:#8a9b79;display:block;margin-top:8px}
+.voyage-method-notes>.boundary{margin-top:16px}
+#view[data-page="intel"] .intel-toolbar,#view[data-page="comps"] .intel-toolbar{border-color:#d0ddc3;border-radius:16px;background:#f9faf0}
+#view[data-page="intel"] .intel-card{border-radius:16px;border-color:#d3deca;box-shadow:none}
+#view[data-page="intel"] .intel-title{font-family:var(--sans);font-weight:600}
+#view[data-page="intel"] .exp-digest-card{border-radius:16px;border-color:#d3ddc9;background:#fafaf0}
+#view[data-page="comps"] .cc-comp-card{border-radius:16px;border-color:#d3deca;background:#fafaf0;box-shadow:none}
+#view[data-page="comps"] .cc-comp-card h3{font-family:var(--sans)!important;font-size:16px!important;line-height:24px!important;font-weight:600}
+.voyage-observatory{padding:24px;border:1px solid #ccd9c0;background:#eaf0df;border-radius:16px;margin:24px 0}
+.voyage-observatory>p{margin:12px 0;color:#6e865f}
+.voyage-observatory>div{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0;font:400 12px/20px var(--sans);color:#86997a}
+.voyage-observatory strong{font:500 20px/28px var(--sans);color:#5d804c;margin-left:8px}
+.voyage-skip-link{position:fixed;z-index:1000;top:8px;left:8px;transform:translateY(-160%);padding:8px 16px;border-radius:8px;background:#f8fbed;color:#305a3b;border:2px solid #7b9d6c;font:500 14px/20px var(--sans)}
+.voyage-skip-link:focus{transform:translateY(0)}
+#view:focus{outline:none}
+#sidebar .brand-name{font-family:var(--sans);font-weight:600}
+#sidebar .nav-item{font-weight:500;transition:background-color 300ms cubic-bezier(.22,1,.36,1),border-color 300ms cubic-bezier(.22,1,.36,1),transform 500ms cubic-bezier(.22,1,.36,1)}
+#hamburger{font-size:0}
+#hamburger::before{content:'';width:16px;height:12px;border-top:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transition:transform 500ms cubic-bezier(.22,1,.36,1)}
+#hamburger[aria-expanded="true"]::before{transform:rotate(-45deg)}
+@media(max-width:1100px){.voyage-station{flex-wrap:wrap}.voyage-station-stats{gap:24px;margin-left:auto}.voyage-preparation{padding:16px}.voyage-prep-steps{gap:4px}.voyage-prep-steps button{padding:8px 4px;gap:4px}.voyage-action-route nav{gap:8px}.voyage-action-route nav button{padding:12px}}
+@media(max-width:740px){
+ #view[data-page] .page-title{font-size:30px;line-height:36px}.voyage-preparation{padding:16px;margin-bottom:24px}.voyage-prep-caption{align-items:flex-start;margin-bottom:12px;gap:8px}.voyage-prep-caption>.caption-4{font-size:8px;line-height:16px}.voyage-prep-steps{display:flex;gap:8px;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:thin;padding:0 0 8px}.voyage-prep-steps button{flex:0 0 144px;padding:8px;gap:8px}.voyage-prep-steps small{font-size:10px;line-height:16px}
+ .voyage-action-route{padding:16px}.voyage-route-heading{gap:12px;margin-bottom:16px}.voyage-route-boat{width:48px;height:48px}.voyage-route-heading .title-3{font-size:14px;line-height:20px}.voyage-route-heading .caption-4{font-size:8px;line-height:16px}.voyage-action-route nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.voyage-action-route nav button{padding:12px}.voyage-action-route nav small{font-size:10px;line-height:16px}
+ .voyage-station{padding:16px;gap:12px}.voyage-station-art{width:80px;height:64px}.voyage-station-copy p{font-size:14px;line-height:20px}.voyage-station-copy .caption-4{font-size:8px;line-height:16px}.voyage-station-stats{width:100%;justify-content:space-between;margin:0;gap:12px}.voyage-station-stats strong{font-size:20px;line-height:28px}.voyage-station-stats small{font-size:10px;line-height:16px}.voyage-station-stats>button{padding:8px 4px}
+ .voyage-practice-directory,.voyage-method-notes,.voyage-observatory{padding:16px}.voyage-practice-directory nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.voyage-practice-directory nav button{padding:12px}.voyage-practice-directory nav strong{font-size:12px;line-height:20px}.voyage-practice-directory nav span{font-size:10px;line-height:16px}
+ #view[data-page] .intel-toolbar>input,#view[data-page] .intel-toolbar>select{min-width:0!important;max-width:100%;width:100%!important;flex-basis:100%}
+ #view[data-page="profile"] :is(.dots,.pbtns){flex-wrap:wrap}
+ #view[data-page="evidence"] .cc-ws-stepper{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #view[data-page="roadmap"] :is(.cc-mini-form,.cc-route-grid,.cc-practice){min-width:0;max-width:100%}
+ .voyage-observatory>div{gap:12px}.voyage-observatory strong{font-size:18px;line-height:28px}
+}
+@media(prefers-reduced-motion:reduce){.voyage-action-route nav button:hover{transform:none}}
+
+
+@media(max-width:900px){#sidebar{z-index:70}.voyage-transition{left:50%}}
+
+#view .cc-preferences>summary.cc-pref-summary{background:#e7eddf;color:#4b6940;font:600 14px/24px var(--sans);box-shadow:none}
+#view .cc-preferences>summary.cc-pref-summary:hover{background:#dfe8d4}
+#view .cc-preferences>summary.cc-pref-summary::before{background:#d3e0c6;color:#698855;transition:transform 500ms cubic-bezier(.22,1,.36,1)}
+#view .cc-preferences>summary.cc-pref-summary::after{background:#f6f9ec;color:#7a9367;border-color:#bfd1ad;font-weight:500}
+
+.career-diagnostic-direction{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 16px}.career-diagnostic-direction strong{font:500 12px/20px var(--sans)}
 </style>
 </head>
 <body>
+<a class="voyage-skip-link" href="#view">跳到主要内容</a>
 <div id="vault-error" role="alert" hidden>浏览器未能保存最近的修改。请检查存储空间，再点 <button class="btn small" data-action="profile-retry">重试保存</button>。</div>
 <div id="app">
   <aside id="sidebar">
@@ -1078,7 +1670,7 @@ mark{background:var(--ambersoft);color:var(--amber);border-radius:3px;padding:0 
         </button>
       </div>
     </header>
-    <main id="view" aria-live="polite"></main>
+    <main id="view" aria-live="polite" tabindex="-1"></main>
   </div>
 </div>
 
@@ -9938,9 +10530,10 @@ function renderComps(){
   const majors=[...new Set(all.flatMap(comp=>comp.majors||[]))].filter(k=>CC_MAJOR_LABEL[k]);
   const list=ccCompFiltered();
   return `<div class="kicker">方向探索 · 竞赛库</div>
-  <h1 class="page-title" tabindex="-1">竞赛库：<em>先对要求，再决定投入。</em></h1>
+  <h1 class="page-title" tabindex="-1">实践补给站，<em>先对要求，再决定投入。</em></h1>
   <p class="page-sub">常见竞赛的主办方、适用专业、能服务的路径和核心能力要求，整理在一起。${analyze?'每张卡会标出你已经具备和还需要补的部分；':''}不急着报名，先对表看看值不值得花时间。</p>
-  <p class="muted" style="font-size:12px;margin-top:-4px">已对齐中国高等教育学会《全国普通高校大学生竞赛分析报告》84 项竞赛目录（挑战杯含课外学术科技与创业计划两类）。部分赛事官网暂时打不开，卡片给的是目录条目链接。</p>
+  <p class="muted" style="font-size:12px;margin-top:-4px">当前目录收录 ${all.length} 项记录。主办方、报名时间和规则请在条目所附来源核对。</p>
+  ${renderVoyagePracticeDesk(all)}
   ${analyze?'':`<div class="card" style="padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
     <div style="font-size:13px">建立档案后，每张卡会按你的课程与经历自动标出「已具备 / 待补」。</div>
     <button type="button" class="btn small" data-action="nav" data-module="profile">去建立档案 →</button>
@@ -10087,7 +10680,7 @@ function ccRouteChangesHTML(){
 function renderRoadmap(){
   const cp=ccLiveProfile();
   const head=`<div class="kicker">方向探索 · 成长路线</div>
-  <h1 class="page-title" tabindex="-1">我的成长路线</h1>`;
+  <h1 class="page-title" tabindex="-1">我的成长路线</h1>${renderVoyageActionRoute(cp)}`;
   if(!state.profile.saved) return `${head}
   <p class="page-sub">成长路线按目标岗位的真实要求反推缺口，再把缺口拆成能一步步做完的任务。先建一份简单档案，路线就能跟着你的课程和经历对上。</p>
   <div class="card" style="padding:14px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
@@ -10452,19 +11045,53 @@ function ccCourseworkBridgeHTML(cp){
     </form>`:''}
   </section>`;
 }
+let ccAtlasLayout = 'explore';
+let ccAtlasFocusedId = null;
+let ccCareerSeaPage = 0;
+
+function ccCareerIslandSVG(direction,index){
+  const motifs={hardware:'liuxue',embedded:'jiuye',mechanical:'jiuye',automation:'liuxue',reliability:'kaoyan',manufacturing:'jiuye',materials:'liuxue',software:'jiuye',data:'liuxue',systems:'baoyan',finance:'baoyan',education:'baoyan',content:'kaoyan',operations:'kaoyan'};
+  const key=motifs[direction.id]||['baoyan','kaoyan','jiuye','liuxue'][index%4];
+  return voyageIslandSVG(key);
+}
+function ccCareerChart(shown,focused,center,cp){
+  const list=ccAtlasLayout==='list',pageSize=4;
+  const pageCount=Math.max(1,Math.ceil(shown.length/pageSize));
+  const focusedIndex=focused?shown.findIndex(d=>d.id===focused.id):-1;
+  if(!list&&focusedIndex>=0) ccCareerSeaPage=Math.floor(focusedIndex/pageSize);
+  ccCareerSeaPage=Math.max(0,Math.min(ccCareerSeaPage,pageCount-1));
+  const offset=list?0:ccCareerSeaPage*pageSize;
+  const subset=list?shown:shown.slice(offset,offset+pageSize);
+  const positions={
+    1:[[50,18,50,18]],
+    2:[[24,50,24,19],[76,50,76,81]],
+    3:[[50,18,50,18],[76,76,76,81],[24,76,24,81]],
+    4:[[24,23,24,19],[76,23,76,19],[76,77,76,81],[24,77,24,81]]
+  };
+  const nodes=subset.map((dir,index)=>{const [x,y,mx,my]=(positions[subset.length]||positions[4])[index%4];return {dir,index:index+offset,x,y,mx,my};});
+  const tag=dir=>cp.personalized&&cp.preferences.primaryDirectionId===dir.id?'主方向':cp.personalized&&cp.preferences.secondaryDirectionIds?.includes(dir.id)?'次方向':dir.related?'档案相关':'可探索';
+  return `<div class="career-chart ${list?'atlas-list':''} ${focused?'has-focus':''} ${shown.length?'career-orbit':''}" aria-label="${list?'职业方向列表':'职业群岛示意海图'}" tabindex="-1">
+    <div class="career-sea-lines" aria-hidden="true"></div>
+    <span class="career-chart-number">CHART 02<br>职业群岛</span>
+    <div class="career-chart-stage" style="--career-orbit-height:${subset.length===1||subset.length===3?704:640}px">
+      <div class="career-harbor"><span class="career-harbor-boat" aria-hidden="true">${voyageMiniBoat()}</span><div><span class="career-chart-eyebrow">我的起点</span><strong title="${esc(center)}">${esc(center)}</strong><span class="caption-4">从这里，探索下一站</span></div></div>
+      ${shown.length?`<div class="career-islands"><svg class="career-course-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${nodes.map(({dir,x,y,mx,my})=>`<path class="career-course-desktop ${focused?.id===dir.id?'is-focused':''}" d="M50 50Q${x} 50 ${x} ${y}"/><path class="career-course-mobile ${focused?.id===dir.id?'is-focused':''}" d="M50 50Q${mx} 50 ${mx} ${my}"/>`).join('')}</svg>${nodes.map(({dir:d,index,x,y,mx,my})=>`<button type="button" class="cc-atlas-star career-island ${focused?.id===d.id?'is-focused':''}" style="--orbit-x:${x}%;--orbit-y:${y}%;--orbit-mx:${mx}%;--orbit-my:${my}%" data-action="atlas-focus" data-id="${esc(d.id)}" aria-expanded="${focused?.id===d.id}" aria-controls="atlas-focus-panel" title="${esc(d.reason||d.name)}"><span class="career-island-art">${ccCareerIslandSVG(d,index)}</span><span class="career-island-index">ISLAND ${String(index+1).padStart(2,'0')}<span class="career-island-tag">${tag(d)}</span></span><strong>${esc(d.name)} <span class="career-island-arrow" aria-hidden="true">↗</span></strong><span class="career-island-count">${d.count?'收录 '+Number(d.count).toLocaleString('zh-CN')+' 条职位快照':'暂无职位快照'}</span><small class="career-list-reason">${esc(d.reason||'尚无个人关联依据，可先了解该方向')}</small></button>`).join('')}</div>`:'<div class="career-chart-empty body-6">当前没有可展示的方向，可在方向设置中调整「暂不考虑」的范围，或通过下方完整目录继续探索。</div>'}
+    </div>
+    ${!list&&pageCount>1?`<nav class="career-sea-pagination" aria-label="切换群岛海域"><button data-action="atlas-sea-page" data-page="${ccCareerSeaPage-1}" ${ccCareerSeaPage===0?'disabled':''}>← 上一片海域</button><span>海域 ${ccCareerSeaPage+1} / ${pageCount}</span><button data-action="atlas-sea-page" data-page="${ccCareerSeaPage+1}" ${ccCareerSeaPage===pageCount-1?'disabled':''}>下一片海域 →</button></nav>`:''}
+    <p class="career-chart-legend caption-4"><span><i></i> ${!list&&pageCount>1?'当前 '+subset.length+' 个方向 · 共 '+shown.length+' 个方向':shown.length+' 个方向可探索'}</span><span>海图位置仅作示意 · 招聘状态以岗位详情为准</span></p>
+  </div>`;
+}
+
 function ccEmploymentHome(cp){
   const CC=window.CC,j=state.jobs,reqs=ccPublicJobs(),now=new Date();
   const dirs=CC.careerAtlas(cp,reqs,state.profile.courses);
   const related=dirs.filter(d=>d.related&&!d.excluded);
   const visible=related.length?related:dirs.filter(d=>!d.excluded);
-  const shown=j.exploreMore?visible:visible.slice(0,6);
-  const rows=Math.ceil(shown.length/2);
-  const nodes=shown.map((dir,index)=>{
-    const side=index%2,sideCount=side?Math.floor(shown.length/2):rows;
-    return {dir,x:side?81:19,y:(Math.floor(index/2)+0.5)*100/sideCount};
-  });
+  const shown=j.exploreMore?visible:visible.slice(0,4);
+  const focused=shown.find(d=>d.id===ccAtlasFocusedId);
   const link=d=>`<button class="btn small" data-action="cc-open-direction" data-id="${esc(d.id)}">${esc(d.name)} · ${d.count}</button>`;
-  const center=cp.personalized&&cp.majorRaw?cp.majorRaw:'职业方向';
+  const center=cp.personalized&&cp.majorRaw?cp.majorRaw:'自由探索';
+  const diagnosticDirection=ccConsistentEmploymentDigest(now)?.topDir;
   const matches=ccHomePreferenceMatches(cp,reqs,now);
   const FIT_RANK={'对口':0,'相关':1,'依据不足':2,'跨专业':3};
   const fitOf=m=>cp.personalized?ccMajorFitOf(cp,m.req).level:'对口';
@@ -10498,20 +11125,19 @@ function ccEmploymentHome(cp){
   const coreHomeGaps=rawHomeGaps.filter(g=>!CC.GENERIC_SKILL_IDS.has(g.skillId));
   const gaps=(coreHomeGaps.length?coreHomeGaps:rawHomeGaps).slice(0,3);
   const action=gaps[0];
-  return `<div class="kicker">就业 · 推荐与方向</div><h1 class="page-title">岗位星图，<em>先看大类再落到具体岗位。</em></h1>
+  return `<div class="kicker">就业 · 推荐与方向</div><h1 class="page-title">职业群岛，<em>先探索方向，再对表岗位。</em></h1>
     ${ccEmploymentNav()}
     ${ccPreferences(cp)}
-    <section class="cc-atlas" aria-label="岗位大类星图">
-      <h2>${related.length?'与你的档案相关的 '+related.length+' 个岗位大类':'浏览岗位大类'}</h2>
-      <p class="muted">${related.length?'选择一个大类，查看企业、具体职位与招聘条件。':cp.personalized?'当前档案缺少可对应的专业、课程或经历，可先浏览目录。':'个性化推荐已关闭，可按大类浏览企业职位。'}</p>
-      <div class="cc-atlas-map" style="--map-height:${Math.max(2,rows)*100}px">
-        <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${nodes.map(n=>`<line x1="50" y1="50" x2="${n.x}" y2="${n.y}"/>`).join('')}</svg>
-        <div class="cc-atlas-center">${esc(center)}</div>
-        ${nodes.map(({dir:d,x,y})=>`<button type="button" class="cc-atlas-star" style="--x:${x}%;--y:${y}%" data-action="cc-open-direction" data-id="${esc(d.id)}" title="${esc(d.reason||d.name)}"><strong>${esc(d.name)}</strong><small>${esc(d.reason||'浏览此类职位')}</small><small>${d.count?'已收录 '+d.count+' 条职位快照':'暂无可展示的职位快照'}</small></button>`).join('')}
-      </div>
-      <div class="cc-atlas-tools">${visible.length>6?`<button class="btn small" aria-expanded="${!!j.exploreMore}" data-action="cc-explore-more">${j.exploreMore?'收起星图':'展开其余 '+(visible.length-6)+' 个大类'}</button>`:''}
+    <section class="cc-atlas career-atlas" aria-label="职业群岛">
+      <h2>${related.length?'与你的档案相关的 '+related.length+' 个方向':'从一座岛开始，看看职业的可能'}</h2>
+      <p class="muted">${related.length?'点击职业岛屿，查看关联依据、岗位族与真实职位。':cp.personalized?'当前档案还没有足够的关联依据。你可以先探索，再逐步补充课程与经历。':'个性化推荐已关闭，可以自由探索方向与职位。'}</p>
+      <div class="atlas-view-tools" role="group" aria-label="方向展示方式"><button class="fchip" data-action="atlas-layout" data-mode="explore" aria-pressed="${ccAtlasLayout==='explore'}">群岛视图</button><button class="fchip" data-action="atlas-layout" data-mode="list" aria-pressed="${ccAtlasLayout==='list'}">列表视图</button><span class="caption-4">选择方向，先了解依据与岗位族</span></div>
+      ${diagnosticDirection?`<div class="career-diagnostic-direction"><span class="caption-4">与路径诊断同源的参考方向</span><button class="btn small" data-action="cc-open-direction" data-id="${esc(diagnosticDirection.id)}"><strong>${esc(diagnosticDirection.name)}</strong> ↗</button></div>`:''}
+      ${ccCareerChart(shown,focused,center,cp)}
+      ${focused?`<section id="atlas-focus-panel" class="atlas-focus-panel" aria-label="方向摘要" tabindex="-1"><div class="atlas-focus-heading"><div><span class="caption-4">正在探索 / 职业方向</span><h3 class="heading-5">${esc(focused.name)}</h3></div><button class="btn small" data-action="atlas-dismiss" aria-label="收起方向摘要">收起 ×</button></div><p class="body-6">${esc(focused.reason||'当前没有足够的个人档案依据，可先了解该方向的岗位与招聘条件。')}</p><p class="caption-4">${focused.count?'收录 '+focused.count+' 条职位快照，当前招聘状态请进入岗位详情核对。':'当前暂无可展示的职位快照，可先了解岗位族。'}</p><div class="atlas-family-tags">${focused.families.map(f=>`<span class="caption-4">${esc(f.name)}</span>`).join('')}</div><button class="btn primary button-sm" data-action="cc-open-direction" data-id="${esc(focused.id)}">查看该方向岗位 →</button></section>`:'<div id="atlas-focus-panel" hidden></div>'}
+      <div class="cc-atlas-tools">${visible.length>4?`<button class="btn small" aria-expanded="${!!j.exploreMore}" data-action="cc-explore-more">${j.exploreMore?'收起更多岛屿':'探索其余 '+(visible.length-4)+' 个方向'}</button>`:''}
         <button class="btn small" data-action="cc-all-jobs">查看全部岗位 →</button></div>
-      <details class="cc-atlas-directory"><summary>完整岗位大类目录（${dirs.length}）</summary><div class="cc-job-actions">${dirs.map(link).join('')}</div></details>
+      <details class="cc-atlas-directory"><summary>完整职业方向目录（${dirs.length}）</summary><div class="cc-job-actions">${dirs.map(link).join('')}</div></details>
     </section>
     ${ccProfileBar(cp)}${(!state.profile.saved&&!cp.majorRaw)?`<form id="cc-quick-form" class="card cc-mini-form"><label>按专业快速探索 <input name="major" placeholder="例如 机械电子工程"></label><button class="btn small primary" type="submit">更新探索方向</button></form>`:''}
     ${action?`<section class="card cc-section cc-gap-line"><div><b>最该补：</b>${esc(action.skillName)} <span class="muted">· 关联 ${action.requiredByReqIds.length} 个目标岗位 · 约 ${action.hours} 小时${gaps.length>1?'；另有 '+gaps.slice(1).map(g=>esc(g.skillName)).join('、'):''}</span></div><div class="cc-job-actions"><button class="btn small" data-action="cc-open-job" data-tab="route" data-id="${esc(action.requiredByReqIds[0])}">看怎么补 →</button></div></section>`:''}
@@ -10742,6 +11368,7 @@ function renderTech(){
     <h1 class="page-title">定向情报背后，<em>是怎样跑起来的。</em></h1>
     <p class="page-sub">数据流、规则、评分与接口契约。前端原型以<b>规则引擎 v0</b> 真实跑通（可解释、零模型依赖）；下方为生产架构与演进路线。</p>
 
+    ${renderVoyageObservatory()}
     <div class="card tech-card">
       <h3 class="tech-h">① 数据流水线</h3>
       <p class="tech-sub">公开信息 → 结构化 → 画像匹配 → 排序推送 → 反馈回流。个人画像与公开政策库物理隔离，匹配在服务端完成。</p>
@@ -10979,15 +11606,133 @@ function renderChrome(){
     : `<div class="sp-name">档案未建立</div><div class="sp-meta">填一次，其他页面直接用。</div>
        <button class="btn small primary" style="margin-top:9px;width:100%" data-action="nav" data-module="profile">去建立档案 →</button>`;
 }
+
+/* Shared voyage context: the destination is a view, not a path preference. */
+let voyagePathContext = null;
+let voyageLastScope = null;
+let voyageTransitionTimer = null;
+function voyageRouteKey(){
+  if(state.module==='jobs'||state.module==='roadmap') return 'jiuye';
+  if(state.module==='abroad') return 'liuxue';
+  return state.module==='paths'?voyagePathContext:null;
+}
+function voyageContextInfo(){
+  const key=voyageRouteKey();
+  if(key&&VOYAGE_PORTS[key]) return {key,title:VOYAGE_PORTS[key].name+'海域',en:VOYAGE_PORTS[key].en,note:VOYAGE_PORTS[key].subtitle};
+  const places={
+    profile:['出发港','DEPARTURE HARBOR','整理课程与经历，准备下一段航程'],
+    evidence:['出发港','DEPARTURE HARBOR','把已有经历，整理成可核对的成果'],
+    preview:['出发港','DEPARTURE HARBOR','检查行囊，由你确认自己的起点'],
+    paths:['航线交汇处','CHOOSE YOUR COURSE','四条路径，可以探索，也可以并行'],
+    intel:['航行情报站','VOYAGE FIELD NOTES','看看同路人的经验，再决定下一步'],
+    conflict:['航线交汇处','CROSSING CURRENTS','把时间窗口与投入安排放在一起看'],
+    comps:['实践群岛','ISLANDS OF PRACTICE','探索能积累作品与经历的机会'],
+    tech:['航行观测站','BEHIND THE CHART','查看数据来源、依据与运行方式']
+  };
+  const [title,en,note]=places[state.module]||['航行途中','ON YOUR VOYAGE','从你的积累，继续向前'];
+  return {key:null,title,en,note};
+}
+function voyageMiniBoat(){
+  return `<svg viewBox="0 0 80 80" aria-hidden="true"><path d="M12 58Q40 76 70 53L62 67Q38 80 12 58Z" fill="#a16e50"/><path d="M40 9V64" stroke="#536b56" stroke-width="2"/><path d="M36 16L13 53 36 51Z" fill="#fffaf0" stroke="#d5d4bd"/><path d="M44 20V51L65 48Z" fill="#e6e8d5" stroke="#ced5bc"/><path d="M41 9L56 14 41 19Z" fill="#b78058"/></svg>`;
+}
+function renderVoyageContext(){
+  if(state.module==='dash') return '';
+  const info=voyageContextInfo();
+  const showRoutes=['paths','jobs','abroad','roadmap'].includes(state.module);
+  const miniature=info.key?voyageIslandSVG(info.key):voyageIslandSVG('baoyan');
+  return `<section class="voyage-context" aria-label="当前航行位置" tabindex="-1">
+    <div class="voyage-context-chart" aria-hidden="true"><span class="voyage-mini-island">${miniature}</span><span class="voyage-mini-route"></span><span class="voyage-mini-boat">${voyageMiniBoat()}</span><span class="voyage-mini-wave"></span></div>
+    <div class="voyage-context-copy"><span class="voyage-context-eyebrow">${info.en}</span><p class="voyage-context-title">${info.title}<span> / ${esc(MODULE_TITLES[state.module]||'大学航线')}</span></p><p class="voyage-context-note">${info.note}</p></div>
+    <button class="voyage-return" data-action="voyage-return">← 返回海图</button>
+    ${showRoutes?`<nav class="voyage-context-routes" aria-label="探索其他航线">${Object.entries(VOYAGE_PORTS).map(([key,port])=>`<button data-action="voyage-enter" data-destination="${key}" ${info.key===key?'aria-current="page"':''}><span class="voyage-route-dot"></span>${port.name}<span class="voyage-route-arrow" aria-hidden="true">↗</span></button>`).join('')}<span class="voyage-context-hint">切换视角，不改变关注路径</span></nav>`:''}
+  </section>`;
+}
+function voyageAnnounceTransition(){
+  document.getElementById('voyage-transition')?.remove();
+  clearTimeout(voyageTransitionTimer);
+  const info=state.module==='dash'?{title:'全景海图'}:voyageContextInfo();
+  const ribbon=document.createElement('div');
+  ribbon.id='voyage-transition';ribbon.className='voyage-transition';ribbon.setAttribute('aria-hidden','true');
+  ribbon.innerHTML='<span class="voyage-transition-boat">'+voyageMiniBoat()+'</span><span>'+(state.module==='dash'?'返回':'驶入')+info.title+'</span>';
+  document.body.append(ribbon);
+  voyageTransitionTimer=setTimeout(()=>ribbon.remove(),1000);
+}
+function voyageNavigateModule(module){
+  const employment=state.module==='jobs'||module==='jobs';
+  if(employment&&state.module!=='jobs'&&!history.state?.ccEmployment){
+    history.replaceState({ccEmployment:true,module:state.module,route:null,hash:location.hash,scrollY:window.scrollY},'');
+  }
+  state.module=module;closeOverlays();render(employment);window.scrollTo({top:0,behavior:'instant'});
+  if(module==='abroad') void loadAbroadPrograms();
+  document.querySelector(module==='dash'?'.voyage-island.is-selected':'.voyage-context')?.focus({preventScroll:true});
+}
+
+
+function syncVoyageNavigation(){
+  const sidebar=document.getElementById('sidebar'),toggle=document.getElementById('hamburger');
+  if(!sidebar||!toggle)return;
+  const mobile=matchMedia('(max-width:900px)').matches,open=sidebar.classList.contains('open');
+  sidebar.inert=mobile&&!open;
+  toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-controls','sidebar');toggle.setAttribute('aria-label',open?'收起导航':'打开导航');
+  sidebar.querySelectorAll('.nav-item').forEach(button=>{if(button.dataset.module===state.module)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');});
+}
+function renderVoyagePreparation(){
+  if(!['profile','evidence','preview'].includes(state.module))return '';
+  const p=state.profile,current=state.module==='preview'?4:state.module==='evidence'?2:state.profilePage;
+  const rows=[
+    ['基础档案',p.school&&p.major&&p.grade?'已录基础信息':'补充你的起点'],
+    ['专业与课程',p.courses.length+' 门课程记录'],
+    ['经历工坊',p.achievements.length+' 段经历记录'],
+    ['时间与成果',(p.schedules||[]).length+' 项日程 · 每周 '+p.weeklyHours+'h'],
+    ['本人确认',state.confirmed?(state.upstreamSync?.dirtySinceConfirm?'有更新待确认':'已有确认版本'):'草稿待确认']
+  ];
+  return `<section class="voyage-preparation" aria-label="出发准备导航"><div class="voyage-prep-caption"><span class="caption-4">DEPARTURE CHECKLIST / 出发准备</span><span class="caption-4">记录事实，最后由你确认</span></div><nav class="voyage-prep-steps" aria-label="出发准备步骤">${rows.map(([title,note],index)=>`<button data-action="voyage-prep-step" data-step="${index}" ${current===index?'aria-current="step"':''}><span class="voyage-step-number">${String(index+1).padStart(2,'0')}</span><span><strong>${title}</strong><small>${esc(note)}</small></span></button>`).join('')}</nav></section>`;
+}
+function renderVoyageActionRoute(cp){
+  const scope=state.profile.saved&&cp.personalized!==false?ccResolveRouteScope(cp):null;
+  const targets=(scope?.rawTargets||[]).map(id=>window.CC.REQ_BY_ID.get(id)).filter(Boolean);
+  const focus=scope?.focusSkillId?window.CC.skillName(scope.focusSkillId):null;
+  const tasks=(state.actionPlan||[]).filter(task=>task&&['job_gap','exp_intel'].includes(task.source));
+  const evidence=state.profile.achievements.filter(item=>item.verificationStatus==='user_confirmed'||item.verified);
+  const steps=[['target','目标港口',targets.length?targets.length+' 个已选岗位':'先选一个目标岗位'],['learn','本轮学习',focus||'等待目标与技能对表'],['deliver','实战交付',tasks.filter(task=>!task.done).length+' 项相关待办'],['evidence','成果入档',evidence.length+' 段已确认经历']];
+  return `<section class="voyage-action-route" aria-label="成长航段导航"><div class="voyage-route-heading"><span class="voyage-route-boat" aria-hidden="true">${voyageMiniBoat()}</span><div><span class="caption-4">ONE LEG AT A TIME / 一段一段向前</span><p class="title-3">选目标，补关键的一项，再把成果带回来。</p></div></div><nav>${steps.map(([key,title,note],index)=>`<button data-action="voyage-route-jump" data-section="${key}"><span class="voyage-step-number">${index+1}</span><strong>${title}</strong><small>${esc(note)}</small></button>`).join('')}</nav><p class="caption-4">导航用于查看步骤；行动完成与能力核验仍分别记录，不以点击次数计算进度。</p></section>`;
+}
+function renderVoyageIntelDesk(items){
+  const available=items.filter(item=>!state.intelDismissed.includes(item.id));
+  const saved=available.filter(item=>(state.intelSaved||[]).includes(item.id));
+  const adopted=(state.actionPlan||[]).filter(task=>task.source==='exp_intel');
+  return `<section class="voyage-station" aria-label="航行情报站概览"><span class="voyage-station-art" aria-hidden="true">${voyageIslandSVG('liuxue')}</span><div class="voyage-station-copy"><span class="caption-4">FIELD NOTES / 航行情报站</span><p class="title-3">把一条经验，变成下一步行动。</p><span class="caption-4">先核对原文与背景，再决定是否采用。</span></div><div class="voyage-station-stats"><span><strong>${available.length}</strong><small>条可用情报</small></span><button data-action="intel-savedonly" aria-pressed="${state.intel.savedOnly}"><strong>${saved.length}</strong><small>条已收藏 ↗</small></button><button data-action="nav" data-module="conflict"><strong>${adopted.length}</strong><small>项采纳行动 ↗</small></button></div></section>`;
+}
+function renderVoyagePracticeDesk(all){
+  const categories=[...new Set(all.map(comp=>comp.category).filter(Boolean))];
+  return `<section class="voyage-station" aria-label="实践补给站概览"><span class="voyage-station-art" aria-hidden="true">${voyageIslandSVG('jiuye')}</span><div class="voyage-station-copy"><span class="caption-4">PRACTICE HARBOR / 实践补给站</span><p class="title-3">挑一件能积累作品的事。</p><span class="caption-4">先看要求、来源和投入，再决定是否设为目标。</span></div><div class="voyage-station-stats"><span><strong>${all.length}</strong><small>项目录记录</small></span><span><strong>${(state.comps.targetIds||[]).length}</strong><small>项已选目标</small></span></div></section><details class="voyage-practice-directory"><summary>按实践类型浏览 · ${categories.length} 类</summary><nav aria-label="实践类型目录">${categories.map(category=>`<button data-action="voyage-comp-category" data-category="${esc(category)}" aria-pressed="${state.comps.category===category}"><strong>${esc(category)}</strong><span>${all.filter(comp=>comp.category===category).length} 项目录记录 ↗</span></button>`).join('')}</nav></details>`;
+}
+function renderVoyageObservatory(){
+  const data=window.CC_DATA;
+  return `<section class="voyage-observatory" aria-label="航行观测站"><span class="caption-4">BEHIND YOUR VOYAGE / 航行观测站</span><p class="title-3">每条建议，都应能回到它的来源。</p><div><span>岗位快照 <strong>${(data.jobs||[]).length}</strong></span><span>选校项目 <strong>${(data.studyAbroad?.programs||[]).length}</strong></span><span>已关注航线 <strong>${state.paths.length}</strong></span></div><p class="caption-4">这里展示当前内置快照与运行口径。具体招聘状态、申请要求和开放日期，请在对应条目核对来源。</p></section>`;
+}
+
 function render(pushNavigation=false){
   if(state.module==='diag') state.module='paths';
   if(state.module==='profile' && state.profilePage===2) state.profilePage=3;
   if(state.module==='jobs' && state.jobs.viewMode==='roadmap'){ state.module='roadmap'; state.jobs.viewMode='home'; }
   const previousScroll=window.scrollY;
-  renderChrome();
+  if(state.module!=='paths') voyagePathContext=null;
+  const nextScope=state.module+':'+(voyageRouteKey()||'');
+  const changedScope=voyageLastScope!==null&&voyageLastScope!==nextScope;
+  const sameScope=voyageLastScope===nextScope;
+  renderChrome();syncVoyageNavigation();
   const v = $('#view');
+  v.dataset.page=state.module;document.title=(MODULE_TITLES[state.module]||'大学航线')+' · 大学航线';
   const modFn = {dash:renderDash,profile:renderProfile,preview:renderPreview,paths:renderPaths,abroad:renderAbroad,intel:renderIntel,conflict:renderConflict,evidence:renderEvidence,jobs:renderJobs,roadmap:renderRoadmap,comps:renderComps,tech:renderTech}[state.module] || renderDash;
-  v.innerHTML = '<div class="view-enter">'+modFn()+'</div>';
+  const content=modFn();
+  v.innerHTML = '<div class="view-enter'+(sameScope?' voyage-still':'')+'">'+renderVoyageContext()+renderVoyagePreparation()+content+'</div>';
+  voyageLastScope=nextScope;
+  if(state.module==='conflict'){
+    const scroller=v.querySelector('.conflict-time-scroll');
+    if(scroller){scroller.scrollLeft=conflictCalendarView.scrollX;scroller.addEventListener('scroll',()=>{conflictCalendarView.scrollX=scroller.scrollLeft;},{passive:true});}
+  }
+  if(changedScope) voyageAnnounceTransition();
   ccRenderModal();
   save();
   ccWriteEmploymentHistory(pushNavigation,previousScroll);
@@ -11019,7 +11764,7 @@ function nextProgressTarget(){
 }
 
 /* ================= 海图首页 ================= */
-function renderHomeWeeklyDigestHTML(){
+function renderWeeklyDigestHTML(){
   const CC = window.CC;
   if(!CC?.buildWeeklyDigest) return '';
   const ranked = buildRankedExperiences().map(x => x.exp);
@@ -11029,13 +11774,13 @@ function renderHomeWeeklyDigestHTML(){
   const adoptedIds = new Set((state.actionPlan || []).filter(a => a.source === 'exp_intel').map(a => a.expId));
   return `<section id="weekly-exp-digest" style="margin-top:24px" aria-label="每周航线实战周报">
     <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:8px">
-      <div class="label" style="margin:0;font-size:15px;letter-spacing:1px">🧭 每周航线周报 · 同路人实战精选（限额 ${digest.length} 条 · 零软广防焦虑）</div>
+      <div class="label" style="margin:0;font-size:15px;letter-spacing:1px">本周航线精选 · ${digest.length} 条同路人经验</div>
       <div style="margin-left:auto;display:flex;gap:8px;align-items:center">
         <button type="button" class="btn small" data-action="intel-toggle-digest">${collapsed ? '展开本周精选 ↓' : '收起周报'}</button>
-        <button type="button" class="btn small primary" data-action="nav" data-module="intel">去实战情报库 →</button>
+        <button type="button" class="btn small" data-action="radar-open">查看航线提醒 ↗</button>
       </div>
     </div>
-    ${collapsed ? '<div class="muted" style="font-size:12.5px">本周精选已折叠收起，不制造信息流打扰；随时可展开或前往「实战情报」按需检索。</div>'
+    ${collapsed ? '<div class="muted" style="font-size:12.5px">本周精选已收起，可随时展开查看。</div>'
       : `<div class="exp-digest-grid">${digest.map(({slotLabel, item}) => {
         const adopted = adoptedIds.has(item.id);
         return `<article class="exp-digest-card" data-exp-id="${esc(item.id)}">
@@ -11055,62 +11800,127 @@ function renderHomeWeeklyDigestHTML(){
       }).join('')}</div>`}
   </section>`;
 }
+
+/* Voyage scene — exploration moves the camera, never personal progress. */
+let voyageDestination = null;
+let voyageLogOpen = false;
+const VOYAGE_PORTS = {
+  baoyan:{x:21,y:53,mx:23,my:46,name:'保研',en:'RESEARCH ISLE',subtitle:'向学术的深处',module:'paths',land:'#a8b8a0'},
+  kaoyan:{x:64,y:32,mx:74,my:44,name:'考研',en:'GRADUATE BAY',subtitle:'找到自己的方向',module:'paths',land:'#b1bba0'},
+  liuxue:{x:84,y:63,mx:77,my:72,name:'留学',en:'BEYOND THE SEA',subtitle:'去更远的地方',module:'abroad',land:'#a2b9ad'},
+  jiuye:{x:51,y:80,mx:26,my:78,name:'就业',en:'OPPORTUNITY PORT',subtitle:'让积累抵达现实',module:'jobs',land:'#9cb0a0'}
+};
+function voyageIslandSVG(key){
+  const outlines={
+    baoyan:'M-116 17Q-128-17-97-33Q-80-45-73-61Q-40-88-5-64Q21-68 48-48Q81-48 95-18Q132 13 99 36Q72 50 34 45Q6 70-30 52Q-80 66-96 43Z',
+    kaoyan:'M-108 22Q-139-6-107-28Q-85-49-58-44Q-48-78-12-69Q18-87 44-60Q53-45 88-41Q116-17 100 9Q119 34 78 45Q47 68 16 48Q-15 72-45 53Q-88 61-108 22Z',
+    liuxue:'M-103 28Q-130 0-106-24Q-106-57-68-50Q-42-81-8-69Q26-69 40-44Q74-62 98-34Q126-6 103 14Q122 44 82 48Q44 72 16 54Q-28 72-53 47Q-89 63-103 28Z',
+    jiuye:'M-114 20Q-139-14-105-34Q-90-65-55-50Q-34-75-1-62Q29-78 53-52Q85-58 97-23Q127-4 109 23Q99 56 62 47Q30 69-1 53Q-30 74-63 51Q-100 58-114 20Z'
+  };
+  const land=VOYAGE_PORTS[key].land;
+  const buildings=key==='baoyan'?`<g transform="translate(-20 -13)"><path d="M-35 15V-15H35V15Z" fill="#f5eee0"/><path d="M-43-15L0-37 43-15Z" fill="#607b6e"/><path d="M-43-15H43" stroke="#354e45" stroke-width="4"/><path d="M-24-10V14M-8-10V14M8-10V14M24-10V14" stroke="#d5ccae" stroke-width="6"/><path d="M-42 17H42" stroke="#ede4cf" stroke-width="6"/></g>`:key==='kaoyan'?`<g transform="translate(-12 -10)"><path d="M-29 17V-18H25V17Z" fill="#f5eee0"/><path d="M-34-18L-2-40 31-18Z" fill="#9c7157"/><path d="M-12 17V-4H2V17" fill="#637b6d"/><path d="M10-8V0M-22-8V0" stroke="#9dbaa9" stroke-width="5"/><path d="M30 20Q45-2 56-15" fill="none" stroke="#ded4b8" stroke-width="8"/></g>`:key==='liuxue'?`<g transform="translate(-12 -20)"><path d="M-9 35L-5-31H11L17 35Z" fill="#f9f3e6"/><path d="M-7 12H14M-6-7H13" stroke="#b36e50" stroke-width="9"/><path d="M-10-30H17V-43H-10Z" fill="#405e53"/><path d="M-14-43L3-56 21-43Z" fill="#9d6652"/><path d="M-2-39H8V-33H-2Z" fill="#f2d49b"/><path d="M3-57V-65" stroke="#405e53" stroke-width="2"/></g>`:`<g transform="translate(-20 -10)"><path d="M-30 21V-15L-9-26 12-15V21Z" fill="#f0e9d8"/><path d="M-35-14L-9-32 17-14Z" fill="#9d7057"/><path d="M19 20V-25H45V20Z" fill="#e2e3d0"/><path d="M16-25H48" stroke="#506e61" stroke-width="5"/><path d="M26-15H38M26-3H38M26 9H38" stroke="#8ca495" stroke-width="4"/><path d="M-17 20V4H-3V20" fill="#627d6f"/></g>`;
+  return `<svg viewBox="-160 -125 320 250" aria-hidden="true"><ellipse cx="0" cy="36" rx="136" ry="44" fill="#719c9a" opacity=".08"/><path d="${outlines[key]}" transform="translate(0 7) scale(1.12)" fill="none" stroke="#779c96" stroke-width="1" opacity=".28"/><path d="${outlines[key]}" transform="translate(0 4) scale(1.05)" fill="#d9d3b7"/><path d="${outlines[key]}" fill="${land}"/><path d="${outlines[key]}" transform="scale(.79)" fill="none" stroke="#809d86" opacity=".5"/><path d="M-77 29Q-42 6-6 27T77 16" fill="none" stroke="#dcd7bc" stroke-width="5" stroke-linecap="round"/><g fill="#577b67"><path d="M-81-6l11-29 11 29Z"/><path d="M52-14l10-30 12 30Z"/><path d="M70 1l9-25 10 25Z"/></g><g stroke="#536c58" stroke-width="2"><path d="M-70-6V5M63-14V-3M80 0V10"/></g>${buildings}<g fill="#d9dfc6"><circle cx="-40" cy="35" r="3"/><circle cx="45" cy="28" r="4"/><circle cx="-86" cy="17" r="2"/></g><path d="M20 48V67M37 46V67M17 59H40M17 65H40" fill="none" stroke="#a18c67" stroke-width="3"/></svg>`;
+}
+
+function voyageProgress(){
+  const p=state.profile;
+  const tasks=(state.actionPlan||[]).filter(t=>t&&t.id&&t.title);
+  const completed=tasks.filter(t=>t.done), pending=tasks.filter(t=>!t.done);
+  const hasDraft=Boolean(p.school.trim()||p.major.trim()||p.courses.length||p.achievements.length);
+  const dirty=Boolean(state.confirmed&&state.upstreamSync?.dirtySinceConfirm);
+  const stage=state.confirmed?(dirty?'档案待更新确认':'起点已确认'):hasDraft||p.saved?'整理行囊中':'等待出发';
+  // A bounded visual trail records checked actions; no admission or career score.
+  const travel=completed.length/(completed.length+5);
+  return {tasks,completed,pending,stage,dirty,hasDraft,x:51+12*travel,y:52.5-8*travel,mx:50+4*travel,my:60-3*travel};
+}
+function voyageTrail(progress){
+  const {x,y,mx,my,completed}=progress;
+  if(!completed.length) return '<g class="voyage-action-trail" aria-hidden="true"></g>';
+  const dots=completed.slice(-8).map((task,index)=>{
+    const n=completed.length-Math.min(8,completed.length)+index+1,t=n/(n+5);
+    return `<circle class="voyage-trail-desktop" cx="${510+120*t}" cy="${420-64*t}" r="3"><title>${esc(task.title)}</title></circle><circle class="voyage-trail-mobile" cx="${500+40*t}" cy="${480-24*t}" r="3"/>`;
+  }).join('');
+  return `<g class="voyage-action-trail" aria-hidden="true"><path class="voyage-trail-desktop" d="M510 420L${x*10} ${y*8}"/><path class="voyage-trail-mobile" d="M500 480L${mx*10} ${my*8}"/>${dots}</g>`;
+}
+function renderVoyageLog(progress,nextStep){
+  const p=state.profile;
+  const checklist=[
+    ['基础信息',Boolean(p.school.trim()&&p.major.trim()&&p.grade),p.school&&p.major?`${p.school} · ${p.major}`:'补充学校、专业和年级'],
+    ['课程与经历',Boolean(p.courses.length||p.achievements.length),`${p.courses.length} 门课程 · ${p.achievements.length} 段成果`],
+    ['本人确认',Boolean(state.confirmed),state.confirmed?(progress.dirty?'有新修改，等待再次确认':'已生成确认档案'):'尚未确认档案，当前内容为草稿']
+  ];
+  const taskRow=task=>`<label class="voyage-log-task ${task.done?'is-done':''}"><input type="checkbox" data-action="voyage-task-toggle" data-id="${esc(task.id)}" ${task.done?'checked':''}><span><strong>${esc(task.title)}</strong>${task.deadline?`<small>计划节点 · ${esc(task.deadline)}</small>`:''}${!task.done&&task.detail?`<small>${esc(task.detail)}</small>`:''}</span></label>`;
+  return `<div class="voyage-detail-top"><span class="caption-4">MY VOYAGE / 航行日志</span><button data-action="voyage-log-close" class="voyage-close" aria-label="收起航行日志">×</button></div>
+    <h2 class="heading-5">${progress.stage}</h2>
+    <div class="voyage-log-readiness">${checklist.map(([label,ready,detail])=>`<div><span class="voyage-log-check ${ready?'is-ready':''}" aria-label="${ready?'已有记录':'待补充'}">${ready?'✓':'○'}</span><span><strong>${label}</strong><small>${esc(detail)}</small></span></div>`).join('')}</div>
+    <div class="voyage-log-paths"><span class="caption-4">关注航线</span><p class="body-6">${state.paths.length?state.paths.filter(k=>PATHS[k]).map(k=>PATHS[k].name).join(' / '):'还没选定，四座岛都可以先探索'}</p></div>
+    <div class="voyage-log-count"><strong>${progress.completed.length}</strong><span>项行动已勾选完成</span><small>${progress.pending.length} 项待办</small></div>
+    ${progress.pending.length?`<div class="voyage-log-tasks"><span class="caption-4">下一段航程</span>${progress.pending.slice(0,2).map(taskRow).join('')}</div>`:`<div class="voyage-log-empty body-6">${progress.tasks.length?'当前行动已全部勾选完成。可以回顾记录，或继续探索新的目标。':'还没有行动任务。从岗位、选校或实战情报中加入具体行动后，会在这里看到下一步。'}</div>`}
+    ${progress.completed.length?`<details class="voyage-log-completed"><summary>回看已完成行动（${progress.completed.length}）</summary>${progress.completed.map(taskRow).join('')}</details>`:''}
+    <button class="btn primary button-sm" data-action="${progress.pending.length?'nav':'continue-progress'}" ${progress.pending.length?'data-module="paths"':''}>${progress.pending.length?'查看完整行动清单':esc(nextStep.label)} →</button>
+    <span class="caption-4 voyage-log-note">航迹仅记录你勾选完成的行动，不代表升学或就业完成度；取消勾选会同步更新。</span>`;
+}
+
+function renderVoyageScene(hasProgress,nextStep){
+  const selected=VOYAGE_PORTS[voyageDestination], path=selected&&PATHS[voyageDestination];
+  const progress=voyageProgress();
+  const routePaths=Object.entries(VOYAGE_PORTS).map(([key,port])=>`<path class="voyage-route ${key===voyageDestination?'is-selected':''}" d="M${progress.x*10} ${progress.y*8} Q${port.x*10} ${progress.y*8} ${port.x*10} ${port.y*8}"/><path class="voyage-route mobile-route ${key===voyageDestination?'is-selected':''}" d="M${progress.mx*10} ${progress.my*8} Q${port.mx*10} ${progress.my*8} ${port.mx*10} ${port.my*8}"/>`).join('');
+  return `<section class="voyage-scene ${selected?'has-destination':''} ${voyageLogOpen?'has-log':''}" aria-label="大学航线互动海图">
+    <div class="voyage-copy"><div class="voyage-eyebrow">YOUR NEXT CHAPTER / 大学航线</div><h1 class="heading-1">人生有很多航线。<br>从这里，<span>慢慢启航。</span></h1><p class="body-6">带上你的课程、经历与好奇心，<br>一起看看，下一站有哪些可能。</p><button class="btn primary button-sm" data-action="${hasProgress?'continue-progress':'start-new-profile'}">${hasProgress?'继续我的航线':'准备出发'} <span aria-hidden="true">↗</span></button><span class="voyage-copy-note caption-4">${hasProgress?esc(nextStep.label):'也可以先点一座岛，探索四条路径'}</span></div>
+    <div class="voyage-world" style="--camera-x:${selected?46-selected.x:0}%;--camera-y:${selected?55-selected.y:0}%;--camera-mx:${selected?(50-selected.mx)*.22:0}%;--camera-my:${selected?(58-selected.my)*.18:0}%;--camera-zoom:${selected?1.08:1}">
+      <svg class="voyage-water" viewBox="0 0 1000 800" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="voyage-grid" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="#769b93" stroke-width=".5" opacity=".13"/></pattern><pattern id="voyage-waves" width="140" height="110" patternUnits="userSpaceOnUse"><path d="M20 55q8-6 16 0t16 0" fill="none" stroke="#7daba4" stroke-width="1" opacity=".28"/></pattern></defs><rect width="1000" height="800" fill="url(#voyage-grid)"/><g class="voyage-wave-layer"><rect x="-140" y="0" width="1280" height="910" fill="url(#voyage-waves)"/></g><g fill="none" stroke="#8caea1" stroke-width="1" opacity=".25"><path d="M-100 650Q80 620 100 710T360 850"/><path d="M-100 665Q65 645 88 729T350 870"/><path d="M860-60Q790 90 900 110T1130 260"/><path d="M883-60Q820 65 920 90T1150 240"/></g>${routePaths}${voyageTrail(progress)}<g class="voyage-seabirds" fill="none" stroke="#668c7d" stroke-width="2" stroke-linecap="round"><path d="M350 300q6-7 12 0 6-7 12 0M374 317q4-5 8 0 4-5 8 0"/></g></svg>
+      ${Object.entries(VOYAGE_PORTS).map(([key,port],i)=>`<button class="voyage-island ${voyageDestination===key?'is-selected':''}" style="--island-x:${port.x}%;--island-y:${port.y}%;--island-mx:${port.mx}%;--island-my:${port.my}%" data-action="voyage-select" data-destination="${key}" aria-label="探索${port.name}航线" aria-expanded="${voyageDestination===key}" aria-controls="voyage-detail"><span class="voyage-island-art">${voyageIslandSVG(key)}</span><span class="voyage-port-name"><small>0${i+1} / ${port.en}</small><strong>${port.name}<span aria-hidden="true"> ↗</span></strong><span>${state.paths.includes(key)?'<i class="voyage-follow-dot"></i> 已关注 · ':''}${port.subtitle}</span></span></button>`).join('')}
+      <div class="voyage-vessel-position" style="--boat-x:${progress.x}%;--boat-y:${progress.y}%;--boat-mx:${progress.mx}%;--boat-my:${progress.my}%"><div class="voyage-boat" aria-label="你的帆船"><svg class="voyage-wake" viewBox="0 0 180 200" aria-hidden="true"><g fill="none" stroke="#fafbf1" stroke-width="2" opacity=".9"><path d="M88 95Q40 120 30 180M94 96Q135 130 153 187"/><path d="M87 108Q57 133 50 181M98 114Q122 143 130 178"/></g></svg><svg class="voyage-boat-art" viewBox="0 0 160 180" aria-hidden="true"><ellipse cx="78" cy="132" rx="44" ry="12" fill="#4f7e77" opacity=".13"/><path d="M40 116Q81 143 126 105L116 127Q75 156 40 116Z" fill="#9f6048"/><path d="M40 116Q78 133 126 105L107 101Q74 122 40 116Z" fill="#d6b78a"/><path d="M82 27V125" stroke="#5b6e58" stroke-width="3"/><path d="M77 38Q53 66 38 104L77 101Z" fill="#faf7e9" stroke="#e1ddc9"/><path d="M87 43L88 101 123 96Q103 68 87 43Z" fill="#eae9d7" stroke="#d9dcc9"/><path d="M83 26L105 33 83 39Z" fill="#bc7956"/><path d="M48 116L116 106" stroke="#f6e5bf" stroke-width="2"/></svg><button class="voyage-boat-label" data-action="voyage-log" aria-label="查看航行日志" aria-expanded="${voyageLogOpen}" aria-controls="voyage-detail">${progress.completed.length?'已记录 '+progress.completed.length+' 项行动':progress.stage} ↗</button></div></div>
+      <span class="voyage-sea-name">THE SEA OF POSSIBILITIES</span>
+    </div>
+    <div class="voyage-compass" aria-hidden="true"><span>N</span><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width=".7"/><circle cx="50" cy="50" r="30" fill="none" stroke="currentColor" stroke-width=".5" stroke-dasharray="1 5"/><path d="M50 12L56 48 50 88 44 52Z" fill="#638274"/><path d="M12 50L48 44 88 50 52 56Z" fill="#a7b6a4"/><circle cx="50" cy="50" r="3" fill="#f7f3e7"/></svg></div>
+    <button class="voyage-log-toggle" data-action="voyage-log" aria-expanded="${voyageLogOpen}" aria-controls="voyage-detail"><span>航行日志 ↗</span><small>${progress.stage}</small></button>
+    <section id="voyage-detail" class="voyage-detail ${voyageLogOpen?'voyage-log-panel':''}" ${selected||voyageLogOpen?'':'hidden'} aria-label="${voyageLogOpen?'航行日志':'航线介绍'}" tabindex="-1">${selected?`<div class="voyage-detail-top"><span class="caption-4">正在探索 / ${selected.en}</span><button data-action="voyage-reset" class="voyage-close" aria-label="返回全景海图">×</button></div><h2 class="heading-5">下一站，${selected.name}。</h2><p class="body-6">${path.focus}</p><p class="body-6">${selected.name==='保研'?'先了解推免资格、专业排名和科研准备，再确认适合自己的院校与机会。':selected.name==='考研'?'从目标专业与考试科目开始，结合可投入时间，安排自己的备考节奏。':selected.name==='留学'?'探索学校与项目，核对语言、成绩和背景要求，把准备放到时间线上。':'从已有课程和经历出发，探索职业方向，再对照真实岗位要求。'}</p><button class="btn primary button-sm" data-action="voyage-enter" data-destination="${voyageDestination}">进入${selected.name==='就业'?'岗位库':selected.name==='留学'?'选校库':'路径与诊断'} →</button><span class="caption-4">探索不会改变你的档案与任务进度</span>`:voyageLogOpen?renderVoyageLog(progress,nextStep):''}</section>
+    <div class="voyage-scene-footer"><span><i></i> ${selected?'探索航线':'起点海域'} <span class="voyage-footer-context"><b>/</b> 四种可能，随你探索</span></span><div class="voyage-footer-actions"><button class="voyage-intel-link" data-action="nav" data-module="intel">实战情报 ↗</button></div></div>
+  </section>`;
+}
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&(voyageDestination||voyageLogOpen)&&event.target.closest?.('.voyage-scene')){
+    const previous=voyageDestination; voyageDestination=null; voyageLogOpen=false;
+    updateVoyageScene(previous?'[data-destination="'+previous+'"]':'.voyage-log-toggle');
+  }
+});
+function updateVoyageScene(focusTarget){
+  const scene=document.querySelector('.voyage-scene');
+  if(!scene) return;
+  const p=state.profile, hasProgress=Boolean(p.saved||state.confirmed||p.school.trim()||p.major.trim()||p.courses.length||p.achievements.length);
+  const template=document.createElement('template');
+  template.innerHTML=renderVoyageScene(hasProgress,nextProgressTarget());
+  const next=template.content.firstElementChild;
+  // Keep the world mounted so camera transforms interpolate between destinations.
+  const world=scene.querySelector('.voyage-world');
+  world.style.cssText=next.querySelector('.voyage-world').style.cssText;
+  scene.className=next.className;
+  scene.querySelectorAll('.voyage-island').forEach(button=>{const active=button.dataset.destination===voyageDestination;button.classList.toggle('is-selected',active);button.setAttribute('aria-expanded',String(active));});
+  scene.querySelectorAll('.voyage-route').forEach((route,i)=>{const nextRoute=next.querySelectorAll('.voyage-route')[i];route.classList.toggle('is-selected',nextRoute.classList.contains('is-selected'));route.setAttribute('d',nextRoute.getAttribute('d'));});
+  const boat=scene.querySelector('.voyage-vessel-position'),nextBoat=next.querySelector('.voyage-vessel-position');
+  boat.style.cssText=nextBoat.style.cssText;
+  boat.querySelector('.voyage-boat-label').replaceWith(nextBoat.querySelector('.voyage-boat-label'));
+  scene.querySelector('.voyage-action-trail').replaceWith(next.querySelector('.voyage-action-trail'));
+  scene.querySelector('.voyage-log-toggle').replaceWith(next.querySelector('.voyage-log-toggle'));
+  const detail=scene.querySelector('.voyage-detail'),nextDetail=next.querySelector('.voyage-detail');
+  detail.innerHTML=nextDetail.innerHTML; detail.hidden=nextDetail.hidden;
+  detail.className=nextDetail.className; detail.setAttribute('aria-label',nextDetail.getAttribute('aria-label'));
+  scene.querySelector('.voyage-scene-footer').replaceWith(next.querySelector('.voyage-scene-footer'));
+  if(focusTarget==='detail'){
+    detail.focus({preventScroll:true});
+    if(matchMedia('(max-width:740px)').matches) detail.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'center'});
+  }
+  else if(focusTarget){
+    const target=scene.querySelector(focusTarget); target?.focus({preventScroll:true});
+    if((focusTarget.startsWith('[data-destination')||focusTarget==='.voyage-log-toggle')&&matchMedia('(max-width:740px)').matches) scene.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});
+  }
+}
+
 function renderDash(){
   const p = state.profile;
   const hasProgress = Boolean(p.saved || state.confirmed || p.school.trim() || p.major.trim() || p.courses.length || p.achievements.length);
-  const nextStep = nextProgressTarget();
-  const counts = PATH_ORDER.map(k=>{
-    const nh = nextHard(k), on = state.paths.includes(k), d = nh?daysTo(nh.date):null;
-    return `<div class="count-card ${PATHS[k].tone} ${on?'':'dim'}">
-      <span class="cc-flag ${on?'on':'off'}">${on?'已关注':'可探索'}</span>
-      <div class="cc-name">${PATHS[k].name}</div>
-      <div class="cc-days num">${d!=null?d:'—'}<small>天</small></div>
-      <div class="cc-event">${nh?'距「<b>'+nh.e+'</b>」 · '+nh.t:'窗口已过或未定'}</div>
-    </div>`;
-  }).join('');
-  const items = radarItems();
-  const filtered = state.dashFilter==='all'?items:items.filter(i=>i.type===state.dashFilter);
-  return `
-  <div class="kicker">大学航线 · 打破升学与求职信息差</div>
-  <h1 class="page-title">把看不见的赛跑，<em>摊在同一张海图上。</em></h1>
-  <p class="page-sub">保研、考研、留学、就业——不替你把路定死，只把每条路的真实门槛、剩余窗口与可能性摆在你面前。</p>
-  <div class="dash-hero" style="grid-template-columns:1fr">
-    <div class="hero-card">
-      <div class="kicker">${hasProgress ? '我的档案进度' : '我的起点'}</div>
-      ${hasProgress?`
-        <h2>${esc(p.school || '学校待填写')} · ${esc(p.major || '专业待确认')}</h2>
-        <p style="font-size:13.5px;color:#cfe6d6;position:relative">${esc(p.grade || '年级待填')} · ${tlGradYear()} 届${p.rank&&p.rankTotal?` · 排名 ${p.rank}/${p.rankTotal}（前 ${(pct(p)*100).toFixed(1)}%）`:''}${p.gpa!=null?` · 均分 ${p.gpa}`:''} · 每周可投入 ${p.weeklyHours}h</p>
-        <div class="hero-meta">
-          <span class="hero-chip">${state.confirmed ? '✓ 已确认归档' : '📝 草稿待确认'}</span>
-          <span class="hero-chip">课程 ${p.courses.length} 门</span>
-          <span class="hero-chip">成果 ${p.achievements.length} 段</span>
-          ${state.paths.map(k=>`<span class="hero-chip" style="border-color:${PATHS[k].color};color:#fff;background:${PATHS[k].color}55">${PATHS[k].name}</span>`).join('')||'<span class="hero-chip">去探索四条路径可能性</span>'}
-        </div>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;position:relative">
-          <button class="btn primary" style="margin-top:0" data-action="continue-progress">▶ 继续上次进度 · ${esc(nextStep.label)} →</button>
-          <button class="btn" style="margin-top:0;background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)" data-action="nav" data-module="paths">路径与诊断</button>
-          <button class="btn" style="margin-top:0;background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)" data-action="nav" data-module="conflict">冲突海图</button>
-        </div>
-      `:`
-        <h2>先知道你在哪，才能看清你有多少种可能。</h2>
-        <p style="font-size:13.5px;color:#cfe6d6;position:relative">从你已有的信息开始：填一下学校、专业和修过的课程。有简历的话，可以直接导入生成草稿；没有也没关系，课程作业和课设同样能起步。</p>
-        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;position:relative">
-          <button class="btn primary" style="margin-top:0" data-action="start-new-profile">✨ 新建个人档案 →</button>
-          <button class="btn" style="margin-top:0;background:#fff;color:#122b24;border-color:#fff;font-weight:800" data-action="cc-open-resume-import">📄 导入简历提取草稿</button>
-          <button class="btn" style="margin-top:0;background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)" data-action="demo-fill">先用演示档案体验</button>
-        </div>
-      `}
-    </div>
-  </div>
-  <div class="label" style="margin:22px 0 10px;font-size:15px;letter-spacing:1px">四路倒计时 · 下一个关键节点（${tlGradYear()} 届）</div>
-  <div class="grid4 stagger">${counts}</div>
-  ${renderHomeWeeklyDigestHTML()}
-  <div style="display:flex;align-items:center;gap:12px;margin:26px 0 12px;flex-wrap:wrap">
-    <div class="label" style="margin:0;font-size:15px;letter-spacing:1px">📡 信息雷达 · 帮你留意容易错过的</div>
-    <button class="btn small" data-action="radar-open" style="margin-left:auto">查看全部推送</button>
-  </div>
-  <div class="filter-row radar-chips">${Object.entries(RADAR_TYPES).map(([k,v])=>`<button class="fchip ${state.dashFilter===k?'on':''}" data-action="dash-filter" data-f="${k}">${v}</button>`).join('')}</div>
-  <div class="radar-feed stagger">${filtered.length?filtered.map(i=>radarItemHTML(i,true)).join(''):'<div class="empty"><div class="big">🌊</div><h3>这一类暂时没有推送</h3><p>换个分类看看，或前往「定向情报」按路径查看。</p></div>'}</div>`;
+  return renderVoyageScene(hasProgress,nextProgressTarget());
 }
 
 /* ================= 建立个人事实档案 ================= */
@@ -11411,7 +12221,7 @@ function renderProfile(){
   const nextLbl = pg < 3 ? `下一步：${PROFILE_PAGES[pg+1]} →` : (gate.passed ? '进入档案预览 →' : '未填项稍后补充 · 进入档案预览 →');
   return `
   <div class="kicker">建立个人档案</div>
-  <h1 class="page-title">档案填一次，<em>后面每条路都用得上。</em></h1>
+  <h1 class="page-title">先整理行囊，<em>再看远方的航线。</em></h1>
   <p class="page-sub">学校、成绩、课程、做过的事——想到多少先填多少，拿不准的可以留空；有简历的话也能直接导入，先出草稿再核对。系统给的建议，同样要你点头才算数。</p>
   <div style="display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap;align-items:center">
     <button class="btn small primary" data-action="cc-open-resume-import">📄 导入整份简历提取草稿</button>
@@ -12041,6 +12851,55 @@ function renderAbroadCaseCardHTML(item, progById, schoolOf) {
   </li>`;
 }
 
+
+let abroadSeaPage=0;
+let abroadSchoolFocus='';
+let abroadMapDetailOrigin='';
+function abroadSchoolGroups(matches,schoolOf){
+  const groups=new Map();
+  matches.forEach(match=>{
+    const school=schoolOf(match.program),id=school?.id||match.program.universityId||'unknown';
+    if(!groups.has(id)) groups.set(id,{id,school,matches:[]});
+    groups.get(id).matches.push(match);
+  });
+  return [...groups.values()];
+}
+function renderAbroadSchoolPanel(group){
+  if(!group) return '<div id="abroad-school-panel" hidden></div>';
+  const school=group.school,name=school?.nameZh||school?.nameEn||'院校信息待核实';
+  const prefs=state.abroadPrefs;
+  return `<section id="abroad-school-panel" class="abroad-school-panel" aria-label="院校项目摘要" tabindex="-1">
+    <div class="atlas-focus-heading"><div><span class="caption-4">${esc(abroadRegion[school?.region]||'地区待核实')} / 选校探索</span><h2 class="heading-5">${esc(name)}</h2><p class="body-6">${group.matches.length} 个项目符合当前筛选 · 先核对要求，再决定是否加入清单</p></div><button class="btn small" data-action="abroad-school-dismiss">收起 ×</button></div>
+    <div class="abroad-map-programs">${group.matches.slice(0,3).map(match=>{
+      const {program,eligibility,audit}=match,saved=prefs.savedIds.includes(program.id),compared=abroadView.compareIds.includes(program.id);
+      const missing=audit?.missing||[];
+      const prerequisite=!(program.prereqCourseTags||[]).length?'未列出强制先修课要求':missing.length?'档案中有 '+missing.length+' 项先修要求待补充或核对':'当前课表已覆盖所列先修要求';
+      return `<article class="abroad-map-program"><div class="abroad-map-program-top"><span class="caption-4">${esc(abroadDiscipline[program.discipline]||'学科待核实')}</span><span class="abroad-map-status">${esc(abroadEligibility[eligibility?.status]||'待核实')}</span></div><h3 class="title-3">${esc(program.titleZh||program.titleEn)}</h3><dl><div><dt>学制</dt><dd>${program.durationMonths!=null?esc(program.durationMonths)+' 个月':'待核实'}</dd></div><div><dt>语言</dt><dd>${esc(abroadLanguagePolicy[program.langPolicy]||'以官网章程为准')}${program.ieltsOverall?' · IELTS '+esc(program.ieltsOverall):''}</dd></div><div><dt>先修课</dt><dd>${esc(prerequisite)}</dd></div></dl><p class="caption-4">快照核验 ${esc(String(program.verifiedAt||'待核实').slice(0,10))}${/^https?:\/\//.test(program.officialUrl||'')?` · <a href="${esc(program.officialUrl)}" target="_blank" rel="noopener noreferrer">院校官网 ↗</a>`:''}</p><div class="abroad-map-program-actions"><button class="btn small primary" data-action="abroad-detail" data-id="${esc(program.id)}" data-map-origin="${esc(group.id)}">查看项目要求 →</button><button class="btn small" data-action="abroad-compare" data-id="${esc(program.id)}" aria-pressed="${compared}">${compared?'移出对比':'加入对比'}</button><button class="btn small" data-action="abroad-save" data-id="${esc(program.id)}" aria-pressed="${saved}">${saved?'移出清单':'加入清单'}</button></div></article>`;
+    }).join('')}</div>
+    <div class="abroad-map-panel-footer"><span class="caption-4">${group.matches.length>3?'当前展示前 3 个项目，可到列表查看该校全部筛选结果。':'条件状态来自现有档案核对，不代表录取承诺。'}</span><div><button class="btn small" data-action="abroad-school-list" data-school="${esc(group.id)}">查看该校项目列表 ↗</button><button class="btn small" data-action="abroad-tab" data-tab="compare">打开对比（${abroadView.compareIds.length}/4）</button></div></div>
+  </section>`;
+}
+function renderAbroadArchipelago(matches,schoolOf,profile){
+  const groups=abroadSchoolGroups(matches,schoolOf),pageCount=Math.max(1,Math.ceil(groups.length/4));
+  const focusIndex=groups.findIndex(group=>group.id===abroadSchoolFocus);
+  if(focusIndex>=0) abroadSeaPage=Math.floor(focusIndex/4);
+  abroadSeaPage=Math.max(0,Math.min(abroadSeaPage,pageCount-1));
+  const subset=groups.slice(abroadSeaPage*4,abroadSeaPage*4+4);
+  const positions={1:[[50,18,50,18]],2:[[24,50,24,19],[76,50,76,81]],3:[[50,18,50,18],[76,76,76,81],[24,76,24,81]],4:[[24,23,24,19],[76,23,76,19],[76,77,76,81],[24,77,24,81]]};
+  const nodes=subset.map((group,index)=>{const [x,y,mx,my]=(positions[subset.length]||positions[4])[index];return {...group,index:abroadSeaPage*4+index,x,y,mx,my};});
+  const options=(values,value,placeholder)=>`<option value="">${placeholder}</option>`+Object.entries(values).map(([key,label])=>`<option value="${key}" ${key===value?'selected':''}>${esc(label)}</option>`).join('');
+  const remainingFilters=state.abroadPrefs.budgetRmb!=null||abroadView.onlySaved;
+  return `<section class="abroad-archipelago" aria-label="选校群岛">
+    <div class="home-section-head"><div><span class="caption-4">EXPLORE YOUR NEXT HARBOR</span><h2 class="heading-5">从一座学校岛屿开始。</h2></div><button class="btn small" data-action="abroad-tab" data-tab="programs">项目列表 ↗</button></div>
+    <form data-abroad-map-form class="abroad-map-filters"><label>学校或项目<input type="search" name="q" placeholder="搜索学校或项目名称" value="${esc(abroadView.q)}"></label><label>国家/地区<select name="region">${options(abroadRegion,abroadView.region,'全部地区')}</select></label><label>学科方向<select name="discipline">${options(abroadDiscipline,abroadView.discipline,'全部学科')}</select></label><button class="btn small primary" type="submit">探索群岛 →</button>${abroadView.q||abroadView.region||abroadView.discipline?'<button class="btn small" data-action="abroad-map-reset" type="button">清空海图筛选</button>':''}</form>
+    ${remainingFilters?'<p class="caption-4 abroad-map-inherited-filter">当前沿用项目库的预算或清单筛选。<button class="cc-link-btn" data-action="abroad-tab" data-tab="programs">调整完整筛选 ↗</button></p>':''}
+    <div class="career-chart abroad-chart ${groups.length?'career-orbit':''} ${focusIndex>=0?'has-focus':''}" tabindex="-1" aria-label="选校群岛示意海图"><div class="career-sea-lines" aria-hidden="true"></div><span class="career-chart-number">CHART 03<br>选校群岛</span><div class="career-chart-stage" style="--career-orbit-height:${subset.length===1||subset.length===3?704:640}px"><div class="career-harbor"><span class="career-harbor-boat" aria-hidden="true">${voyageMiniBoat()}</span><div><span class="career-chart-eyebrow">我的起点</span><strong title="${esc(profile.major||'自由探索')}">${esc(profile.major||'自由探索')}</strong><span class="caption-4">从这里，探索下一站</span></div></div>
+      ${nodes.length?`<div class="career-islands"><svg class="career-course-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">${nodes.map(n=>`<path class="career-course-desktop ${n.id===abroadSchoolFocus?'is-focused':''}" d="M50 50Q${n.x} 50 ${n.x} ${n.y}"/><path class="career-course-mobile ${n.id===abroadSchoolFocus?'is-focused':''}" d="M50 50Q${n.mx} 50 ${n.mx} ${n.my}"/>`).join('')}</svg>${nodes.map(n=>{const name=n.school?.nameZh||n.school?.nameEn||'院校信息待核实',saved=n.matches.filter(m=>state.abroadPrefs.savedIds.includes(m.program.id)).length;return `<button type="button" class="cc-atlas-star career-island ${n.id===abroadSchoolFocus?'is-focused':''}" style="--orbit-x:${n.x}%;--orbit-y:${n.y}%;--orbit-mx:${n.mx}%;--orbit-my:${n.my}%" data-action="abroad-school-focus" data-school="${esc(n.id)}" aria-expanded="${n.id===abroadSchoolFocus}" aria-controls="abroad-school-panel" title="${esc(name)}"><span class="career-island-art">${voyageIslandSVG(['baoyan','kaoyan','jiuye','liuxue'][n.index%4])}</span><span class="career-island-index">ISLAND ${String(n.index+1).padStart(2,'0')}<span class="career-island-tag">${esc(abroadRegion[n.school?.region]||'地区待核实')}</span></span><strong>${esc(name)}</strong><span class="career-island-count">${n.matches.length} 个项目${saved?' · 清单 '+saved+' 项':''}</span></button>`}).join('')}</div>`:'<div class="career-chart-empty body-6">没有符合当前筛选条件的学校。可以清空海图筛选，或到项目列表调整预算与清单范围。</div>'}
+    </div>${pageCount>1?`<nav class="career-sea-pagination" aria-label="切换选校海域"><button data-action="abroad-sea-page" data-page="${abroadSeaPage-1}" ${abroadSeaPage===0?'disabled':''}>← 上一片海域</button><span>海域 ${abroadSeaPage+1} / ${pageCount}</span><button data-action="abroad-sea-page" data-page="${abroadSeaPage+1}" ${abroadSeaPage===pageCount-1?'disabled':''}>下一片海域 →</button></nav>`:''}<p class="career-chart-legend caption-4"><span><i></i> ${groups.length} 所学校 · ${matches.length} 个项目符合筛选</span><span>位置仅作示意 · 申请要求以详情和院校官网为准</span></p></div>
+    ${renderAbroadSchoolPanel(groups.find(group=>group.id===abroadSchoolFocus))}
+  </section>`;
+}
+
 function renderAbroad() {
   const CC = window.CC;
   const { profile, cases, ranked: allMatches, schoolOf } = abroadMatches();
@@ -12048,7 +12907,6 @@ function renderAbroad() {
   const userMajorCode = CC.normalizeAbroadMajor(profile.major || '');
   const majorKnown = Boolean(userMajorCode && userMajorCode !== 'other');
   const majorAlignedOf = m => Boolean(majorKnown && (m.program.allowedMajors || []).includes(userMajorCode));
-  const alignedCountOf = dKey => allMatches.filter(m => m.program.discipline === dKey && majorAlignedOf(m)).length;
   const progById = new Map(allMatches.map(m => [m.program.id, m.program]));
   const options = (map, value, placeholder) => '<option value="">' + placeholder + '</option>' +
     Object.entries(map).map(([id, label]) => `<option value="${id}" ${id === value ? 'selected' : ''}>${label}</option>`).join('');
@@ -12088,7 +12946,7 @@ function renderAbroad() {
   // Sub-navigation: overview first, full library second
   const tabCount = n => `<span class="tag" style="margin:0;font-size:10.5px;padding:0 6px">${n}</span>`;
   const subNav = `<div class="seg cc-abroad-tabs" role="tablist" aria-label="留学选校子视图" style="margin-bottom:16px">
-    <button type="button" class="${activeTab === 'overview' ? 'on' : ''}" data-action="abroad-tab" data-tab="overview">选校概览</button>
+    <button type="button" class="${activeTab === 'overview' ? 'on' : ''}" data-action="abroad-tab" data-tab="overview">选校海图</button>
     <button type="button" class="${activeTab === 'programs' ? 'on' : ''}" data-action="abroad-tab" data-tab="programs">项目库 ${tabCount(ranked.length)}</button>
     <button type="button" class="${activeTab === 'cases' ? 'on' : ''}" data-action="abroad-tab" data-tab="cases">真实案例 ${tabCount(cases.length)}</button>
     <button type="button" class="${activeTab === 'compare' ? 'on' : ''}" data-action="abroad-tab" data-tab="compare">横向对比 ${abroadView.compareIds.length ? tabCount(`${abroadView.compareIds.length}/4`) : ''}</button>
@@ -12238,50 +13096,10 @@ function renderAbroad() {
       </div>
     </article>`;
   };
-  const discCardHTML = dKey => {
-    const inDisc = allMatches.filter(m => m.program.discipline === dKey);
-    const openCnt = inDisc.filter(m => m.band !== 'blocked').length;
-    const alignedCnt = alignedCountOf(dKey);
-    return `<button type="button" class="card flat" data-action="abroad-disc" data-disc="${dKey}" style="text-align:left;padding:11px 13px;border:1.5px solid var(--line);background:var(--paper)">
-      <div style="font-weight:800;font-size:13.5px;color:var(--accent-deep)">${esc(abroadDiscipline[dKey])}</div>
-      <div style="font-size:12px;color:var(--muted);margin-top:4px">在库 <b>${inDisc.length}</b> 项 · 可申/待补 <b>${openCnt}</b> 项</div>
-      ${alignedCnt ? `<div style="font-size:11.5px;color:var(--green);font-weight:700;margin-top:3px">本专业可申 ${alignedCnt} 项</div>` : ''}
-    </button>`;
-  };
-
-  const discOrder = Object.keys(abroadDiscipline).map((k, i) => ({ k, i }))
-    .sort((a, b) => alignedCountOf(b.k) - alignedCountOf(a.k) || a.i - b.i).map(o => o.k);
-  const discRank = Object.fromEntries(discOrder.map((k, i) => [k, i]));
-
   if (activeTab === 'overview') {
-    const picks = allMatches.slice().sort((a, b) =>
-      Number(a.band === 'blocked') - Number(b.band === 'blocked') ||
-      (majorKnown ? discRank[a.program.discipline] - discRank[b.program.discipline] : 0) ||
-      Number(!majorAlignedOf(a)) - Number(!majorAlignedOf(b)) ||
-      b.score - a.score || a.program.id.localeCompare(b.program.id)).slice(0, 3);
-    mainBody = `<div class="stagger">
-      <section class="cc-section" aria-label="学科赛道总览">
-        <div class="cc-job-top cc-sec-head"><h2>按学科赛道看</h2><button class="btn small" data-action="abroad-tab" data-tab="programs">打开完整项目库 →</button></div>
-        <div class="cc-direction-grid" style="grid-template-columns:repeat(auto-fit,minmax(168px,1fr));margin:8px 0 0">${discOrder.map(k=>discCardHTML(k)).join('')}</div>
-      </section>
-      ${picks.length ? `<section class="cc-section" aria-label="值得看的项目">
-        <div class="cc-job-top cc-sec-head"><h2>值得看的项目</h2><button class="btn small primary" data-action="abroad-tab" data-tab="programs">查看全部 ${allMatches.length} 个项目 →</button></div>
-        <p class="muted" style="margin:2px 0 10px;font-size:12.5px">${state.profile.saved
-          ? (majorKnown
-            ? `已按本科专业「${esc(profile.major)} · ${esc(abroadMajor[userMajorCode] || '')}」排序：先列与你专业最相关的学科赛道，同赛道内本专业可申的项目在前，其余按均分、课表先修和预算匹配分兜底。`
-            : '按你的院校梯度、均分、课表先修和预算匹配分排序；专业在当前项目库里没有专门口径，跨专业项目也会一并列出。')
-          : '先按项目库匹配度挑选；保存档案后会按你的专业、课表和均分重排。'}</p>
-        <div>${picks.map(programCardHTML).join('')}</div>
-      </section>` : '<div class="card empty"><h3>暂无可展示的已核验项目</h3><p>可以先去补充档案，或到项目库放宽条件浏览。</p></div>'}
-    </div>
-    ${shortlist.length ? `<section class="card" style="margin-bottom:14px;padding:13px 18px;background:var(--soft)">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap">
-        <div><b>📋 我的选校分布：</b>${Object.entries(abroadBand).map(([band,count]) => abroadBand[band] + ' ' + count + ' 项').join(' · ')}
-        ${!bandCounts.match && !bandCounts.safety ? ' <span style="color:var(--red);font-weight:700">· 清单暂无达到稳妥或保底参考条件的项目，请核对档案与申请要求。</span>' : ''}</div>
-        <button type="button" class="btn small" data-action="abroad-tab" data-tab="shortlist">打开冲稳保看板 →</button>
-      </div>
-    </section>` : ''}
-    ${detail}`;
+    mainBody = `${renderAbroadArchipelago(ranked,schoolOf,profile)}
+      ${shortlist.length?`<div class="abroad-map-shortlist"><span class="body-6">我的选校清单 · 已保存 ${shortlist.length} 个项目</span><button class="btn small" data-action="abroad-tab" data-tab="shortlist">查看清单与申请进度 ↗</button></div>`:''}
+      ${detail}`;
   } else if (activeTab === 'cases') {
     const f = abroadCaseFilters;
     const enrichedCases = cases.filter(item => {
@@ -12479,7 +13297,7 @@ function renderAbroad() {
 
   return `${upstreamSyncBannerHTML()}
     <div class="kicker">留学·选校与开源案例库 · 零中介留资 · 课表级先修核验 · Offer/Rej 双样本对标</div>
-    <h1 class="page-title">不留手机号，<em>直接看清你的课表、预算和均分能申哪所学校。</em></h1>
+    <h1 class="page-title">从你的起点，<em>探索学校与项目。</em></h1>
     <p class="page-sub">聚合全球 <b>${(window.CC_DATA.studyAbroad?.universities || []).length}</b> 所权威高校官网章程与开源《飞跃手册》录取/被拒双样本案例，自动用你已录的本科学位课表核对欧陆 ECTS 与港新英美先修课，告别商业中介返佣偏科与“保录取”焦虑话术。</p>
     ${inheritedBar}
     ${subNav}
@@ -12488,6 +13306,15 @@ function renderAbroad() {
 }
 
 document.addEventListener('submit', event => {
+  if(event.target.matches('[data-abroad-map-form]')){
+    event.preventDefault();const fields=new FormData(event.target);
+    abroadView.q=String(fields.get('q')||'').trim();
+    const region=String(fields.get('region')||''),discipline=String(fields.get('discipline')||'');
+    abroadView.region=Object.hasOwn(abroadRegion,region)?region:'';
+    abroadView.discipline=Object.hasOwn(abroadDiscipline,discipline)?discipline:'';
+    abroadSeaPage=0;abroadSchoolFocus='';abroadView.selected='';render();
+    document.querySelector('.abroad-chart')?.focus({preventScroll:true});return;
+  }
   if (event.target.matches('[data-abroad-case-form]')) {
     event.preventDefault();
     const fields = new FormData(event.target);
@@ -12521,9 +13348,9 @@ document.addEventListener('submit', event => {
 function renderPaths(){
   const cards = PATH_ORDER.map(k=>{
     const P = PATHS[k], sel = state.paths.includes(k);
-    return `<button class="path-opt ${P.tone} ${sel?'sel':''}" data-action="path-toggle" data-path="${k}" aria-pressed="${sel}">
+    return `<button class="path-opt ${P.tone} ${sel?'sel':''} ${voyagePathContext===k?'voyage-exploring':''}" data-action="path-toggle" data-path="${k}" aria-pressed="${sel}">
       <span class="pcheck">✓</span>
-      <span class="pn">${P.name}</span>
+      <span class="pn">${P.name}${voyagePathContext===k?'<small class="voyage-path-note">当前浏览</small>':''}</span>
       <span class="pd">${P.short}</span>
       <span class="pw"><b>重点看：</b>${P.focus}</span>
     </button>`;
@@ -12798,10 +13625,11 @@ function renderIntel(){
   const unread = all.filter(i=>!state.intelRead.includes(i.id)&&!state.intelDismissed.includes(i.id)).length;
   const catCounts = {}; all.forEach(i=>{ if(!state.intelDismissed.includes(i.id)) catCounts[i.cat]=(catCounts[i.cat]||0)+1; });
   const dismissed = state.intelDismissed.length;
-  const updatedAt = window.CC?.DATA?.experienceIntel?.updatedAt || fmtDate(TODAY);
-  return `<div class="kicker">实战情报 · 零软广多源提纯 · 同起点对标</div>
-    <h1 class="page-title">前辈走通的实战经验，<em>按你的起点与缺口送到面前。</em></h1>
-    <p class="page-sub">每周从牛客、知乎、小红书、GitHub 开源经验仓与高校官网自动提纯指导性复盘，剥离卖课引流与幸存者偏差焦虑——看中哪条，一键变成你本周的具体行动。当前共 <b>${all.filter(i=>!state.intelDismissed.includes(i.id)).length}</b> 条可用情报（最近快照核验：${esc(updatedAt)}）。</p>
+  const updatedAt = window.CC?.DATA?.experienceIntel?.updatedAt || '';
+  return `<div class="kicker">实战情报 · 航行情报站</div>
+    <h1 class="page-title">看看同路人的记录，<em>找到自己的下一步。</em></h1>
+    <p class="page-sub">查看已收录的经验与原始来源，结合你的起点判断是否适用。当前有 <b>${all.filter(item=>!state.intelDismissed.includes(item.id)).length}</b> 条可用情报${updatedAt?'，快照更新时间：'+esc(updatedAt):'，快照更新时间待核实'}。</p>
+    ${renderVoyageIntelDesk(all)}
 
     ${(!p.saved || !state.paths.length) ? `<div class="boundary" style="margin-bottom:14px">
       <span class="b-ico">🧭</span>
@@ -12813,6 +13641,7 @@ function renderIntel(){
       </div>
     </div>` : ''}
 
+    ${renderWeeklyDigestHTML()}
     <div class="card intel-toolbar">
       <input type="search" id="intel-search" class="input" placeholder="搜索面经追问 / 企业 / 院校梯度 / 技能词…" value="${esc(f.q)}" style="flex:1;min-width:180px">
       <select class="select" data-field="intel.path" style="width:auto" aria-label="按路径筛选">
@@ -12846,210 +13675,108 @@ function renderIntel(){
 
     <div id="intel-feed" class="intel-feed">${intelFeedHTML()}</div>
 
-    <div class="boundary"><span class="b-ico">🧠</span><div>当前由 <b><code>intel-rank-2.0</code> 六维同构精排 + MMR 多样性重排引擎</b> 驱动（同侪起点相似度 22% · 个人缺口互补 20% · 路径契合 25% · 指导纯度 15% · 半衰期时效 10% · 学制窗口 8%）。你的点击反馈仅加密保存在本机保险箱。查看采集健康漏斗与公式实时拆解：<button class="btn btn-sm btn-ghost" data-action="nav" data-module="tech" style="padding:2px 8px">引擎与技术 →</button></div></div>`;
+    <details class="voyage-method-notes"><summary>查看情报排序依据与采集状态</summary>    <div class="boundary"><span class="b-ico">🧠</span><div>当前由 <b><code>intel-rank-2.0</code> 六维同构精排 + MMR 多样性重排引擎</b> 驱动（同侪起点相似度 22% · 个人缺口互补 20% · 路径契合 25% · 指导纯度 15% · 半衰期时效 10% · 学制窗口 8%）。你的点击反馈仅加密保存在本机保险箱。查看采集健康漏斗与公式实时拆解：<button class="btn btn-sm btn-ghost" data-action="nav" data-module="tech" style="padding:2px 8px">引擎与技术 →</button></div></div></details>`;
 }
 
 /* ================= 实时时间冲突海图 ================= */
-function conflictSVG(){
-  const gy=tlGradYear(),cy=gy-1,yy=String(cy).slice(2);
-  const X0=150,X1=690,MW=(X1-X0)/10;
-  const mx=m=>X0+(m-3)*MW;
-  const lanes=[
-    {k:'jiuye',top:72,bars:[
-      {m1:3,m2:4,t:'暑期实习 3–4月',light:true,row:0},
-      {m1:6,m2:8,t:'提前批 6–8月',row:0},
-      {m1:8,m2:10,t:'秋招 8–10月',row:1}
-    ]},
-    {k:'baoyan',top:142,bars:[
-      {m1:4,m2:7,t:'夏令营 4–7月',light:true,row:0},
-      {m1:8,m2:9,t:'预推免 8–9月',row:0}
-    ],marks:[{m:9.93,t:'九推 9/28',row:1,side:'right'}]},
-    {k:'kaoyan',top:212,marks:[
-      {m:10.45,t:'报名 10月中',row:0,side:'left'},
-      {m:12.62,t:'初试 12/19–20',row:0,side:'left'}
-    ]},
-    {k:'liuxue',top:282,bars:[
-      {m1:3,m2:8,t:'GPA · 语言 · 背景提升（提前 12–18 个月）',light:true,row:0},
-      {m1:9,m2:10,t:'网申 9–10月',row:0}
-    ],marks:[{m:10.5,t:'Round1 10月中',row:1,side:'right'}]}
-  ];
-  const laneHTML=lanes.map((L,li)=>{
-    const on=state.lanes.includes(L.k),P=PATHS[L.k],sel=state.paths.includes(L.k);
-    const op=on?(sel?1:.58):.16;
-    const twoRows=(L.bars||[]).some(b=>b.row===1)||(L.marks||[]).some(m=>m.row===1);
-    const rowY=row=>twoRows?L.top+6+row*30:L.top+20;
-    return `<g opacity="${op}" style="transition:opacity .3s">
-      <text x="36" y="${L.top+36}" font-size="13" font-weight="800" fill="#1c2f28">${P.name}${sel?' ●':''}</text>
-      ${(L.bars||[]).map((b,bi)=>{
-        const x=mx(b.m1)+1.5,w=(b.m2-b.m1+1)*MW-3,y=rowY(b.row);
-        return `<g class="lane-rect" style="animation-delay:${li*.1+bi*.06}s">
-          <rect x="${x}" y="${y}" width="${w}" height="24" rx="7" fill="${b.light?P.bg:P.color}" stroke="${P.color}" stroke-width="${b.light?.9:0}" opacity="${b.light?1:.92}"/>
-          <text x="${x+w/2}" y="${y+16}" font-size="10.5" font-weight="700" fill="${b.light?P.color:'#fff'}" text-anchor="middle">${b.t}</text>
-          <title>${b.t}</title>
-        </g>`;
-      }).join('')}
-      ${(L.marks||[]).map(mk=>{
-        const x=mx(mk.m),y=rowY(mk.row)+12;
-        return `<g>
-          <title>${mk.t}</title>
-          <path d="M ${x} ${y-7} L ${x+7} ${y} L ${x} ${y+7} L ${x-7} ${y} Z" fill="${P.color}"/>
-          <text x="${mk.side==='left'?x-12:x+12}" y="${y+4}" font-size="10.5" font-weight="700" fill="${P.color}" text-anchor="${mk.side==='left'?'end':'start'}">${mk.t}</text>
-        </g>`;
-      }).join('')}
-    </g>`;
-  }).join('');
-  const grid=Array.from({length:10},(_,i)=>{
-    const m=3+i,x=mx(m);
-    return `<line x1="${x}" y1="38" x2="${x}" y2="352" stroke="#e8e2cb" stroke-width=".7"/>
-      <text x="${x+4}" y="30" font-size="10.5" fill="#63705f">${m===3?yy+'年3月':m+'月'}</text>`;
-  }).join('')+`<line x1="${X1}" y1="38" x2="${X1}" y2="352" stroke="#e8e2cb" stroke-width=".7"/>`;
-  const bx=mx(9),bw=2*MW;
-  return `<svg viewBox="0 0 720 430" width="100%" role="img" aria-label="四条路径${cy}年关键窗口时间轴" style="font-family:'Manrope','Microsoft YaHei',sans-serif">
-    <rect x="${bx}" y="38" width="${bw}" height="314" fill="#f6e4dd" opacity=".55"/>
-    <line x1="${bx}" y1="38" x2="${bx}" y2="352" stroke="#c98a6a" stroke-width=".8" stroke-dasharray="3 4"/>
-    <line x1="${bx+bw}" y1="38" x2="${bx+bw}" y2="352" stroke="#c98a6a" stroke-width=".8" stroke-dasharray="3 4"/>
-    <text x="${bx+bw/2}" y="56" font-size="9.5" font-weight="800" fill="#a5382a" text-anchor="middle">⚠ 冲突高发区</text>
-    <line x1="150" y1="38" x2="690" y2="38" stroke="#d9d2b8" stroke-width=".7"/>
-    ${grid}
-    <line x1="150" y1="352" x2="690" y2="352" stroke="#d9d2b8" stroke-width=".7"/>
-    ${laneHTML}
-    <g>
-      <rect x="150" y="364" width="540" height="52" rx="10" fill="#fbf4ec" stroke="#ecd9c6"/>
-      <rect x="150" y="364" width="4" height="52" rx="2" fill="#a5382a" opacity=".6"/>
-      <text x="166" y="386" font-size="12" font-weight="800" fill="#a5382a">9月28日 九推落定 → 10月24日 考研报名截止：中间只有 4 天</text>
-      <text x="166" y="405" font-size="11" fill="#7b5240">看清错峰互补（如保研+留学）与正面叠压区间，才能提前排开时间表。</text>
-    </g>
-  </svg>`;
+
+const conflictCalendarView={range:'upcoming',mode:matchMedia('(max-width:740px)').matches?'agenda':'chart',focus:'',scrollX:0};
+function conflictDay(iso){
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(String(iso||''))) return null;
+  const [y,m,d]=iso.split('-').map(Number),value=Date.UTC(y,m-1,d),date=new Date(value);
+  return date.getUTCFullYear()===y&&date.getUTCMonth()===m-1&&date.getUTCDate()===d?value:null;
 }
-function pairKey(a,b){ return [a,b].sort((x,y)=>PATH_ORDER.indexOf(x)-PATH_ORDER.indexOf(y)).join('|'); }
+function conflictCalendarData(){
+  const today=conflictDay(fmtDate(TODAY));
+  const year=conflictCalendarView.range==='cycle'?tlGradYear()-1:TODAY.getFullYear();
+  const month=conflictCalendarView.range==='cycle'?0:TODAY.getMonth();
+  const start=Date.UTC(year,month,1),end=Date.UTC(year,month+12,1);
+  const months=Array.from({length:12},(_,i)=>{const d=new Date(Date.UTC(year,month+i,1));return {year:d.getUTCFullYear(),month:d.getUTCMonth()+1};});
+  const fixed=(state.profile.schedules||[]).map((schedule,i)=>{
+    const from=conflictDay(schedule.startDate),to=conflictDay(schedule.endDate),complete=from!=null&&to!=null&&from<=to;
+    return {id:'fixed:'+schedule.id+':'+i,kind:'fixed',title:schedule.title,source:schedule,from:complete?from:from??to,to:complete?to:from??to,complete,dateLabel:complete?schedule.startDate+' → '+schedule.endDate:from!=null&&to!=null?'日期顺序待核对：'+schedule.startDate+' → '+schedule.endDate:(from!=null?schedule.startDate+' 起，结束待定':to!=null?'起始待定，至 '+schedule.endDate:'日期范围待补充')};
+  });
+  const tasks=(state.actionPlan||[]).filter(task=>task&&task.id&&task.title&&!task.done).map(task=>({id:'task:'+task.id,kind:'task',title:task.title,source:task,from:conflictDay(task.deadline),to:conflictDay(task.deadline),dateLabel:conflictDay(task.deadline)!=null?task.deadline:'尚未设置有效日期'}));
+  const refs=PATH_ORDER.flatMap(key=>state.lanes.includes(key)?tlNodes(key).filter(n=>n.date&&n.s!=='now').map((node,i)=>({id:'ref:'+key+':'+i+':'+node.date,kind:'reference',path:key,title:node.e,from:conflictDay(node.date),to:conflictDay(node.date),source:node,dateLabel:node.date+' · 规划参考'})):[]);
+  const overlaps=item=>item.from==null?[]:fixed.filter(schedule=>schedule.complete&&schedule.id!==item.id&&schedule.from<=item.to&&schedule.to>=item.from);
+  const events=[...refs,...fixed,...tasks].map(item=>({...item,overlaps:overlaps(item)}));
+  const visible=events.filter(item=>item.from!=null&&item.to!=null&&item.from<end&&item.to>=start).sort((x,y)=>x.from-y.from||x.id.localeCompare(y.id));
+  return {today,start,end,months,fixed,tasks,events,visible,overlappingTasks:tasks.filter(item=>item.from!=null&&item.from>=today&&overlaps(item).length)};
+}
+function conflictSourceLabel(item){return item.kind==='reference'?'规划参考':item.kind==='fixed'?'已有安排':({job_apply:'岗位投递窗口',job_gap:'技能补齐任务',exp_intel:'实战经验行动',abroad_deadline:'留学节点'}[item.source.source]||'行动待办');}
+function conflictItemAction(item){
+  if(item.kind==='fixed') return '<button class="btn small" data-action="flow-jump" data-module="profile" data-page="3">编辑固定日程 ↗</button>';
+  if(item.kind==='reference') return `<button class="btn small" data-action="voyage-enter" data-destination="${item.path}">查看${PATHS[item.path].name}航线 ↗</button>`;
+  if(item.source.jobId) return `<button class="btn small" data-action="action-open-job" data-id="${esc(item.source.jobId)}">查看岗位 ↗</button>`;
+  if(item.source.source==='abroad_deadline') return '<button class="btn small" data-action="nav" data-module="abroad">查看选校清单 ↗</button>';
+  if(item.source.expId) return `<button class="btn small" data-action="intel-open-card" data-id="${esc(item.source.expId)}">回看经验 ↗</button>`;
+  return '<button class="btn small" data-action="nav" data-module="paths">查看路径与行动 ↗</button>';
+}
+function renderConflictEvent(data){
+  const item=data.events.find(event=>event.id===conflictCalendarView.focus);
+  if(!item) return '<div id="conflict-event-panel" hidden></div>';
+  return `<section id="conflict-event-panel" class="conflict-event-panel" aria-label="航程节点详情" tabindex="-1"><div class="atlas-focus-heading"><div><span class="caption-4">${conflictSourceLabel(item)}</span><h2 class="heading-5">${esc(item.title)}</h2><p class="body-6">${esc(item.dateLabel)}</p></div><button class="btn small" data-action="conflict-event-close">收起 ×</button></div>
+    <p class="body-6">${item.kind==='reference'?'这是项目内置的通用规划节点，日期随档案届别平移；尚未按当年通知核验，不能当作个人录取结果或正式截止日。':esc(item.kind==='fixed'?(item.source.slots||'具体时段尚未填写'):(item.source.detail||'来自你的行动清单，可继续核对具体安排。'))}</p>
+    ${item.overlaps.length?`<div class="conflict-overlap-note"><strong>日期范围相交，具体时段待核对</strong><p>${esc(item.overlaps.map(schedule=>schedule.title).join('、'))}</p><span class="caption-4">目前只对照日期，尚未解析每天的具体时段，不直接判定时间冲突。</span></div>`:''}
+    ${item.kind==='fixed'&&!item.complete?'<p class="caption-4">日期区间不完整，图中仅标出已知日期，未据此推算持续时间。</p>':''}
+    <div class="conflict-event-actions">${conflictItemAction(item)}${item.kind==='task'?`<button class="btn small primary" data-action="conflict-task-done" data-id="${esc(item.source.id)}">记录完成 ✓</button>`:''}</div></section>`;
+}
+function renderConflictCalendar(data){
+  const span=data.end-data.start,position=date=>Math.max(0,Math.min(100,(date-data.start)/span*100));
+  const todayInView=data.today>=data.start&&data.today<data.end;
+  const todayPct=position(data.today);
+  const rows=[...PATH_ORDER.filter(key=>state.lanes.includes(key)).map(key=>({key,title:PATHS[key].name,sub:state.paths.includes(key)?'已关注 · 参考节点':'未关注 · 可探索',items:data.visible.filter(item=>item.path===key)})),{key:'fixed',title:'已有安排',sub:'本人录入日期',items:data.visible.filter(item=>item.kind==='fixed')},{key:'task',title:'行动节点',sub:'未完成的有日期待办',items:data.visible.filter(item=>item.kind==='task')}];
+  const renderRow=row=>{
+    const occupied=[];
+    const nodes=row.items.map(item=>{
+      const actual=position(item.from),end=position(item.to+86400000),left=Math.min(actual,89),width=Math.max(10,end-actual);
+      let track=occupied.findIndex(last=>last+1<=left);if(track<0)track=occupied.length;occupied[track]=left+Math.max(10,Math.min(100-left,width));
+      return {item,actual,left,width:Math.min(100-left,width),range:Math.max(.15,end-actual),track};
+    });
+    const height=Math.max(72,occupied.length*64+16);
+    return `<div class="conflict-time-row"><div class="conflict-time-row-label"><strong>${row.title}</strong><small>${row.sub}</small></div><div class="conflict-time-rail" style="height:${height}px">${todayInView?`<span class="conflict-now-line" style="left:${todayPct}%" aria-hidden="true"></span>`:''}${nodes.length?nodes.map(({item,actual,left,width,range,track})=>`<span class="conflict-time-pin ${item.kind}" style="left:${actual}%;top:${track*64+8}px;${item.kind==='reference'?'--lane-color:'+PATHS[item.path].color:''}" aria-hidden="true"></span>${item.kind==='fixed'&&item.complete?`<span class="conflict-time-span" style="left:${actual}%;width:${range}%;top:${track*64+8}px" aria-hidden="true"></span>`:''}<button class="conflict-time-node ${item.kind} ${item.overlaps.length?'has-overlap':''}" style="left:${left}%;width:${width}%;top:${track*64+16}px" data-action="conflict-event" data-id="${esc(item.id)}" aria-expanded="${item.id===conflictCalendarView.focus}" aria-controls="conflict-event-panel" title="${esc(item.title+' · '+item.dateLabel)}"><strong>${esc(item.title)}</strong><small>${esc(item.kind==='reference'?'参考 · '+item.source.date:item.kind==='fixed'?(item.complete?'已录日期范围':'日期区间待补'):item.source.deadline)}</small></button>`).join(''):'<span class="conflict-time-row-empty">本时段暂无节点</span>'}</div></div>`;
+  };
+  const first=data.months[0],last=data.months[11];
+  return `<section class="conflict-calendar" aria-label="航程时间海图"><div class="conflict-calendar-header"><span class="conflict-calendar-boat" aria-hidden="true">${voyageMiniBoat()}</span><div><span class="caption-4">YOUR VOYAGE IN TIME</span><h2 class="heading-5">${first.year}.${String(first.month).padStart(2,'0')} — ${last.year}.${String(last.month).padStart(2,'0')}</h2><p class="caption-4">已有安排、行动节点与规划参考，放在同一张海图。</p></div></div>
+    <div class="conflict-chart-tools"><div role="group" aria-label="时间范围"><button class="fchip" data-action="conflict-range" data-range="upcoming" aria-pressed="${conflictCalendarView.range==='upcoming'}">未来 12 个月</button><button class="fchip" data-action="conflict-range" data-range="cycle" aria-pressed="${conflictCalendarView.range==='cycle'}">毕业前一年</button></div><div role="group" aria-label="时间展示方式"><button class="fchip" data-action="conflict-mode" data-mode="chart" aria-pressed="${conflictCalendarView.mode==='chart'}">时间海图</button><button class="fchip" data-action="conflict-mode" data-mode="agenda" aria-pressed="${conflictCalendarView.mode==='agenda'}">按日期阅读</button></div></div>
+    <div class="lane-toggles">${PATH_ORDER.map(key=>`<button class="lane-toggle ${PATHS[key].tone} ${state.lanes.includes(key)?'on':''}" data-action="lane-toggle" data-path="${key}" aria-pressed="${state.lanes.includes(key)}"><i></i>${PATHS[key].name}${state.paths.includes(key)?' · 已关注':''}</button>`).join('')}</div>
+    <p class="conflict-chart-caption caption-4">切换航线只改变参考节点的显示，不改变关注路径。${conflictCalendarView.mode==='chart'?'可横向滚动海图，点击节点查看详情。':'点击日期条目查看来源与安排。'}</p>
+    ${conflictCalendarView.mode==='chart'?`<div class="conflict-time-scroll" tabindex="0" role="region" aria-label="可横向滚动的航程时间轴"><div class="conflict-time-table"><div class="conflict-time-months"><strong>航线 / 安排</strong><div class="conflict-time-month-axis">${data.months.map((month,i)=>`<span>${i===0||month.month===1?month.year+'.':''}${String(month.month).padStart(2,'0')}月</span>`).join('')}${todayInView?`<span class="conflict-today-label" style="left:${todayPct}%">今天</span>`:''}</div></div>${rows.map(renderRow).join('')}</div></div>`:`<div class="conflict-agenda">${data.visible.length?data.visible.map(item=>`<button class="conflict-agenda-item ${item.kind}" data-action="conflict-event" data-id="${esc(item.id)}" aria-expanded="${item.id===conflictCalendarView.focus}" aria-controls="conflict-event-panel"><span class="conflict-agenda-date">${esc(item.kind==='reference'?item.source.date:item.kind==='task'?item.source.deadline:item.dateLabel)}</span><span><strong>${esc(item.title)}</strong><small>${conflictSourceLabel(item)}${item.overlaps.length?' · 日期相交，时段待核对':''}</small></span><span aria-hidden="true">↗</span></button>`).join(''):'<div class="conflict-no-events body-6">本时段没有可展示的节点。可以切换时间范围、显示其他参考航线，或补充你的日程。</div>'}</div>`}
+    <p class="conflict-chart-footnote caption-4">${todayInView?'今天的位置按当前日期标记，不表示任务完成进度。':'当前日期不在这段视窗内。'}固定日程按已录日期显示；参考节点仍需核对当年通知。</p>
+    ${renderConflictEvent(data)}
+  </section>`;
+}
+function pairKey(a,b){return [a,b].sort((x,y)=>PATH_ORDER.indexOf(x)-PATH_ORDER.indexOf(y)).join('|');}
 function renderConflict(){
-  const p = state.profile;
-  const schedules = p.schedules || [];
-  const fixedWeekly = schedules.reduce((s, x) => s + (Number(x.weeklyHours) || 0), 0);
-  const pathCount = state.paths.length;
-  const pathWeeklyHours = pathCount ? (4 + Math.max(0, pathCount - 1) * 3) : 0;
-  const activeJobGapTasks = (state.actionPlan || []).filter(x => x.source === 'job_gap' && !x.done);
-  const activeJobApplyTasks = (state.actionPlan || []).filter(x => x.source === 'job_apply' && !x.done);
-  const activeExpTasks = (state.actionPlan || []).filter(x => x.source === 'exp_intel' && !x.done);
-  const abroadDeadlines = (state.actionPlan || []).filter(x => x.source === 'abroad_deadline' && !x.done)
-    .sort((a,b) => (a.deadline || '9999').localeCompare(b.deadline || '9999'));
-  const jobWeeklyHours = activeJobGapTasks.reduce((s, x) => s + Math.max(2, Math.round((Number(x.hours) || 6) / 2)), 0);
-  const expWeeklyHours = activeExpTasks.reduce((s, x) => s + Math.max(1, Math.round(Number(x.hours) || 3)), 0);
-  const plannedExtraWeekly = pathWeeklyHours + jobWeeklyHours + expWeeklyHours;
-  const budgetWeekly = Math.max(1, Number(p.weeklyHours) || 8);
-  const loadRatio = Math.min(100, Math.round((plannedExtraWeekly / budgetWeekly) * 100));
-  const overloaded = plannedExtraWeekly > budgetWeekly;
-
-  const missingNotes = [];
-  if(!p.graduationDate) missingNotes.push({label:'预计毕业年月未精确到月（当前按 ' + gradeLabel() + ' 推算为 ' + tlGradYear() + ' 届）', page:0, mod:'profile'});
-  if(!schedules.length) missingNotes.push({label:'固定日程（课表 / 考试周 / 实习排班）尚未录入，暂未叠加具体周次占用', page:3, mod:'profile'});
-  if(p.intern === '未确定' && state.paths.includes('jiuye')) missingNotes.push({label:'可实习时间窗口尚未确定，暂未校核日常/暑期实习出勤期', page:3, mod:'profile'});
-  if(!pathCount) missingNotes.push({label:'尚未勾选具体考虑的路径，可在「路径与诊断」中多选查看两两关系', mod:'paths'});
-
-  const c = CONFLICTS[pairKey(state.calcA,state.calcB)];
-  const selPairs = [];
-  for(let i=0;i<state.paths.length;i++)for(let j=i+1;j<state.paths.length;j++)selPairs.push([state.paths[i],state.paths[j]]);
-  return `
-  ${upstreamSyncBannerHTML()}
-  <div class="kicker">时间冲突海图 · 实时合成</div>
-  <h1 class="page-title">四条路的枪，<em>不是同时响的。</em></h1>
-  <p class="page-sub">合并你的固定日程、每周可投入时间、各路径关键节点与已收藏岗位的投递窗口；信息不足处明确标注，不生成伪精确结论。</p>
-
-  <div class="cc-cap-grid">
-    <section class="cc-subcard" aria-label="每周负荷实时核算">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-        <h3>📊 每周计划负荷 vs 可投入时间</h3>
-        <span class="tag ${overloaded ? 'warn' : ''}">${overloaded ? `负荷偏紧（超出 ${plannedExtraWeekly - budgetWeekly}h/周）` : '✓ 时间预算充裕'}</span>
-      </div>
-      <div class="cc-load-bar"><span style="width:${loadRatio}%;background:${overloaded ? 'var(--amber)' : 'var(--accent)'}"></span></div>
-      <div style="font-size:13px;line-height:1.8">
-        <b>每周可自由投入：</b>${budgetWeekly}h/周（可用时段：${(p.availableSlots||[]).join('、') || '未设'} · 实习窗口：${esc(p.intern)}）<br>
-        <b>当前预估周负荷：</b>约 <b>${plannedExtraWeekly}h/周</b>（已关注路径准备约 ${pathWeeklyHours}h + 目标岗技能任务 ${jobWeeklyHours}h${expWeeklyHours ? ` + 已采纳实战经验行动 ${expWeeklyHours}h` : ''}）<br>
-        <b>已记录固定占用：</b>${schedules.length ? `${schedules.length} 项固定安排 · 约 ${fixedWeekly}h/周` : '暂未录入固定课表/考试'}
-      </div>
+  const p=state.profile,data=conflictCalendarData(),pathCount=state.paths.length;
+  const pathWeeklyHours=pathCount?4+Math.max(0,pathCount-1)*3:0;
+  const gaps=data.tasks.filter(item=>item.source.source==='job_gap'),experience=data.tasks.filter(item=>item.source.source==='exp_intel');
+  const jobWeeklyHours=gaps.reduce((sum,item)=>sum+Math.max(2,Math.round((Number(item.source.hours)||6)/2)),0);
+  const expWeeklyHours=experience.reduce((sum,item)=>sum+Math.max(1,Math.round(Number(item.source.hours)||3)),0);
+  const plannedExtraWeekly=pathWeeklyHours+jobWeeklyHours+expWeeklyHours;
+  const budgetWeekly=Math.max(0,Number.isFinite(Number(p.weeklyHours))?Number(p.weeklyHours):8);
+  const overloaded=plannedExtraWeekly>budgetWeekly,ratio=budgetWeekly?Math.min(1,plannedExtraWeekly/budgetWeekly):plannedExtraWeekly?1:0;
+  const missingNotes=[];
+  if(!p.graduationDate)missingNotes.push({label:'预计毕业年月尚未填全，参考节点当前按 '+tlGradYear()+' 届平移。',page:0,mod:'profile'});
+  if(!data.fixed.length)missingNotes.push({label:'固定课表、考试周与实习排班尚未录入，暂不能核对具体占用。',page:3,mod:'profile'});
+  if(!(p.availableSlots||[]).length)missingNotes.push({label:'可投入时段尚未填写，目前只对照总小时数。',page:3,mod:'profile'});
+  if(p.intern==='未确定'&&state.paths.includes('jiuye'))missingNotes.push({label:'实习窗口尚未确认，未校核出勤时段。',page:3,mod:'profile'});
+  if(!pathCount)missingNotes.push({label:'尚未关注路径，可先探索，或多选后对照准备节奏。',mod:'paths'});
+  const queue=data.tasks.slice().sort((a,b)=>(a.from??Infinity)-(b.from??Infinity)||a.id.localeCompare(b.id));
+  const referenceFor=key=>tlNodes(key).find(node=>node.s==='hard'&&conflictDay(node.date)>=data.today)||tlNodes(key).find(node=>node.s==='hard');
+  const left=referenceFor(state.calcA),right=referenceFor(state.calcB);
+  const gap=left&&right?Math.round((conflictDay(right.date)-conflictDay(left.date))/86400000):null;
+  const pair=CONFLICTS[pairKey(state.calcA,state.calcB)];
+  return `${upstreamSyncBannerHTML()}<div class="conflict-page"><div class="kicker">航程时间轴 · 按已有记录对照</div><h1 class="page-title">把几条航线，<em>放到同一张时间海图。</em></h1><p class="page-sub">先看安排与节点，再核对重叠的日期。没有录入的信息会明确留白，规划参考也会与个人记录分开。</p>
+    <div class="conflict-summary-grid"><section><span class="caption-4">每周自由时间</span><p><strong>${budgetWeekly}</strong> 小时</p><span class="caption-4">${state.confirmed?'来自已确认档案':'当前档案值，尚待本人确认'}</span></section><section><span class="caption-4">预估新增投入</span><p><strong>约 ${plannedExtraWeekly}</strong> 小时 / 周</p><span class="caption-4">${overloaded?'当前估计超出预算 '+(plannedExtraWeekly-budgetWeekly)+' 小时':'当前估计未超出预算'} · 不含固定安排</span></section><section><span class="caption-4">当前行动清单</span><p><strong>${queue.length}</strong> 项待办</p><span class="caption-4">${data.overlappingTasks.length} 项的日期落入固定安排，需核对时段</span></section></div>
+    ${renderConflictCalendar(data)}
+    <section class="conflict-records" tabindex="-1" aria-label="固定日程与岗位投递任务叠加表"><div class="home-section-head"><div><span class="caption-4">YOUR RECORDED COMMITMENTS</span><h2 class="heading-5">已有安排与下一步行动</h2></div><button class="btn small" data-action="flow-jump" data-module="profile" data-page="3">编辑时间安排 ↗</button></div>
+      <details class="conflict-fixed-list" ${data.fixed.length?'open':''}><summary>已录固定日程 · ${data.fixed.length} 项</summary>${data.fixed.length?data.fixed.map(item=>`<article class="conflict-record"><div><span class="caption-4">${esc(item.source.category||'固定安排')}</span><h3 class="title-3">${esc(item.title)}</h3><p class="body-6">${esc(item.dateLabel)} · ${esc(item.source.slots||'时段待补充')}</p><p class="caption-4">已录占用 ${Number(item.source.weeklyHours)||0}h/周 · 不同周次不直接相加</p></div><button class="btn small" data-action="flow-jump" data-module="profile" data-page="3">编辑 ↗</button></article>`).join(''):'<p class="body-6">还没有固定日程，可以先录入课表、考试或实习安排。</p>'}</details>
+      <div class="conflict-task-list">${queue.length?queue.map(item=>`<article class="conflict-record conflict-task-record" ${item.source.source==='abroad_deadline'?'data-abroad-deadline':''}><div><span class="caption-4">${conflictSourceLabel(item)}</span><h3 class="title-3">${esc(item.title)}</h3><p class="body-6">${esc(item.dateLabel)}${item.from!=null&&item.from<data.today?' · 日期已过，完成状态待记录':''}</p><p class="caption-4">${esc(item.source.detail||'可从行动清单继续补充安排')}</p>${data.events.find(event=>event.id===item.id)?.overlaps.length?'<span class="conflict-date-warning">与固定安排的日期相交，请核对具体时段</span>':''}</div><div class="conflict-record-actions">${conflictItemAction(item)}<button class="btn small primary" data-action="conflict-task-done" data-id="${esc(item.source.id)}">记录完成 ✓</button></div></article>`).join(''):'<div class="conflict-no-events body-6">还没有未完成行动。可以从岗位、选校或实战情报中加入具体任务，完成记录会同步到首页航迹。</div>'}</div>
     </section>
-
-    <section class="cc-subcard" id="conflict-missing-panel" aria-label="待补信息与不确定性声明">
-      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap">
-        <h3>🔍 待补信息与不确定性声明</h3>
-        <span class="tag blue">${missingNotes.length ? `${missingNotes.length} 项待补` : '输入完整'}</span>
-      </div>
-      ${missingNotes.length ? `<ul style="margin:8px 0 0;padding-left:18px;font-size:12.5px;line-height:1.8">
-        ${missingNotes.map(m => `<li>${esc(m.label)} <button type="button" class="btn small" style="padding:1px 7px;min-height:22px;font-size:11px" data-action="flow-jump" data-module="${m.mod}" ${m.page!=null?`data-page="${m.page}"`:''}>去补充 →</button></li>`).join('')}
-      </ul>` : '<p style="font-size:13px;color:var(--accent-deep);margin-top:8px">✓ 学籍届别、固定日程与关注路径均已接入，当前海图为完整实算口径。</p>'}
-    </section>
-  </div>
-
-  ${(schedules.length || activeJobApplyTasks.length || activeJobGapTasks.length || activeExpTasks.length || abroadDeadlines.length) ? `<section class="card" style="margin-bottom:16px" aria-label="固定日程与岗位投递任务叠加表">
-    <div class="label">🗓️ 固定日程、投递窗口与行动任务</div>
-    <div style="display:flex;flex-direction:column;gap:7px;margin-top:8px">
-      ${schedules.map(s => `<div class="list-row" style="margin:0;padding:8px 12px">
-        <div class="lr-main">
-          <div class="lr-title" style="font-size:13px"><span class="tag">${esc(s.category)}</span> ${esc(s.title)}</div>
-          <div class="lr-sub">时段：${esc(s.startDate || '本学期')} → ${esc(s.endDate || '待定')} · ${esc(s.slots || '固定占用')}（${s.weeklyHours || 0}h/周）</div>
-        </div>
-        <span class="tag warn" style="font-size:11px">固定日程占用</span>
-      </div>`).join('')}
-      ${activeJobApplyTasks.map(t => `<div class="list-row" style="margin:0;padding:8px 12px;border-left:3px solid var(--blue)">
-        <div class="lr-main">
-          <div class="lr-title" style="font-size:13px"><span class="tag blue">岗位投递窗口</span> ${esc(t.title)}</div>
-          <div class="lr-sub">${esc(t.detail)}</div>
-        </div>
-        <button type="button" class="btn small" style="padding:3px 8px;min-height:26px" data-action="action-open-job" data-id="${esc(t.jobId)}">查看详情 ↗</button>
-      </div>`).join('')}
-      ${abroadDeadlines.map(item => {
-        const overlaps = item.deadline ? schedules.filter(schedule => schedule.startDate && schedule.endDate &&
-          schedule.startDate <= item.deadline && schedule.endDate >= item.deadline) : [];
-        return `<div class="list-row" data-abroad-deadline style="margin:0;padding:8px 12px">
-          <div class="lr-main"><div class="lr-title"><span class="tag blue">留学节点</span> ${esc(item.title)}</div>
-          <div class="lr-sub">${esc(item.deadline || '日期待核实')} · ${esc(item.detail)}
-          ${overlaps.length ? ' · 与固定日程重叠：' + esc(overlaps.map(schedule=>schedule.title).join('、')) : ''}</div></div>
-          <button type="button" class="btn small" data-action="action-plan-toggle" data-id="${esc(item.id)}">标记完成</button></div>`;
-      }).join('')}
-      ${activeJobGapTasks.map(t => `<div class="list-row" style="margin:0;padding:8px 12px;border-left:3px solid var(--accent)">
-        <div class="lr-main">
-          <div class="lr-title" style="font-size:13px"><span class="tag">技能补齐任务</span> ${esc(t.title)}</div>
-          <div class="lr-sub">${esc(t.detail)} · 预计需 ${t.hours}h</div>
-        </div>
-      </div>`).join('')}
-      ${activeExpTasks.map(t => `<div class="list-row" style="margin:0;padding:8px 12px;border-left:3px solid var(--purple)">
-        <div class="lr-main">
-          <div class="lr-title" style="font-size:13px"><span class="tag">实战经验行动</span> ${esc(t.title)}</div>
-          <div class="lr-sub">${esc(t.detail)} · 本周投入约 ${t.hours}h</div>
-        </div>
-        <button type="button" class="btn small" style="padding:3px 8px;min-height:26px" data-action="action-plan-toggle" data-id="${esc(t.id)}">标记完成 ✓</button>
-      </div>`).join('')}
-    </div>
-  </section>` : ''}
-
-  <div class="lane-toggles">${PATH_ORDER.map(k=>`<button class="lane-toggle ${PATHS[k].tone} ${state.lanes.includes(k)?'on':''}" data-action="lane-toggle" data-path="${k}"><i></i>${PATHS[k].name}${state.paths.includes(k)?' · 已选':''}</button>`).join('')}</div>
-  <p class="muted" style="font-size:12px;margin:-6px 0 10px">${tlGradYear()} 届毕业生 · 当前 ${fmtDate(TODAY)} · ${gradeLabel()} · 横轴从 ${String(tlGradYear()-1).slice(2)} 年 3 月到 12 月</p>
-  <div class="chart-wrap">${conflictSVG()}</div>
-  <div class="label" style="margin:26px 0 10px">切换窗口计算器 · 从这条路切到那条，还剩几天？</div>
-  <div class="card">
-    <div class="calc-grid">
-      <div class="field"><label>路径 A</label><select data-calc="A">${PATH_ORDER.map(k=>`<option value="${k}" ${state.calcA===k?'selected':''}>${PATHS[k].letter} · ${PATHS[k].name}</option>`).join('')}</select></div>
-      <button class="btn" data-action="calc-swap" aria-label="交换两条路径" style="min-height:44px">⇄</button>
-      <div class="field"><label>路径 B</label><select data-calc="B">${PATH_ORDER.map(k=>`<option value="${k}" ${state.calcB===k?'selected':''}>${PATHS[k].letter} · ${PATHS[k].name}</option>`).join('')}</select></div>
-    </div>
-    ${state.calcA===state.calcB
-      ?'<div class="empty" style="padding:24px"><h3>选两条不同的路</h3><p>同一条路没有切换窗口——把 A 和 B 换成不同路径。</p></div>'
-      :`<div class="calc-result ${c.type}">
-        <div class="cr-big num">${c.big}</div>
-        <div class="cr-title">${c.title}</div>
-        <div class="cr-body">${c.body}</div>
-        <div class="calc-quote">${c.quote}<div class="muted" style="font-size:11.5px;margin-top:6px;font-family:var(--sans)">—— 系统只陈述事实，不替学生选</div></div>
-      </div>`}
-  </div>
-  ${selPairs.length?`
-    <div class="label" style="margin:24px 0 10px">你已选路径的两两关系</div>
-    <div class="pair-list stagger">${selPairs.map(([a,b])=>{
-      const cc = CONFLICTS[pairKey(a,b)];
-      return `<div class="pair-row">
-        <div class="pr-names"><span class="pr-dot" style="background:${PATHS[a].color}"></span>${PATHS[a].name} × <span class="pr-dot" style="background:${PATHS[b].color}"></span>${PATHS[b].name}</div>
-        <div><b style="color:${cc.type==='danger'?'var(--red)':cc.type==='warn'?'var(--amber)':'var(--green)'}">${cc.big}</b> · ${cc.body}</div>
-      </div>`;}).join('')}</div>`
-  :`<div class="boundary" style="margin-top:20px"><b>可对比多条路径关系：</b>去「路径与诊断」勾选两条以上考虑中的方向，这里会自动列出它们是错峰互补还是正面重叠。<button class="btn small" style="margin-left:10px" data-action="nav" data-module="paths">去选择 →</button></div>`}`;
+    <details class="conflict-budget" open><summary>每周投入的估计依据</summary><div class="conflict-budget-track" role="img" aria-label="预估新增投入约 ${plannedExtraWeekly} 小时，每周自由时间 ${budgetWeekly} 小时"><span style="transform:scaleX(${ratio});background:${overloaded?'#a7874d':'#5c8058'}"></span></div><p class="body-6">已关注路径准备约 ${pathWeeklyHours}h + 目标岗技能任务 ${jobWeeklyHours}h${expWeeklyHours?' + 已采纳实战经验行动 '+expWeeklyHours+'h':''}。</p><p class="caption-4">这是沿用现有规则的规划估计，不是实际打卡工时。投递、申请及尚未估时的其他待办另列；固定课表已属于已有安排，不重复从自由时间扣减。</p></details>
+    <section class="conflict-reference-comparison"><h2 class="heading-5">两条航线的下一个参考节点</h2><p class="body-6">只比较参考节点的日期距离，不把它当作录取结果落定后的可切换天数。</p><div class="calc-grid"><label class="field">航线 A<select data-calc="A">${PATH_ORDER.map(key=>`<option value="${key}" ${state.calcA===key?'selected':''}>${PATHS[key].name}</option>`).join('')}</select></label><button class="btn" data-action="calc-swap" aria-label="交换两条路径">⇄</button><label class="field">航线 B<select data-calc="B">${PATH_ORDER.map(key=>`<option value="${key}" ${state.calcB===key?'selected':''}>${PATHS[key].name}</option>`).join('')}</select></label></div>${state.calcA===state.calcB?'<p class="body-6">选择两条不同的航线，再查看各自的参考节点。</p>':`<div class="conflict-reference-dates"><div><strong>${PATHS[state.calcA].name}</strong><span>${left?esc(left.e)+' · '+esc(left.date):'参考节点待补充'}</span></div><div><strong>${PATHS[state.calcB].name}</strong><span>${right?esc(right.e)+' · '+esc(right.date):'参考节点待补充'}</span></div><p class="body-6">${gap==null?'暂不能计算日期间隔。':gap===0?'两个参考节点在同一天。':'参考节点相隔 '+Math.abs(gap)+' 天；'+PATHS[gap>0?state.calcA:state.calcB].name+'的节点在前。'}</p><span class="caption-4">${pair?.type==='ok'?'可以进一步核对材料准备与申请窗口是否错峰。':'两条路径可能争用准备时间，需要结合上方真实安排核对。'}具体时间以对应通知和你的个人安排为准。</span></div>`}</section>
+    <section class="conflict-missing" id="conflict-missing-panel" aria-label="待补信息与不确定性声明"><h2 class="heading-5">待补信息与不确定性声明</h2>${missingNotes.length?`<ul>${missingNotes.map(item=>`<li><span>${esc(item.label)}</span><button class="btn small" data-action="flow-jump" data-module="${item.mod}" ${item.page!=null?'data-page="'+item.page+'"':''}>去补充 ↗</button></li>`).join('')}</ul>`:'<p class="body-6">已有输入已接入，但通用节点仍是规划参考，日期相交也仍需核对具体时段。</p>'}</section></div>`;
 }
 
 /* ================= 阶段一（04）：经历工坊（识别、包装、入库） ================= */
@@ -13231,7 +13958,7 @@ function renderWorkshopCore(){
 function renderEvidence(){
   return `
   <div class="kicker">经历工坊 · 识别、包装、确认入库</div>
-  <h1 class="page-title">解决「不知道算哪类、不知道怎么写」，<em>确认后才写入档案。</em></h1>
+  <h1 class="page-title">把做过的事，<em>整理成能带走的成果。</em></h1>
   <p class="page-sub">按「粘贴或上传材料 → 建议类型与方向 → 生成角色+动作+成果草稿 → 编辑区补证据确认」推进；保存后自动同步至个人档案。</p>
   <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:14px 0 18px;padding:12px 16px;border-radius:12px;background:var(--paper2);border:1px solid var(--line)">
     <span style="font-size:12.5px;color:var(--muted)">这里对应「建立档案」第 3 步。包装确认入库后，回档案继续第 4 步「时间与成果」。</span>
@@ -13266,7 +13993,7 @@ function evResultHTML(r){
     <div class="es-body">${bullets}</div>
     <div class="es-body" style="margin-top:8px"><b>建议补充证据：</b>${r.gaps.map(g=>`<div class="ev-bullet">${esc(g)}</div>`).join('')}</div>
   </div>
-  <div class="ev-hidden" style="margin-top:10px"><b>求职/升学内幕提示：</b>${esc(r.hidden)}</div>`;
+  <div class="ev-hidden" style="margin-top:10px"><b>可以继续对照的方向：</b>${esc(r.hidden)}</div>`;
 }
 function evEditorHTML(r, hasLinkedTarget = false){
   const ws = state.workshop || {};
@@ -13384,7 +14111,7 @@ function openRadar(){
 function closeOverlays(){
   $('#radar-drawer').classList.remove('show');
   $('#scrim').classList.remove('show');
-  $('#sidebar').classList.remove('open');
+  $('#sidebar').classList.remove('open');syncVoyageNavigation();
 }
 
 /* ================= 课程获取与核对 ================= */
@@ -13545,12 +14272,33 @@ document.addEventListener('click',e=>{
   if(!el) return;
   const a = el.dataset.action;
   if(a==='nav'){
+    if(el.dataset.module==='paths') voyagePathContext=null;
     const employment=state.module==='jobs'||el.dataset.module==='jobs';
     if(employment&&state.module!=='jobs'&&!history.state?.ccEmployment){
       history.replaceState({ccEmployment:true,module:state.module,route:null,hash:location.hash,scrollY:window.scrollY},'');
     }
     state.module = el.dataset.module; closeOverlays(); render(employment); window.scrollTo({top:0,behavior:'instant'});
     if (state.module === 'abroad') void loadAbroadPrograms();
+  }
+  else if(a==='abroad-school-focus'){
+    abroadSchoolFocus=el.dataset.school;const y=window.scrollY;render();window.scrollTo(0,y);
+    const panel=document.querySelector('#abroad-school-panel');panel?.focus({preventScroll:true});
+    panel?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});
+  }
+  else if(a==='abroad-school-dismiss'){
+    const id=abroadSchoolFocus;abroadSchoolFocus='';const y=window.scrollY;render();window.scrollTo(0,y);
+    const island=[...document.querySelectorAll('[data-action="abroad-school-focus"]')].find(node=>node.dataset.school===id);
+    island?.focus({preventScroll:true});island?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'nearest'});
+  }
+  else if(a==='abroad-sea-page'){
+    const page=Number(el.dataset.page);if(Number.isInteger(page)&&page>=0){abroadSeaPage=page;abroadSchoolFocus='';const y=window.scrollY;render();window.scrollTo(0,y);document.querySelector('.abroad-chart')?.focus({preventScroll:true});}
+  }
+  else if(a==='abroad-map-reset'){
+    abroadView.q='';abroadView.region='';abroadView.discipline='';abroadView.selected='';abroadSchoolFocus='';abroadSeaPage=0;render();
+  }
+  else if(a==='abroad-school-list'){
+    const {ranked,schoolOf}=abroadMatches();const group=abroadSchoolGroups(ranked,schoolOf).find(item=>item.id===el.dataset.school);
+    if(group){abroadView.q=group.school?.nameZh||group.school?.nameEn||'';abroadView.tab='programs';render();window.scrollTo({top:0,behavior:'instant'});}
   }
   else if(a==='abroad-tab'){
     abroadView.tab = el.dataset.tab || 'programs';
@@ -13577,6 +14325,11 @@ document.addEventListener('click',e=>{
   }
   else if(a==='abroad-close-detail'){
     abroadView.selected = ''; render();
+    if(abroadMapDetailOrigin&&abroadView.tab==='overview'){
+      const origin=[...document.querySelectorAll('#abroad-school-panel [data-action="abroad-detail"]')].find(node=>node.dataset.id===abroadMapDetailOrigin);
+      origin?.focus({preventScroll:true});origin?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'nearest'});
+    }
+    abroadMapDetailOrigin='';
   }
   else if(a==='abroad-open-outline' || a==='abroad-detail-outline-tab'){
     abroadView.outlineProgramId = el.dataset.id;
@@ -13596,6 +14349,7 @@ document.addEventListener('click',e=>{
     }).finally(() => toast('已复制有据 SOP/CV 提纲 Markdown'));
   }
   else if(a==='abroad-detail' || a==='abroad-case-jump'){
+    abroadMapDetailOrigin=el.dataset.mapOrigin?el.dataset.id:'';
     abroadView.selected = el.dataset.id; render();
     document.querySelector('#abroad-detail h2')?.focus();
     void loadAbroadCases(el.dataset.id);
@@ -13659,7 +14413,7 @@ document.addEventListener('click',e=>{
     render(true);
     window.scrollTo({top:0});
   }
-  else if(a==='toggle-sidebar'){ $('#sidebar').classList.toggle('open'); $('#scrim').classList.toggle('show',$('#sidebar').classList.contains('open')); }
+  else if(a==='toggle-sidebar'){ $('#sidebar').classList.toggle('open'); $('#scrim').classList.toggle('show',$('#sidebar').classList.contains('open'));syncVoyageNavigation();if($('#sidebar').classList.contains('open'))$('#sidebar .nav-item.active')?.focus({preventScroll:true}); }
   else if(a==='close-overlays'){ closeOverlays(); }
   else if(a==='radar-open'){ openRadar(); }
   else if(a==='radar-close'){ closeOverlays(); }
@@ -14072,10 +14826,26 @@ document.addEventListener('click',e=>{
     if(card){ const task = card.querySelector('.week-task,.m-task'); if(task) task.style.textDecoration = el.checked?'line-through':''; }
     const lbl = el.closest('.week-check'); if(lbl) lbl.classList.toggle('done',el.checked);
   }
+  else if(a==='conflict-range'){
+    conflictCalendarView.range=el.dataset.range==='cycle'?'cycle':'upcoming';conflictCalendarView.focus='';conflictCalendarView.scrollX=0;const y=window.scrollY;render();window.scrollTo(0,y);document.querySelector('[data-action="conflict-range"][aria-pressed="true"]')?.focus({preventScroll:true});
+  }
+  else if(a==='conflict-mode'){
+    conflictCalendarView.mode=el.dataset.mode==='agenda'?'agenda':'chart';const y=window.scrollY;render();window.scrollTo(0,y);document.querySelector('[data-action="conflict-mode"][aria-pressed="true"]')?.focus({preventScroll:true});
+  }
+  else if(a==='conflict-event'){
+    conflictCalendarView.focus=el.dataset.id;const y=window.scrollY;render();window.scrollTo(0,y);const panel=document.querySelector('#conflict-event-panel');panel?.focus({preventScroll:true});panel?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'center'});
+  }
+  else if(a==='conflict-event-close'){
+    const id=conflictCalendarView.focus;conflictCalendarView.focus='';const y=window.scrollY;render();window.scrollTo(0,y);const node=[...document.querySelectorAll('[data-action="conflict-event"]')].find(item=>item.dataset.id===id);node?.focus({preventScroll:true});node?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'nearest'});
+  }
+  else if(a==='conflict-task-done'){
+    const item=(state.actionPlan||[]).find(task=>task.id===el.dataset.id);
+    if(item){item.done=true;conflictCalendarView.focus='';const y=window.scrollY;save();render();window.scrollTo(0,y);document.querySelector('.conflict-records')?.focus({preventScroll:true});toast('已记录完成，首页航迹已同步','ok',{label:'撤销',fn:()=>{const task=(state.actionPlan||[]).find(task=>task.id===item.id);if(task){task.done=false;save();render();}}});}
+  }
   else if(a==='lane-toggle'){
-    const k = el.dataset.path, i = state.lanes.indexOf(k);
+    const k=el.dataset.path,i=state.lanes.indexOf(k),y=window.scrollY;
     if(i>=0) state.lanes.splice(i,1); else state.lanes.push(k);
-    render();
+    render();window.scrollTo(0,y);document.querySelector('[data-action="lane-toggle"][data-path="'+k+'"]')?.focus({preventScroll:true});
   }
   else if(a==='calc-swap'){ const t = state.calcA; state.calcA = state.calcB; state.calcB = t; render(); }
   else if(a==='ev-upload-doc'){ $('#ev-doc-file')?.click(); }
@@ -14433,7 +15203,69 @@ document.addEventListener('click',e=>{
     ccMoveEmployment('list');
   }
   else if(a==='cc-remove-lead'){ state.jobs.personalLeads.splice(Number(el.dataset.index),1); render(); }
-  else if(a==='cc-explore-more'){ state.jobs.exploreMore=!state.jobs.exploreMore; render(); }
+  else if(a==='voyage-prep-step'){
+    const index=Number(el.dataset.step);
+    if(!Number.isInteger(index)||index<0||index>4)return;
+    if(state.module==='profile'&&state.profilePage===0&&!syncBasicProfile(true))return;
+    if(index===2)voyageNavigateModule('evidence');
+    else if(index===4)voyageNavigateModule('preview');
+    else{state.profilePage=index;voyageNavigateModule('profile');}
+  }
+  else if(a==='voyage-route-jump'){
+    const key=el.dataset.section;
+    const selectors={target:'[aria-label="主攻方向与技能聚焦台"],[aria-label="靶向成长起点"]',learn:'[aria-label="自学体系课与自研实战中心"]',deliver:'[aria-label="实战成长任务"]'};
+    const target=selectors[key]?document.querySelector(selectors[key]):null;
+    if(target){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});}
+    else voyageNavigateModule(key==='evidence'?'evidence':key==='deliver'?'conflict':'jobs');
+  }
+  else if(a==='voyage-comp-category'){
+    if(ccCompAll().some(comp=>comp.category===el.dataset.category)){state.comps.category=el.dataset.category;render();document.querySelector('#comps-cat')?.focus({preventScroll:true});document.querySelector('#comps-grid')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'start'});}
+  }
+  else if(a==='voyage-enter'){
+    const key=el.dataset.destination,port=VOYAGE_PORTS[key];
+    if(port){
+      voyagePathContext=['baoyan','kaoyan'].includes(key)?key:null;
+      if(voyagePathContext&&state.paths.includes(key)) state.diagIndex=state.paths.indexOf(key);
+      voyageDestination=key;voyageLogOpen=false;
+      voyageNavigateModule(port.module);
+    }
+  }
+  else if(a==='voyage-return'){
+    voyageDestination=voyageRouteKey();voyageLogOpen=false;
+    voyageNavigateModule('dash');
+  }
+  else if(a==='voyage-select'){ if(VOYAGE_PORTS[el.dataset.destination]){ voyageLogOpen=false; voyageDestination=el.dataset.destination; updateVoyageScene('detail'); } }
+  else if(a==='voyage-log'){ voyageDestination=null; voyageLogOpen=true; updateVoyageScene('detail'); }
+  else if(a==='voyage-log-close'){ voyageLogOpen=false; updateVoyageScene('.voyage-log-toggle'); }
+  else if(a==='voyage-task-toggle'){
+    const item=(state.actionPlan||[]).find(task=>task.id===el.dataset.id);
+    if(item){
+      item.done=Boolean(el.checked); save(); renderChrome();
+      const completedOpen=Boolean(document.querySelector('.voyage-log-completed')?.open);
+      const panelY=document.querySelector('.voyage-detail')?.scrollTop||0;
+      updateVoyageScene();
+      const completed=document.querySelector('.voyage-log-completed'); if(completed) completed.open=completedOpen;
+      const panel=document.querySelector('.voyage-detail'); if(panel){panel.scrollTop=panelY;panel.focus({preventScroll:true});}
+      toast(item.done?'已记录完成行动，航迹已更新':'已取消完成记录，航迹已更新');
+    }
+  }
+  else if(a==='voyage-reset'){ const previous=voyageDestination; voyageDestination=null; updateVoyageScene('[data-destination="'+previous+'"]'); }
+  else if(a==='atlas-sea-page'){
+    const page=Number(el.dataset.page);
+    if(Number.isInteger(page)&&page>=0){ccCareerSeaPage=page;ccAtlasFocusedId=null;const y=window.scrollY;render();window.scrollTo(0,y);document.querySelector('.career-chart')?.focus({preventScroll:true});}
+  }
+  else if(a==='atlas-layout'){ ccAtlasLayout=el.dataset.mode==='list'?'list':'explore'; const y=window.scrollY; render(); window.scrollTo(0,y); $('#view [data-action="atlas-layout"][data-mode="'+ccAtlasLayout+'"]').focus({preventScroll:true}); }
+  else if(a==='atlas-focus'){
+    ccAtlasFocusedId=el.dataset.id; const y=window.scrollY; render(); window.scrollTo(0,y);
+    const panel=$('#atlas-focus-panel');panel?.focus({preventScroll:true});
+    panel?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'center'});
+  }
+  else if(a==='atlas-dismiss'){
+    const id=ccAtlasFocusedId; ccAtlasFocusedId=null; const y=window.scrollY; render(); window.scrollTo(0,y);
+    const island=[...document.querySelectorAll('[data-action="atlas-focus"]')].find(x=>x.dataset.id===id);
+    island?.focus({preventScroll:true});island?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth',block:'nearest'});
+  }
+  else if(a==='cc-explore-more'){ state.jobs.exploreMore=!state.jobs.exploreMore; ccCareerSeaPage=0; render(); }
   else if(a==='cc-direction'){
     if(ccSetDirection(el.dataset.id,el.dataset.pref)) ccMoveEmployment('direction',el.dataset.id);
   }
@@ -15309,6 +16141,7 @@ document.addEventListener('drop',e=>{
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'){
+    if(document.getElementById('sidebar')?.classList.contains('open')){closeOverlays();document.getElementById('hamburger')?.focus();return;}
     if(ccActiveModal){ ccActiveModal=null; ccRenderModal(); return; }
     if(state.module==='jobs'&&state.jobs.openJobId) ccCloseJob(); else closeOverlays();
   }
@@ -15318,6 +16151,23 @@ document.addEventListener('keydown',e=>{
 
 /* ================= 启动 ================= */
 history.scrollRestoration='manual';
+let voyagePrepFrame=null;
+document.addEventListener('input',event=>{
+  if(!['profile','evidence'].includes(state.module)||!event.target.closest('#view'))return;
+  if(voyagePrepFrame)cancelAnimationFrame(voyagePrepFrame);
+  voyagePrepFrame=requestAnimationFrame(()=>{const strip=document.querySelector('.voyage-preparation');if(strip&&['profile','evidence','preview'].includes(state.module))strip.outerHTML=renderVoyagePreparation();voyagePrepFrame=null;});
+});
+matchMedia('(max-width:900px)').addEventListener('change',()=>{if(!matchMedia('(max-width:900px)').matches)closeOverlays();syncVoyageNavigation();});
+document.addEventListener('keydown',event=>{
+  const sidebar=document.getElementById('sidebar');if(!sidebar?.classList.contains('open'))return;
+  if(event.key==='Escape'){closeOverlays();document.getElementById('hamburger')?.focus();}
+  if(event.key==='Tab'&&matchMedia('(max-width:900px)').matches){
+    const controls=[...sidebar.querySelectorAll('button:not(:disabled),a[href],input:not(:disabled),select:not(:disabled)')].filter(node=>node.getClientRects().length);
+    const first=controls[0],last=controls[controls.length-1];
+    if(event.shiftKey&&document.activeElement===first){event.preventDefault();last?.focus();}
+    else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first?.focus();}
+  }
+});
 window.addEventListener('popstate',ccRestoreEmploymentHistory);
 window.addEventListener('hashchange',()=>{ if(location.hash!==ccLastHash) ccRestoreEmploymentHistory(); });
 ccReadEmploymentHistory();

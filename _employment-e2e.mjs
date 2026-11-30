@@ -481,9 +481,14 @@ try {
   assert.equal((await savedState()).jobs.filters.company,'all');
   await page.locator('.cc-employment-nav [data-mode="home"]').click();
   const familyId='backend',directionId='software';
-  await page.getByRole('button',{name:'探索其他方向',exact:true}).click();
-  await page.locator(`[data-action="cc-direction"][data-pref="primary"][data-id="${directionId}"]`).click();
+  const directionPreferences=page.locator('.cc-preferences');
+  if(!await directionPreferences.evaluate(node=>node.open)) await directionPreferences.locator('summary').click();
+  await directionPreferences.locator(`[data-action="cc-dir-role"][data-pref="primary"][data-id="${directionId}"]`).click();
   assert.equal((await savedState()).jobs.preferences.primaryDirectionId,directionId);
+  await page.locator('.cc-preferences > summary').click();
+  const directionDirectory=page.locator('.cc-atlas-directory');
+  await directionDirectory.locator('summary').click();
+  await directionDirectory.locator(`[data-action="cc-open-direction"][data-id="${directionId}"]`).click();
   assert.equal((await savedState()).jobs.viewMode,'direction');
   assert.equal(new URL(page.url()).hash,'#jobs/direction/software');
   assert.ok(await page.getByRole('heading',{name:'软件开发',exact:true}).isVisible());
@@ -692,13 +697,15 @@ try {
   await page.locator('#cc-postmortem-form input[name="question"]').fill('被追问 Redis 缓存击穿与 Kafka 消息幂等');
   await page.locator('#cc-postmortem-form [type="submit"]').click();
   await page.locator('[data-action="cc-postmortem-practice"][data-skill="redis"]').waitFor();
-  await page.locator('.cc-employment-nav [data-mode="roadmap"]').click();
+  await page.locator('.nav-item[data-module="roadmap"]').click();
   await page.locator('.cc-bili-btn').first().waitFor();
   await page.locator('[data-cc-coldstart="suppressed"]').waitFor();
+  await page.locator('.nav-item[data-module="jobs"]').click();
   await page.locator('.cc-employment-nav [data-mode="home"]').click();
   await page.locator('[data-cc-switch-persona]').selectOption('p_mat');
-  await page.locator('.cc-employment-nav [data-mode="roadmap"]').click();
+  await page.locator('.nav-item[data-module="roadmap"]').click();
   await page.locator('[data-cc-coldstart="active"]').waitFor();
+  await page.locator('.nav-item[data-module="jobs"]').click();
   await page.locator('.cc-employment-nav [data-mode="home"]').click();
   await page.locator('.cc-preferences > summary').click();
   await page.locator('#cc-preferences-form input[name="personalized"]').uncheck();
@@ -759,8 +766,7 @@ try {
   await reviewPage.getByRole('button',{name:'有帮助',exact:true}).click();
   await reviewPage.getByRole('button',{name:'符合方向',exact:true}).click();
   await reviewPage.locator('[data-action="cc-close-job"]').click();
-  await reviewPage.locator('.cc-preferences > summary').click();
-  await reviewPage.getByText('试用评测',{exact:true}).click();
+  await reviewPage.locator('.nav-item[data-module="tech"]').click();
   await reviewPage.getByRole('button',{name:'打开试用问卷',exact:false}).click();
   const questionnaire=reviewPage.locator('#cc-pilot-form');
   await questionnaire.locator('input[name="scoreMeaning"][value="profile_alignment"]').check();
@@ -955,7 +961,7 @@ try {
     assert.equal(await vaultPage.locator('.cc-quick-tools').count(), 0, 'Duplicate quick tools bar must be removed');
     assert.equal(await vaultPage.getByText('求职就绪度概览', { exact: false }).count(), 0, 'Fake KPI strip must be removed');
     assert.equal(await vaultPage.getByLabel('31.8万校招仓定向直通车').count(), 0, 'Duplicate warehouse strip must be removed from home');
-    const jobsDirName = (await vaultPage.locator('.cc-direction-card h3').first().textContent()).trim();
+    const jobsDirName = (await vaultPage.locator('.career-diagnostic-direction strong').first().textContent()).trim();
     assert.equal(diagDirName, jobsDirName, 'Diagnosis direction must match Employment direction card');
     await vaultPage.locator('.cc-employment-nav [data-mode="list"]').click();
     await vaultPage.locator('.cc-job-card [data-action="cc-save-job"]').first().click();
@@ -1083,6 +1089,7 @@ try {
     });
     const nav = module => abroadPage.locator('.nav-item[data-module="' + module + '"]').click();
     await nav('abroad');
+    await abroadPage.locator('.cc-abroad-tabs [data-tab="programs"]').click();
     await abroadPage.locator('[data-action="abroad-detail"][data-id="e2e_program"]').click();
     await abroadPage.locator('[data-abroad-offers] li').waitFor();
     await abroadPage.locator('[data-abroad-cautions] li').waitFor();
@@ -1102,6 +1109,7 @@ try {
     assert.ok(await abroadPage.getByText('留学·选校同源评估', { exact:true }).isVisible());
     await abroadPage.reload();
     await nav('abroad');
+    await abroadPage.locator('.cc-abroad-tabs [data-tab="shortlist"]').click();
     assert.equal(await abroadPage.locator('[data-abroad-stage="e2e_program"]').inputValue(), 'submitted');
   } finally {
     await abroadPage.close();

@@ -2,6 +2,12 @@
 (function () {
   const D = window.CC_DATA;
   const EXTRA_SKILLS = [
+    ['store_operations', '门店经营', ['门店运营', '门店管理', '门店经营', '零售管理']],
+    ['supplier_sourcing', '采购与供应商管理', ['供应商开发', '采购管理', '采购寻源', '供应商管理']],
+    ['logistics_planning', '物流规划', ['物流规划', '物流管理', '仓网规划', '运输规划']],
+    ['clinical_care', '临床诊疗与护理', ['临床护理', '基础护理', '临床诊疗', '护理学']],
+    ['clinical_research', '临床研究', ['临床研究', '临床试验管理', '临床药理']],
+    ['animal_health', '动物健康与养殖管理', ['动物医学', '畜牧学', '饲养管理', '养殖管理']],
     ['embedded_c', '嵌入式 C/C++', ['c/c++', 'c语言', '嵌入式c']],
     ['mcu', '单片机与 MCU', ['单片机', 'mcu', 'stm32', 'arm cortex', 'stm32f407']],
     ['rtos', '实时操作系统', ['rtos', 'freertos', 'rt-thread']],
@@ -23,6 +29,12 @@
     ['growth_ops', '增长投放与漏斗实验', ['增长运营', '用户增长', 'a/b测试', 'ab测试', 'roi分析', '小红书种草', '信息流投放', '千川']],
   ];
   const EXTRA_ALIASES_PATCH = {
+    '回归分析': { skillId: 'statistics' },
+    '概率论': { skillId: 'statistics' },
+    '销售预测': { skillId: 'business_analysis' },
+    '经营分析': { skillId: 'business_analysis' },
+    '用户访谈': { skillId: 'market_research' },
+    '问卷分析': { skillId: 'market_research' },
     'netty': { skillId: 'spring_boot', subTag: 'Netty' },
     '微服务': { skillId: 'spring_boot', subTag: '微服务' },
     'next.js': { skillId: 'web_frontend', subTag: 'Next.js' },
@@ -1658,10 +1670,10 @@
     const total = active.reduce((sum,key) => sum + weights[key], 0);
     return total ? Math.round(100 * active.reduce((sum,key) => sum + weights[key] * factors[key], 0) / total) : null;
   }
-  const TAXONOMY_VERSION = '2026.11.3';
+  const TAXONOMY_VERSION = '2026.11.4';
   const CAREER_DIRECTIONS = [
     ['hardware', '硬件与电子电路', 'mat_mech', ['analog_digital', 'pcb', 'mcu', 'fpga_verilog'], [
-      ['circuits', '硬件开发 / 电路设计', ['硬件工程师', '电路设计', '电源工程', 'pcb', '模拟ic设计', '芯片后端', '数字后端', 'ic设计', 'ic验证', 'fpga', '射频工程师', 'dram设计验证', 'dram design verification', '光学工程', '光电子', '中性原子系统']]],
+      ['circuits', '硬件开发 / 电路设计', ['硬件工程师', '电路设计', '电源工程', 'pcb', '模拟ic设计', '芯片后端', '数字后端', 'ic设计', 'ic验证', 'fpga', '射频工程师', 'dram设计验证', 'dram design verification', '光学工程', '光电子', '中性原子系统', '芯片设计', '芯片验证', '芯片硅后验证', '芯片架构', '芯片的架构', 'dft工程师']]],
     ],
     ['embedded', '嵌入式软硬件', 'mat_mech', ['embedded_c', 'mcu', 'rtos', 'industrial_bus', 'ros_slam'], [
       ['firmware', 'MCU / 固件', ['固件', 'mcu', 'stm32', '单片机', '嵌入式软件']],
@@ -1672,14 +1684,14 @@
       ['mechanical-design', '机械与结构设计', ['机械设计', '结构工程', '结构设计', '仿真工程', 'cae', '传动研发', '热设计', '工业设计']],
     ]],
     ['automation', '自动化与控制', 'mat_mech', ['plc', 'control_system', 'industrial_bus', 'ros_slam'], [
-      ['automation-control', 'PLC / 运动控制', ['plc', '自动化', '运动控制', '机器人控制', '电机控制', '电气控制', '电气工程', '规控', 'motor and electronic control']],
+      ['automation-control', 'PLC / 运动控制', ['plc', '自动化', '运动控制', '机器人控制', '电机控制', '电气控制', '电气工程', '规控', 'motor and electronic control', '电气设计']],
     ]],
     ['reliability', '测试与可靠性', 'mat_mech', ['quality_control', 'experiment_design', 'analog_digital'], [
       ['hardware-testing', '硬件测试与可靠性', ['硬件测试', '可靠性', '环境试验', 'emc', '电性能测试', 'gtt tvc', '售后技术支持', '技术支持工程师']],
     ]],
     ['manufacturing', '制造 / 工艺 / 设备', 'mat_mech', ['process_engineering', 'quality_control', 'spc_six_sigma', 'cad_drawing'], [
-      ['process', '工艺与制造工程', ['工艺工程', '制造工程', '设备工程', '工艺开发', 'npi', '质量工程', '采购开发工程师', '供应链', '生产副经理', '检验员',
-        '器件工艺研发', '发动机工艺设计', '精益工程师', '精益储干', 'sqe助理工程师', '机电技术员', '机电管培生', 'plant trainee (数字化/ai方向)']],
+      ['process', '工艺与制造工程', ['工艺工程', '制造工程', '设备工程', '工艺开发', 'npi', '质量工程', '生产副经理', '检验员',
+        '器件工艺研发', '发动机工艺设计', '精益工程师', '精益储干', 'sqe助理工程师', '机电技术员', '机电管培生', 'plant trainee (数字化/ai方向)', '质检员', '商品质检', '质量管理工程师', '设备员', '生产助理']],
     ]],
     ['materials', '电池与材料工程', 'mat_mech', ['battery_materials', 'materials_science', 'experiment_design', 'process_engineering'], [
       ['battery-development', '电池研发与验证', ['电芯开发', '光伏电池研发', '材料研发', '高分子', '化工研发']],
@@ -1689,37 +1701,69 @@
       ['frontend', '前端与客户端', ['前端', '客户端', '安卓', 'android', 'ios开发', '小程序开发']],
     ]],
     ['data', '数据与人工智能', 'cs', ['python', 'data_analysis', 'sql_bi', 'statistics', 'ml_basics', 'deep_learning', 'computer_vision', 'ros_slam', 'llm_app_dev', 'ai_agent_workflow'], [
-      ['data-analysis', '数据工程与分析', ['数据分析', '数据开发', '数据工程', '商业分析', '数据科学']],
-      ['machine-learning', '算法与机器学习', ['算法', '机器学习', '大模型', '深度学习', 'ai工程', 'ai for science', '视觉算法', '3d视觉', '双目视觉', '感知算法', '多模态', '具身智能', '机器人算法', '自动驾驶', '物理ai']],
-      ['ai-applications', 'AI 应用与评测', ['agent开发', 'agent 开发', 'ai agent', 'ai应用工程师', 'ai评测分析师', 'ai安全']],
+      ['data-analysis', '数据工程与分析', ['数据分析', '数据开发', '数据工程', '商业分析', '数据科学', '数据梳理', '统计信息岗']],
+      ['machine-learning', '算法与机器学习', ['算法', '机器学习', '大模型', '深度学习', 'ai工程', 'ai for science', '视觉算法', '3d视觉', '双目视觉', '感知算法', '多模态', '具身智能', '机器人算法', '自动驾驶', '物理ai', '推荐模型建模', '视频世界模型']],
+      ['ai-applications', 'AI 应用与评测', ['agent开发', 'agent 开发', 'ai agent', 'ai应用工程师', 'ai评测分析师', 'ai安全', 'ai开发工程师']],
     ]],
     ['systems', '系统与测试', 'cs', ['os', 'cpp_modern', 'computer_networks', 'linux_deploy', 'cloud_k8s', 'software_testing'], [
-      ['software-quality', '软件测试与运维', ['软件测试', '测试开发', '运维', '网络安全', '信息安全', 'security engineer', '云计算', '测试与质量管理', 'gms认证测试']],
-      ['systems-development', '系统开发与基础架构', ['高性能计算', '基础架构', '游戏引擎开发', '流媒体开发', 'c++开发', '系统工程']],
+      ['software-quality', '软件测试与运维', ['软件测试', '测试开发', '运维', '网络安全', '信息安全', 'security engineer', '云计算', '测试与质量管理', 'gms认证测试', 'sre', '运行维护岗']],
+      ['systems-development', '系统开发与基础架构', ['高性能计算', '基础架构', '游戏引擎开发', '流媒体开发', 'c++开发', '系统工程', 'ai infra', 'agent infra', '推理极致性能架构']],
     ]],
     ['product', '产品与数字运营', 'econ', ['competitive_analysis', 'market_research', 'business_analysis', 'growth_ops', 'content_ops'], [
-      ['product-operations', '产品与运营', ['产品经理', '产品运营', '用户运营', '市场运营', '内容运营', '产品策划', '商家产品', '电商运营', '跨境电商', '类目运营', '游戏策划', '游戏发行', '行业运营', '运营管理', '客群运营', '客服系统运营', '项目管理', '项目实习生-产品']],
-      ['brand-marketing', '品牌、市场与用户研究', ['市场营销', '市场实习生', '市场研究', '用户研究', '品牌公关', '公关', '品牌传播', '品牌策划', '营销管培生', '社媒运营', '商务拓展', '客户成功', '解决方案', '产品商务', '项目实习生-市场', '销售', '医药代表', '城市经理', '商务专员']],
+      ['product-operations', '产品与运营', ['产品经理', '产品运营', '用户运营', '市场运营', '内容运营', '产品策划', '商家产品', '电商运营', '跨境电商', '类目运营', '游戏策划', '游戏发行', '行业运营', '运营管理', '客群运营', '客服系统运营', '项目管理', '项目实习生-产品', '平台产品经理', '业务管理运营', '策略运营', '垂类运营', '社群运营', '直播运营', '模型运营', '技术运营', '抖店运营', '广告产品实习', 'product operations', 'kol运营']],
+      ['brand-marketing', '品牌、市场与用户研究', ['市场营销', '市场实习生', '市场研究', '用户研究', '品牌公关', '公关', '品牌传播', '品牌策划', '营销管培生', '社媒运营', '商务拓展', '客户成功', '解决方案', '产品商务', '项目实习生-市场', '医药代表', '城市经理', '商务专员', '营销实习生', '营销策划', '产品营销', 'brand marketing', '消费者市场洞察', '品牌宣传', '品牌管理实习']],
     ]],
     ['content', '内容与传播', 'chinese', ['copywriting', 'new_media_ops', 'video_editing', 'language_norm'], [
-      ['editorial', '编辑、策划与新媒体', ['编辑', '文案', '内容策划', '新媒体', '创作', '编导实习生', '漫剧发行运营', '内容培训生', '视频设计师', '音频策划', '文化交流']],
-      ['visual-design', '视觉与交互设计', ['视觉设计', '交互设计', '技术美术', '角色设计', 'ui设计', '创意设计', '品牌设计', '游戏动效设计', '动画', '平面设计', '原画']],
+      ['editorial', '编辑、策划与新媒体', ['编辑', '文案', '内容策划', '新媒体', '创作', '编导实习生', '漫剧发行运营', '内容培训生', '视频设计师', '音频策划', '文化交流', '摄影师', '实习拍剪', '直播中控', '舆情分析师', '舆情管理专员']],
+      ['visual-design', '视觉与交互设计', ['视觉设计', '交互设计', '技术美术', '角色设计', 'ui设计', '创意设计', '品牌设计', '游戏动效设计', '动画', '平面设计', '原画', '3d设计师', '活动产品设计']],
     ]],
     ['finance', '财务、投资与风控', 'econ', ['financial_accounting', 'audit_basics', 'financial_modeling', 'valuation', 'industry_research'], [
-      ['finance-accounting', '财务、会计与审计', ['审计岗位', '审计专员', '审计实习生', '财务管理岗', '财务实习生', '费用会计', '税务咨询顾问', '应收实习生', '费用实习生', '财经线', '会计', '采购商务']],
-      ['finance-investment', '投研、估值与风险管理', ['投资分析', '投资助理', '投资专员', '投资研究岗', '金融风险管理', '金融合规', '资质合规', '法务', '专利', '风险管理岗', '精算定价', '内控与风险管理', '投资银行类', '投资者关系', '产业研究', '生态研究', '车险']],
+      ['finance-accounting', '财务、会计与审计', ['审计岗位', '审计专员', '审计实习生', '财务管理岗', '财务实习生', '费用会计', '税务咨询顾问', '应收实习生', '费用实习生', '财经线', '会计', '财务部', '财务管理']],
+      ['finance-investment', '投研、估值与风险管理', ['投资分析', '投资助理', '投资专员', '投资研究岗', '金融风险管理', '金融合规', '资质合规', '法务', '专利', '风险管理岗', '精算定价', '内控与风险管理', '投资银行类', '投资者关系', '产业研究', '生态研究', '车险', '基金运营', '基金经理', '财富管理', '账户投资', '精算岗', '信用销售交易', '衍生品销售']],
+      ['bank-insurance', '银行柜面与保险业务', ['柜员','保单运营','核保管家','银行柜面','团体保险业务']],
     ]],
     ['people', '人力资源与组织支持', 'econ', ['project_mgmt', 'teamwork_comm', 'office_advanced', 'market_research'], [
-      ['people-operations', '招聘与人力运营', ['人力资源', '人力运营', '人事行政实习', '招聘专员', '招聘实习生', '校园招聘中台', '人力管培生', 'ai-hr培训生', 'hr信息智能化']],
+      ['people-operations', '招聘与人力运营', ['人力资源', '人力运营', '人事行政实习', '招聘专员', '招聘实习生', '校园招聘中台', '人力管培生', 'ai-hr培训生', 'hr信息智能化', 'hrbp', 'hr学习与发展', '组织发展岗', '人员管理岗', '培训管理岗']],
       ['office-administration', '行政与组织文化', ['行政管理', '行政实习生', '活动行政', '企业文化', '秘书', '公共事务']],
     ]],
     ['education', '教学与培训', 'chinese', ['teaching_design', 'logic_expression', 'language_norm', 'teamwork_comm'], [
-      ['education-training', '学科教学、教研与培训', ['一对一教师', '校招教师', '主讲教师', '主讲老师', '教研实习生', '学业管理助教', '培训设计与教研', '培训讲师', '讲师运营', '课程顾问']],
+      ['education-training', '学科教学、教研与培训', ['一对一教师', '校招教师', '主讲教师', '主讲老师', '教研实习生', '学业管理助教', '培训设计与教研', '培训讲师', '讲师运营', '课程顾问', '课教师', '英语教师', '数学教师', '物理教师', '化学教师', '生物教师', '政治教师', '历史教师', '地理教师', '思维教师', '故事会教师', '博文赏析教师', '托福教师', '助教实习生', '雅思直通车导师']],
+    ]],
+    ['commerce', '销售与门店经营', 'econ', ['store_operations','marketing'], [
+      ['store-retail', '门店经营与零售服务', ['储备店长','储备店经理','店长','门店实习生','店员','导购','零售管理','merchandise operations']],
+      ['sales-services', '销售与客户拓展', ['客户经理','渠道经理','销售顾问','销售代表','销售工程师','销售跟单','销售管培生','销售培训生','销售大区管理','销售郎培生','销售实习生','销售助理','机构销售岗','大客户服务管理','电话销售','软件销售','医药推广','医药信息沟通','招商实习生']],
+    ]],
+    ['supply', '采购与物流', 'econ', ['supplier_sourcing','logistics_planning'], [
+      ['procurement-logistics', '采购、物流与供应链计划', ['采购开发工程师','采购商务','外协采购','采购运营','供应链计划','物流规划','采购专员','物流专员','supply chain intern']],
+    ]],
+    ['healthcare', '医疗与医药', 'health', ['clinical_care','clinical_research'], [
+      ['care-delivery', '临床诊疗与护理', ['住院医师','执业医师','护士','护理师','口腔健康管理']],
+      ['pharma-clinical', '医药研发与临床研究', ['临床研究方向','临床药理','制剂研究','制剂分析','临床科研主管','临床监查员','药品注册','医学科研']],
+    ]],
+    ['agriculture', '农业与畜牧', 'agriculture', ['animal_health'], [
+      ['animal-production', '畜牧生产与动物健康', ['生猪养殖','兽医','饲养技术员','畜牧技术员']],
     ]],
   ].map(([id, name, domain, skillIds, families]) => ({ id, name, domain, skillIds,
     families: families.map(([familyId, familyName, roles]) => ({ id: familyId, directionId: id, name: familyName, roles })) }));
   const JOB_FAMILIES = CAREER_DIRECTIONS.flatMap(direction => direction.families);
   const FAMILY_BY_ID = new Map(JOB_FAMILIES.map(family => [family.id, family]));
+  // Ambiguous titles need an independent duty in the job description.
+  const DUTY_RULES = [
+    [/保险运营/, /保单全周期运营|维护保单台账/, 'bank-insurance'],
+    [/业务经理|食品事业管培生/, /完成销售目标|食品销售管培生/, 'sales-services'],
+    [/信息管理岗|本部技术岗|企划岗/, /品牌宣传运营|负责.{0,12}品牌宣传|制定营销企划方案/, 'brand-marketing'],
+    [/ai运营专员/, /搭建.{0,25}(?:工作流|智能体)/i, 'ai-applications'],
+    [/行政工程师|预算管理方向/, /研发费用预算|财务预算编制/, 'finance-accounting'],
+    [/管培生|储备干部/, /门店业绩目标|门店销售管理|管理门店日常运营/, 'store-retail'],
+    [/采购|npm team/i, /采购寻源|供应商开发|purchasing activities|maintain purchasing view/i, 'procurement-logistics'],
+    [/组训岗/, /组织发展.{0,30}增员|训练辅导/, 'people-operations'],
+    [/理赔策略/, /物流行业解决方案/, 'procurement-logistics'],
+    [/注册专员/, /原料药|药品注册|制剂研发/, 'pharma-clinical'],
+    [/\bcra\b/i, /临床试验|临床研究|临床监查/, 'pharma-clinical'],
+    [/运营实习生.*crm/i, /负责CRM系统的日常配置与维护/i, 'software-quality'],
+    [/运营专员|业务运营实习生/, /运营报表|运营计划|运营策略/, 'product-operations'],
+    [/分析师助理|助理研究员/, /财务报告|投研|估值模型|证券研究报告|投资、交易类辅助/, 'finance-investment'],
+  ];
   const LEARNING_RESOURCES = {
     mcu: ['ST 的 STM32 技术文档', 'https://www.st.com/en/microcontrollers-microprocessors/stm32-32-bit-arm-cortex-mcus/documentation.html'],
     industrial_bus: ['Modbus 规范与实施指南', 'https://www.modbus.org/modbus-specifications'],
@@ -1742,7 +1786,12 @@
         length = alias.length;
       }
     }
-    return best;
+    if (best) return best;
+    const duties = String(req.jdText || '').split(/【任职要求】|【岗位要求】|任职资格[：:]/,1)[0];
+    for (const [titlePattern, dutyPattern, familyId] of DUTY_RULES) {
+      if (titlePattern.test(title) && dutyPattern.test(duties)) return FAMILY_BY_ID.get(familyId);
+    }
+    return null;
   }
   function careerDirections(p, reqs, now = new Date()) {
     const signals = matchProfileSignals(p, now);
@@ -1779,6 +1828,184 @@
         signals: skillIds.filter(skill => signals.exposure.has(skill)), gaps: skillIds.filter(skill => !signals.exposure.has(skill)),
         count: related.length, excluded: prefs.excludedDirectionIds?.includes(id) || false };
     }).sort((a, b) => Number(a.excluded) - Number(b.excluded) || (b.score ?? -1) - (a.score ?? -1) || b.count - a.count);
+  }
+  // Primary disciplines for exploration. A student outside these disciplines can
+  // still reach any category through recorded courses, work or explicit interest.
+  const ATLAS_MAJORS = {
+    commerce: /市场营销|零售|连锁经营|工商管理|国际商务|电子商务/,
+    supply: /物流|供应链|采购|交通运输|工业工程|国际经济与贸易/,
+    healthcare: /临床医学|护理|药学|药物|制药|口腔医学|医学检验/,
+    agriculture: /农学|畜牧|动物医学|动物科学|兽医|养殖/,
+    hardware: /电子(?!商务)|通信|集成电路|物理|电气/,
+    embedded: /电子(?!商务)|通信|自动化|机电|物联网|机器人工程|计算机/,
+    mechanical: /机械|机电|车辆工程|工业设计|力学/,
+    automation: /自动化|控制|机器人工程|电气|机电/,
+    reliability: /质量|测控|可靠性|电子(?!商务)|仪器/,
+    manufacturing: /制造|机械|工业工程|材料|机电/,
+    materials: /材料|化学|化工|新能源/,
+    software: /计算机|软件|网络工程|信息安全|物联网/,
+    data: /统计|数学|数据|人工智能|计算机|计量/,
+    systems: /计算机|软件|网络工程|网络空间安全|计算机网络|信息安全/,
+    product: /营销|电子商务|工商管理|市场|传播|信息管理/,
+    content: /中文|汉语|文学|新闻|传播|广告|新媒体|视觉传达|艺术设计|设计学|平面设计|交互设计|产品设计|动画|美术|数字媒体/,
+    finance: /金融|经济|会计|审计|财务|精算|统计/,
+    people: /人力资源|行政管理|公共管理|劳动与社会保障/,
+    education: /教育|师范|汉语|数学/,
+  };
+  // These directions share tools or skills with other roles. Only independent
+  // evidence of the work should introduce a new node for another discipline.
+  const ATLAS_SUPPORTING_SKILLS = {
+    people: ['market_research'],
+    education: ['language_norm'],
+    reliability: ['experiment_design','analog_digital'],
+    software: ['git_collab','sql_rdbms'],
+  };
+  const ATLAS_SPECIALIST_SKILLS = {
+    reliability: ['spc_six_sigma'],
+    software: ['spring_boot','web_frontend','database_design'],
+  };
+  const DATA_WORK = [
+    {label:'数据开发', role:/数据开发|数据工程(?:师)?|数仓开发|data engineer(?:ing)?\b/i,
+      task:/\bETL\b|数仓(?:建设|开发|建模|分层)|数据仓库|数据管[道线]|离线数据开发|数据平台(?:及工具)?研发|(?:Airflow|DataWorks)\s*(?:任务)?调度|数据任务调度|(?:Spark|Hive)\s*(?:离线作业|数据加工|任务调度)|\bSpark\b\s*(?:和|与|、|[/+])\s*\bHive\b/i},
+    {label:'数据分析', role:/数据分析|经营分析|商业分析|data analyst/i,
+      task:/经营指标|指标分析|业务(?:数据)?分析|经营分析|汇总销售报表|报表(?:分析|输出|审核)|分析看板|(?:搭建|维护|制作)(?:业务|运营|销售)?看板|分析用户留存|转化漏斗|用户行为分析/i},
+    {label:'算法与建模', role:/算法(?:工程师?|实习生)|推荐算法|机器学习工程师|machine learning engineer/i,
+      task:/模型(?:训练|微调|蒸馏|评估)|(?:训练|微调)(?:推荐|分类|预测|语言|视觉)模型|特征工程|推荐模型(?:建模|优化)|离线评估/i},
+  ];
+  function dataWorkDuties(jd) {
+    // Keep short unheaded JDs, and allow the duties to follow qualifications.
+    const parts = String(jd || '').split(/(?:^|[\r\n]|(?=【))\s*[【\[]?(岗位职责|工作职责|职位职责|工作内容|岗位要求|任职要求|职位要求|任职资格|加分项|团队介绍|公司介绍|responsibilities|qualifications|requirements|preferred qualifications)[】\]:：\s]+/i);
+    const duties = [parts[0]];
+    for (let i=1;i<parts.length;i+=2) {
+      if (/职责|工作内容|responsibilities/i.test(parts[i])) duties.push(parts[i+1]);
+    }
+    return duties.join('\n');
+  }
+  function positiveDataWork(text) {
+    return text.split(/[,，。；;\n]|但是|但(?=负责|参与|完成)/)
+      .filter(clause=>!/(?:未曾|没有|从未|未|无需|不)(?:负责|涉及|参与|要求|承担|使用|做过)/.test(clause)).join('，');
+  }
+  function rankDataWork(profile, matches) {
+    if (profile.personalized === false) return matches;
+    const signals = new Map();
+    for (const evidence of profile.evidences || []) {
+      if (verificationOf(evidence) === 'rejected') continue;
+      const text = positiveDataWork([evidence.title,evidence.description].filter(Boolean).join('，'));
+      for (const work of DATA_WORK) {
+        const tasks = text.match(new RegExp(work.task.source,'gi')) || [];
+        const role = work.role.exec(text)?.[0];
+        if (!tasks.length && !role) continue;
+        const strength = (tasks.length ? 2 : 0) + Number(hasVerifiedEvidence(evidence));
+        if (strength > (signals.get(work)?.strength ?? -1)) {
+          signals.set(work,{work,hasTask:tasks.length>0,examples:new Map(),strength});
+        }
+        const signal = signals.get(work);
+        if (strength === signal.strength) {
+          for (const term of tasks.length ? tasks : [role]) {
+            if (!signal.examples.has(term.toLowerCase())) signal.examples.set(term.toLowerCase(),
+              {term,title:evidence.title || '档案经历'});
+          }
+        }
+      }
+    }
+    if (!signals.size) return matches;
+    const ranked = matches.map(match=>{
+      const job = match.req;
+      const duties = positiveDataWork(dataWorkDuties(job.jdText));
+      const reasons = [];
+      let relevance = 0, sharedTasks = 0;
+      for (const signal of signals.values()) {
+        const role = signal.work.role.exec(job.title)?.[0];
+        const terms = duties.match(new RegExp(signal.work.task.source,'gi')) || [];
+        const sameTask = signal.hasTask && terms.find(term=>signal.examples.has(term.toLowerCase()));
+        const task = sameTask || terms[0];
+        if (!role && !task) continue;
+        const example = (sameTask && signal.examples.get(sameTask.toLowerCase())) || signal.examples.values().next().value;
+        const weight = (task ? 8 : 0) + (role ? 4 : 0) + signal.strength + Number(Boolean(sameTask));
+        if (task && signal.hasTask) sharedTasks++;
+        relevance = Math.max(relevance,weight);
+        reasons.push({weight,reason:'《' + example.title + '》中的“' + example.term + '”与' +
+          (task ? '岗位原文' : '职位名称') + '中的“' + (task || role) + '”关联到' + signal.work.label + '。'});
+      }
+      const workReason = reasons.sort((a,b)=>b.weight-a.weight).map(item=>item.reason).join(' ');
+      return {...match, sharedTasks, relevance, workReason};
+    });
+    return ranked.sort((a,b)=>Number(a.freshness.ended)-Number(b.freshness.ended)
+      || Number(a.eligibility.status==='FAIL')-Number(b.eligibility.status==='FAIL')
+      || b.sharedTasks-a.sharedTasks || b.relevance-a.relevance || compareMatches(a,b));
+  }
+  const ATLAS_TASKS = {
+    people: /简历初筛|筛选(?:候选人)?简历|面试安排|安排候选人面试|办理(?:员工)?入职|薪酬核算|招聘流程|人力资源管理|招聘实习|人事助理/,
+    education: /教案设计|编写教案|课程试讲|辅导学生|批改(?:学生)?作业|教学设计/,
+    reliability: /来料检验|抽检报告|可靠性试验|失效分析|质量检验/,
+    content: /撰写推文|公众号排版|剪辑短视频|视频剪辑|校对稿件/,
+    data: /汇总销售报表|清洗(?:业务)?数据|分析用户留存|构建预测模型/,
+    software: /开发(?:后端|前端|服务端|业务接口)|实现(?:后端|前端|服务端|业务接口)|数据库(?:原理|系统设计)/,
+    supply: /询价比价|采购寻源|供应商评估/,
+  };
+  function atlasEvidence(direction, observations) {
+    const wanted = new Set([...direction.skillIds, ...(ATLAS_SPECIALIST_SKILLS[direction.id] || [])]);
+    for (const id of ATLAS_SUPPORTING_SKILLS[direction.id] || []) wanted.delete(id);
+    const taskPattern = ATLAS_TASKS[direction.id];
+    const kinds = new Set();
+    let best = null;
+    for (const item of observations) {
+      const text = direction.id==='data' ? positiveDataWork(item.text) : item.text;
+      const task = taskPattern?.exec(text)?.[0] || (direction.id==='data' &&
+        DATA_WORK.map(work=>work.task.exec(text)?.[0] || work.role.exec(text)?.[0]).find(Boolean));
+      const skills = [...new Set(item.skills.filter(id=>wanted.has(id) && !GENERIC_SKILL_IDS.has(id)))];
+      if (!task && !skills.length) continue;
+      kinds.add(item.kind);
+      const detail = task || skills.slice(0,2).map(skillName).join('、');
+      const reason = item.source + '「' + item.label + '」 · ' + detail;
+      const rank = item.priority * 10 + (task ? 3 : Math.min(2,skills.length));
+      if (!best || rank > best.rank || (rank === best.rank && reason.localeCompare(best.reason,'zh-CN') < 0)) {
+        best = {rank, reason};
+      }
+    }
+    return {rank:best?.rank || 0, reason:best?.reason || '', kinds:kinds.size};
+  }
+  function careerAtlas(p, reqs, courses = [], now = new Date()) {
+    const personal = p.personalized !== false;
+    const profile = personal ? p : {completedCourseIds:[], evidences:[], preferences:{}};
+    const dirs = careerDirections(profile, reqs, now);
+    const observations = [];
+    for (const course of personal ? courses : []) {
+      if (!['已通过','已修','completed','在修','in_progress'].includes(course.status)) continue;
+      const id = course.id || resolveCourseId(course.name, p.major);
+      const skills = [...(COURSE_BY_ID.get(id)?.teaches || []), ...extractSkillsFromText(course.name).map(s=>s.skillId)];
+      const inProgress = ['在修','in_progress'].includes(course.status);
+      observations.push({label:course.name, text:course.name || '', skills, kind:'course',
+        source:inProgress?'在修课程':'已修课程', priority:inProgress?1:3});
+    }
+    for (const id of profile.completedCourseIds) {
+      const course = COURSE_BY_ID.get(id);
+      if (course) observations.push({label:course.name, text:course.name, skills:course.teaches || [], kind:'course', source:'已修课程', priority:3});
+    }
+    for (const ev of profile.evidences) {
+      if (verificationOf(ev) === 'rejected') continue;
+      if (String(ev.id || '').startsWith('ev_cdesign_')) {
+        if (!observations.some(item=>item.kind==='course' && item.label===ev.title)) {
+          observations.push({label:ev.title, text:ev.title || '', skills:extractSkillsFromText(ev.title || '').map(s=>s.skillId),
+            kind:'course', source:'课程实践', priority:1});
+        }
+        continue;
+      }
+      const text = [ev.title, ev.description].filter(Boolean).join(' ');
+      const skills = [...(ev.skillIds || []), ...extractSkillsFromText(text).map(s=>s.skillId)];
+      const confirmed = hasVerifiedEvidence(ev);
+      observations.push({label:ev.title || ev.type || '档案经历', text, skills, kind:'experience',
+        source:confirmed ? (ev.type || '经历') : '待确认经历', priority:confirmed?4:2});
+    }
+    return dirs.map(dir => {
+      const evidence = atlasEvidence(dir, observations);
+      const major = personal && ATLAS_MAJORS[dir.id]?.test(p.majorRaw || '');
+      const chosen = personal && (profile.preferences?.primaryDirectionId === dir.id || profile.preferences?.secondaryDirectionIds?.includes(dir.id));
+      const related = !!(major || chosen || evidence.kinds);
+      const reason = evidence.reason || (major ? '与所学专业相关' : chosen ? '已设为求职意向' : '');
+      return {...dir, related, reason, evidenceKinds:evidence.kinds, evidenceRank:evidence.rank};
+    }).sort((a,b)=>Number(a.excluded)-Number(b.excluded) || Number(b.related)-Number(a.related)
+      || b.evidenceRank-a.evidenceRank || b.evidenceKinds-a.evidenceKinds || (b.score ?? -1)-(a.score ?? -1) || b.count-a.count);
   }
   const jobTypeOf = req => req.jobType || (req.kind === 'competition' ? 'competition'
     : /实习/.test(req.experience || req.recruitmentType || '') ? 'intern'
@@ -2680,7 +2907,7 @@
     buildGroundedBullets, parseJdCore, extractJobTitle, extractGates, extractDeliverables, jobRequirementsOf, jobFactsOf, JD_FACT_LABELS,
     jobTermsOf, JOB_TERM_LABELS,
     makeImportedJob, setImportedJobs, parseJobLeads,
-    jobTypeOf, sourceSnapshotOf, jobFreshness, postingIdentity, distinctPostings, jobFamilyOf, careerDirections, CAREER_DIRECTIONS, LEARNING_RESOURCES, buildEmploymentReview, buildDomainPack,
+    jobTypeOf, sourceSnapshotOf, jobFreshness, postingIdentity, distinctPostings, jobFamilyOf, careerDirections, careerAtlas, rankDataWork, CAREER_DIRECTIONS, LEARNING_RESOURCES, buildEmploymentReview, buildDomainPack,
     employmentEvidenceMappings, employmentPilotResponse, PILOT_ANSWERS, projectEmploymentMatchProfile,
     jobPracticePlan, inspectPracticePaths, PRACTICE_MODES, PRACTICE_FOCUS,
     EVIDENCE_TYPE_WEIGHT, canonicalEvidenceType, evidenceKindOf, hasHardcoreExperience,

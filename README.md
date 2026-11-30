@@ -31,7 +31,7 @@
 
 ### 核心架构亮点
 
-- **第一层 · 八维结构化字段对表（`match-2.0.0`，确定性毫秒级）**：对全量岗位逐项核对「学历门槛、类型与届别、方向与专业、城市与办公、核心硬技能（`TAXONOMY_VERSION = '2026.11.3'`，83 项结构化技能，与通用软技能分层）、成果与作品、排期与投入（含暑期/秋季实习排期冲突检测）、薪资与福利」。权重分配：`skills: 0.40`、`project: 0.26`、`internship: 0.10`、`direction: 0.08`、`location: 0.06`、`jobType: 0.04`、`salary: 0.02`、`portfolio: 0.04`，由确定性规则锁定资格三态、匹配指数、真实薪资折算（日薪按 `21.75 × 日薪`、年薪按 `年薪 ÷ 12` 统一月薪比较口径）与 JD 原文引文，杜绝幻觉。
+- **第一层 · 八维结构化字段对表（`match-2.0.0`，确定性毫秒级）**：对全量岗位逐项核对「学历门槛、类型与届别、方向与专业、城市与办公、核心硬技能（`TAXONOMY_VERSION = '2026.11.4'`，89 项结构化技能，与通用软技能分层）、成果与作品、排期与投入（含暑期/秋季实习排期冲突检测）、薪资与福利」。权重分配：`skills: 0.40`、`project: 0.26`、`internship: 0.10`、`direction: 0.08`、`location: 0.06`、`jobType: 0.04`、`salary: 0.02`、`portfolio: 0.04`，由确定性规则锁定资格三态、匹配指数、真实薪资折算（日薪按 `21.75 × 日薪`、年薪按 `年薪 ÷ 12` 统一月薪比较口径）与 JD 原文引文，杜绝幻觉。
 - **第二层 · 全五景流式 AI 副驾 + 零显存专家兜底**：全量打通 `/match-copilot`（一岗一策诊断 + `.md` 冲刺单一键导出）、`/parse-jd`（JD 语义拆解）、`/compare-jobs`（多岗对比参谋）、`/growth-plan`（「我的成长路线 · AI 两周自研导师」）、`/evidence-analyze`（「作品与经历工坊」，前后端双层 PII 隐私脱敏）及 `/employment/roadmaps/research` 联网规划智能总结。前端「☁️ 多源免费云端大模型网关」弹窗提供五大平台一键预设及实时熔断/缓存监控。
 - **直连全网公开校招 API + 31.8 万仓 + 5,611 条名企校招日历（已彻底移除 Boss直聘 / 手动粘贴 JD 入口）**：
   - **实时官网 ATS 直连**：`_employment-live-api.mjs` 直采腾讯校招（`join.qq.com`）、SmartRecruiters（`BoschGroup`、`Continental`）及 Greenhouse（`cloudflare`、`airbnb`），一键合并入库并持久化至浏览器 `state.jobs.liveJobs`。
@@ -48,7 +48,7 @@
 
 ## 更新与构建快照
 
-`index.html` 是浏览器主入口，`_cc-data.json` 与 `_cc-engine.js`（`MATCH_VERSION = 'match-2.0.0'` / `TAXONOMY_VERSION = '2026.11.3'`）是内嵌构建来源。更新仓内抽样数据或修改引擎/UI 后，按顺序执行：
+`index.html` 是浏览器主入口，`_cc-data.json` 与 `_cc-engine.js`（`MATCH_VERSION = 'match-2.0.0'` / `TAXONOMY_VERSION = '2026.11.4'`）是内嵌构建来源。更新仓内抽样数据或修改引擎/UI 后，按顺序执行：
 
 ```sh
 node _enrich-catalog.mjs

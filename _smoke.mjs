@@ -23,6 +23,21 @@ global.window = {};
 window.CC_DATA = data;
 eval(readFileSync(new URL('./_cc-engine.js', import.meta.url), 'utf8'));
 const CC = window.CC;
+{
+  const courses = [{name:'回归分析',status:'在修'},{name:'Java',status:'候选'}];
+  const profile = CC.ccProfileFromState({profile:{major:'应用统计学', courses,
+    achievements:[{title:'门店实习',desc:'参与销售预测',type:'实习'}]},jobs:{preferences:{}}});
+  const nodes = CC.careerAtlas(profile, [], courses);
+  const node = id => nodes.find(d=>d.id===id);
+  assert.ok(node('finance').related);
+  assert.match(node('data').reason,/回归分析/);
+  assert.match(node('product').reason,/门店实习/);
+  assert.equal(node('software').related,false);
+  assert.equal(node('data').count,0);
+  assert.ok(CC.careerAtlas({...profile, personalized:false}, [], courses).every(d=>!d.related&&!d.reason));
+  const rejected = {...profile,evidences:profile.evidences.map(ev=>({...ev,verificationStatus:'rejected'}))};
+  assert.equal(CC.careerAtlas(rejected, [], courses).find(d=>d.id==='product').related,false);
+}
 const p = data.personas.find((x) => x.id === 'p_chinese');
 const reqs = CC.allRequirements();
 console.log('REQ_COUNT', reqs.length, 'jobs', reqs.filter(r=>r.kind==='job').length, 'comps', reqs.filter(r=>r.kind==='competition').length);

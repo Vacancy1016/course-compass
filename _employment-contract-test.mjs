@@ -71,6 +71,24 @@ for(const [id,family] of [
   ['jr_qzhq8i','finance-investment'],['jr_1y4obg','people-operations'],['jr_1271l0g','education-training'],
 ]) assert.equal(CC.jobFamilyOf(CC.JOB_BY_ID.get(id)).id,family,id);
 assert.equal(CC.jobFamilyOf({title:'通用管理培训生'}),null);
+// Exercise classification before materialization as well as the shipped catalog.
+for (const [id, expected] of [
+  ['jr_1ns0gj3','product-operations'], ['jr_osf9ve','finance-investment'],
+  ['jr_vq9wlj','editorial'], ['wh_595da10098','store-retail'],
+  ['jr_134qjrm','procurement-logistics'], ['jr_1lu9004','product-operations'],
+  ['jr_17mgr92','pharma-clinical'], ['jr_1xw6k1h','animal-production'],
+  ['jr_1mqwtvh','sales-services'], ['jr_nw014t','finance-investment'],
+  ['jr_1srxeg5',null],
+]) {
+  const job = CC.JOB_BY_ID.get(id);
+  assert.equal(job.jobFamilyId, expected, id);
+  assert.equal(CC.jobFamilyOf({...job, jobFamilyId:null})?.id ?? null, expected, id);
+}
+assert.equal(CC.jobFamilyOf({title:'时尚精英管培生'}),null);
+assert.equal(CC.jobFamilyOf({title:'注册专员',jdText:'负责网站用户注册和账号审核。'}),null);
+assert.equal(CC.jobFamilyOf({title:'集团管培生',jdText:'多部门轮岗。【任职要求】了解门店业绩目标。'}),null);
+const nursingProfile = CC.ccProfileFromState({profile:{major:'护理学'}, jobs:{preferences:{}}});
+assert.ok(CC.careerAtlas(nursingProfile,CC.allRequirements()).find(d=>d.id==='healthcare' && d.related && d.count>0));
 const when = new Date('2026-11-19T12:00:00Z');
 const requirements = CC.allRequirements();
 const mirrors=['jr_1l85zdf','jr_1fyrogs'].map(id=>CC.REQ_BY_ID.get(id));

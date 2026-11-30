@@ -7974,7 +7974,7 @@
       },
       "schemaVersion": "1.3",
       "jobType": "campus",
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "58ab3a3bf01a1d6b29ca76daf66a2938aabc520f5dbb11e49cc6e75d56490b49",
       "sourceSnapshot": {
         "sourceId": "src_tencent",
@@ -8474,7 +8474,7 @@
       },
       "schemaVersion": "1.3",
       "jobType": "campus",
-      "jobFamilyId": "finance-accounting",
+      "jobFamilyId": "procurement-logistics",
       "jdHash": "ef164987ebc9af8d6993fed13229939b027825bd6106392e38a9f25ad662725e",
       "sourceSnapshot": {
         "sourceId": "src_tencent",
@@ -14497,7 +14497,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "process"
+      "jobFamilyId": "procurement-logistics"
     },
     {
       "id": "jr_piebt5",
@@ -16437,7 +16437,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "machine-learning"
+      "jobFamilyId": "product-operations"
     },
     {
       "id": "jr_55g1bm",
@@ -18143,7 +18143,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "product-operations"
     },
     {
       "id": "jr_1wyjojb",
@@ -18265,7 +18265,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "product-operations"
     },
     {
       "id": "jr_1rgmbji",
@@ -18512,7 +18512,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "editorial"
     },
     {
       "id": "jr_1r3pnsa",
@@ -18678,7 +18678,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "software-quality"
     },
     {
       "id": "jr_osf9ve",
@@ -18766,7 +18766,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_ok85wm",
@@ -19194,7 +19194,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "product-operations"
     },
     {
       "id": "jr_1u3pmus",
@@ -19726,7 +19726,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "product-operations"
     },
     {
       "id": "jr_yabouc",
@@ -19813,7 +19813,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_1vqkq64",
@@ -20421,7 +20421,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "visual-design"
     },
     {
       "id": "jr_1cyatab",
@@ -20687,7 +20687,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "visual-design"
     },
     {
       "id": "jr_d7jifl",
@@ -22134,7 +22134,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "bank-insurance"
     },
     {
       "id": "jr_121hwo2",
@@ -22212,7 +22212,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "procurement-logistics"
     },
     {
       "id": "jr_hvoo2c",
@@ -22291,7 +22291,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_1x4s1m",
@@ -22373,7 +22373,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_qzhq8i",
@@ -22711,7 +22711,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "data-analysis"
     },
     {
       "id": "jr_b1baih",
@@ -24057,7 +24057,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "procurement-logistics"
     },
     {
       "id": "jr_lsbshg",
@@ -24140,7 +24140,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-accounting"
     },
     {
       "id": "jr_amlwg0",
@@ -24227,7 +24227,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "procurement-logistics"
     },
     {
       "id": "jr_1nal881",
@@ -24303,7 +24303,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "process"
     },
     {
       "id": "jr_ptixib",
@@ -24393,7 +24393,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1yjs431",
@@ -24468,7 +24468,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_xhybsi",
@@ -24661,7 +24661,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_cm3iw6",
@@ -24747,7 +24747,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_nw014t",
@@ -24825,7 +24825,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_d3953w",
@@ -25093,7 +25093,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_4c02g9",
@@ -25181,7 +25181,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_lsajzj",
@@ -25271,7 +25271,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1h7nqhq",
@@ -25350,7 +25350,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1xm7rku",
@@ -25526,7 +25526,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_6qvp1p",
@@ -26466,7 +26466,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "process"
     },
     {
       "id": "jr_1ns0hh7",
@@ -26640,7 +26640,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "automation-control"
     },
     {
       "id": "jr_dmi39x",
@@ -27275,7 +27275,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "process"
     },
     {
       "id": "jr_1x5laac",
@@ -27533,7 +27533,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "process"
     },
     {
       "id": "jr_19uc08t",
@@ -28737,7 +28737,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_h69jo3",
@@ -28817,7 +28817,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_hlq57",
@@ -28903,7 +28903,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_1aqyobi",
@@ -28978,7 +28978,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "care-delivery"
     },
     {
       "id": "jr_17mgr92",
@@ -29055,7 +29055,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_6d3f0n",
@@ -29131,7 +29131,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_jq4st6",
@@ -29219,7 +29219,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_11zypqg",
@@ -29304,7 +29304,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_4dpwo2",
@@ -29492,7 +29492,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_m9r2qq",
@@ -30645,7 +30645,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_p99j4e",
@@ -30734,7 +30734,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_jcw7z",
@@ -31068,7 +31068,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_13b63d8",
@@ -31250,7 +31250,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "bank-insurance"
     },
     {
       "id": "jr_10yev68",
@@ -31765,7 +31765,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_b8sdx",
@@ -31854,7 +31854,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_4c039m",
@@ -32352,7 +32352,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "pharma-clinical"
     },
     {
       "id": "jr_1hyy4cn",
@@ -32538,7 +32538,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "finance-investment"
     },
     {
       "id": "jr_1szeoe8",
@@ -33805,7 +33805,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1xw6k1h",
@@ -33895,7 +33895,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "animal-production"
     },
     {
       "id": "jr_169reag",
@@ -34160,7 +34160,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1rq3dye",
@@ -34867,7 +34867,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "store-retail"
     },
     {
       "id": "jr_xbvf0x",
@@ -35043,7 +35043,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_cb7m3k",
@@ -35219,7 +35219,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": "brand-marketing"
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_103gcnj",
@@ -35298,7 +35298,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1qcef7u",
@@ -35377,7 +35377,7 @@
         "note": "JobRadar 本地快照。招聘状态按原始观测和截止日期计算。"
       },
       "remote": null,
-      "jobFamilyId": null
+      "jobFamilyId": "sales-services"
     },
     {
       "id": "jr_1k0hcvz",
@@ -35674,7 +35674,7 @@
         "revision": 1
       },
       "schemaVersion": "1.3",
-      "jobFamilyId": null,
+      "jobFamilyId": "procurement-logistics",
       "jdHash": "370a605b73eaafe5e988a5250799ddcc479734cf080900cb37b9a9ec9fffce07",
       "salary": null
     },
@@ -37145,7 +37145,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "editorial",
       "jdHash": "31b6f1c62d98d6b1dca63d611e4912319b2d3a4796e138d639996033297bd52e"
     },
     {
@@ -37227,7 +37227,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "editorial",
       "jdHash": "a965467b01c931fb3c03abfb5c4846b087820c7495bdaf275a4afffd8c536e6f"
     },
     {
@@ -37691,7 +37691,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "animal-production",
       "jdHash": "556a1b5606a0f4e48c75b55daa48bda92f8a286993efb86a9adf82332eb363fc"
     },
     {
@@ -37762,7 +37762,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "animal-production",
       "jdHash": "3d47e54b23595c95031cce86fa805b880b0cedae540a88ac6943550d49261d69"
     },
     {
@@ -37833,7 +37833,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "animal-production",
       "jdHash": "556a1b5606a0f4e48c75b55daa48bda92f8a286993efb86a9adf82332eb363fc"
     },
     {
@@ -37905,7 +37905,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "93a7ed9adfc1e8a114e290e47ada85245cf9726b31498b8fc83f278acb6fcd4b"
     },
     {
@@ -37988,7 +37988,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "479542c88bf9adcf0b1e958e933781490063a04811f75b6c4abc926c385f9a34"
     },
     {
@@ -38068,7 +38068,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "90b4142811456dc49a64423c09e2c446b6547d34b58f4c71cbbc5f4eb486c621"
     },
     {
@@ -38144,7 +38144,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "8105fdf82bf70da85ce49cb8d675984cddca44746c49c819fe3756400dfe0b87"
     },
     {
@@ -38220,7 +38220,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "9a6c5a253f8c246066191c2497c02950861d025389ce5ceddb44e06c9497665f"
     },
     {
@@ -38296,7 +38296,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "8dbdbbc13de4dbc3e0f37c10cfe4765549b36a0db62893098a05dbe7ecadfc6b"
     },
     {
@@ -38368,7 +38368,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "ac12ec9982f4dd47f7e19dbd6536e3d3c783e420956165d6eac0bf2da1d63212"
     },
     {
@@ -38440,7 +38440,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "6e8caddc153b4e349920e1ab4f8aef93c574ae0c0a9bf58eb0d8d14296078212"
     },
     {
@@ -38512,7 +38512,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "6e8caddc153b4e349920e1ab4f8aef93c574ae0c0a9bf58eb0d8d14296078212"
     },
     {
@@ -38584,7 +38584,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "6e8caddc153b4e349920e1ab4f8aef93c574ae0c0a9bf58eb0d8d14296078212"
     },
     {
@@ -38664,7 +38664,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "3ed25dc7cb93a68eee08a066b017ed906eb3f223e4df163ebe55341373bf7e1c"
     },
     {
@@ -38736,7 +38736,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "93a7ed9adfc1e8a114e290e47ada85245cf9726b31498b8fc83f278acb6fcd4b"
     },
     {
@@ -38810,7 +38810,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": "brand-marketing",
+      "jobFamilyId": "sales-services",
       "jdHash": "e044306eb0624ea56aa639eb56c4f045bf7f1ceacc838ff3cbd59aabff302f85"
     },
     {
@@ -38958,7 +38958,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-31"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "a201bade4cc1f2e8f6b7315aa24817d8ac36781347e7afcc0e03e98bb883f234"
     },
     {
@@ -39030,7 +39030,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "93a7ed9adfc1e8a114e290e47ada85245cf9726b31498b8fc83f278acb6fcd4b"
     },
     {
@@ -39113,7 +39113,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "479542c88bf9adcf0b1e958e933781490063a04811f75b6c4abc926c385f9a34"
     },
     {
@@ -39193,7 +39193,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "90b4142811456dc49a64423c09e2c446b6547d34b58f4c71cbbc5f4eb486c621"
     },
     {
@@ -39269,7 +39269,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "8105fdf82bf70da85ce49cb8d675984cddca44746c49c819fe3756400dfe0b87"
     },
     {
@@ -39345,7 +39345,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "9a6c5a253f8c246066191c2497c02950861d025389ce5ceddb44e06c9497665f"
     },
     {
@@ -39421,7 +39421,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "8dbdbbc13de4dbc3e0f37c10cfe4765549b36a0db62893098a05dbe7ecadfc6b"
     },
     {
@@ -39493,7 +39493,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "ac12ec9982f4dd47f7e19dbd6536e3d3c783e420956165d6eac0bf2da1d63212"
     },
     {
@@ -39565,7 +39565,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "6e8caddc153b4e349920e1ab4f8aef93c574ae0c0a9bf58eb0d8d14296078212"
     },
     {
@@ -39637,7 +39637,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "6e8caddc153b4e349920e1ab4f8aef93c574ae0c0a9bf58eb0d8d14296078212"
     },
     {
@@ -39709,7 +39709,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "6e8caddc153b4e349920e1ab4f8aef93c574ae0c0a9bf58eb0d8d14296078212"
     },
     {
@@ -39789,7 +39789,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "3ed25dc7cb93a68eee08a066b017ed906eb3f223e4df163ebe55341373bf7e1c"
     },
     {
@@ -39948,7 +39948,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "d54519f8ea71d4775289f1e0e26a71d985a02cf37efa092c6a13737a7dd88361"
     },
     {
@@ -40023,7 +40023,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "38a257f9165fbba314c89c74dbf9332e76afe3abc7ab7713813c9e50d0d8485f"
     },
     {
@@ -40098,7 +40098,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "c4c304d0031d415be84b759143e10bc14fbd52bebc480aa71ee8cadc7862465d"
     },
     {
@@ -40173,7 +40173,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "d15defe3e1d941333b4482abc6be6ed2592952c00eca2e43ae463b0fbbd5c316"
     },
     {
@@ -40248,7 +40248,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "fd6efb978ed620c8216b53ff1572fdc3ab1ab3a46c308646a0e590bd85586da8"
     },
     {
@@ -40323,7 +40323,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "a263b673ba5403dc942ee449ea5723ed973a2f000902b8749ab48ac93e78bcb6"
     },
     {
@@ -40398,7 +40398,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "13bdeb1f9c387795bc2896c140417346d236a366ac9faca5aec518a8e028c3b8"
     },
     {
@@ -40473,7 +40473,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "52825fc5f7bbf38014f5022f82d77db66460d70a38200a7f0636cb0762604660"
     },
     {
@@ -40548,7 +40548,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "3e32c46f04de13fbdec72ea1e2e4749120f53d2afa3eee58ebfe9b37ebef9e1d"
     },
     {
@@ -40623,7 +40623,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "167cc9f37be627bcb01c354b27e087b0c0acda1405f32eb903fa6a56a8323a9f"
     },
     {
@@ -40698,7 +40698,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "1b41d70f4756883f4c80867bdc2810718d88e9dfaff52897a46d77e2717b3b89"
     },
     {
@@ -40773,7 +40773,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "d5512643e9999c24e6cb07918dec1c732fca602c3c4a5b1ced085d85a3f1a033"
     },
     {
@@ -41096,7 +41096,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "editorial",
       "jdHash": "1bc72e3a5dcab0d961e10787a37497a68965f9a3696cde9c6af065c1d7be18e5"
     },
     {
@@ -41171,7 +41171,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "39b20eeaaf9cb0f84ffb95bebe43536bbedc7adc6242cd8e7562bd2dd581d8cf"
     },
     {
@@ -41244,7 +41244,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "2c06b4da6efae6ca936f9c945452cb8dd097d591a8803e78e5238ee96cbbf577"
     },
     {
@@ -41316,7 +41316,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "8bc251841f3024ecbaf1acde91edd56196c63ee9f143d236272b1ef07d0a8410"
     },
     {
@@ -41389,7 +41389,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": "brand-marketing",
+      "jobFamilyId": "sales-services",
       "jdHash": "2f43b4f98c86e97492e90cf7ca980bf76d2044276c476d19a4580997953a8607"
     },
     {
@@ -41462,7 +41462,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": "brand-marketing",
+      "jobFamilyId": "sales-services",
       "jdHash": "52b7ea6b40add3250387a0e4e4ec7654d80c87d982f1f92878fe504be7cd56d5"
     },
     {
@@ -41539,7 +41539,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2026-12-31"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "89114fb770c64f48602ad04db84d8e2f3c2956ac80dd64828f9d6c247212ee29"
     },
     {
@@ -41696,7 +41696,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-04-02"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "4a4b5267d15822cb1b2b61a3749da06d2c2f8bd5139412a7a46110ab53382617"
     },
     {
@@ -41772,7 +41772,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-04-08"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "editorial",
       "jdHash": "c4a34777face21f55ff5a84c36b66af6c658c5cf390e49c2ac97277cf9e538cf"
     },
     {
@@ -41916,7 +41916,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-29"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "4379e2e064cf1860c5c33207b94212ca0439017d023ea8836d360266a84ee152"
     },
     {
@@ -41988,7 +41988,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-29"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "ed7685b297b8fe1c3620ccb0e6ef22eeeb84d74a5547f74ac70a2c60314a8b23"
     },
     {
@@ -42146,7 +42146,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-29"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "58b0a9a32bfbee984210750469b80355a10917bd0e9c862ca64d7600dc3a3f0e"
     },
     {
@@ -42222,7 +42222,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-29"
       },
-      "jobFamilyId": "process",
+      "jobFamilyId": "procurement-logistics",
       "jdHash": "70661377e438b3e05674885c102c3a7819b00c6644863192af666a23f57d2f23"
     },
     {
@@ -42294,7 +42294,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-29"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "procurement-logistics",
       "jdHash": "ae58aa09afb6471cae4009427e94ae9b41553a57ea354c7643683b85ecb36e02"
     },
     {
@@ -42705,7 +42705,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2026-12-30"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "aef5765671d31e59378f4ff24318c7ce86b934ae94bf648ed31438a70ab5b848"
     },
     {
@@ -42875,7 +42875,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-06"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "86561b59374b761c929f15fee15fce400372bc7451674183d137a966cd783e8b"
     },
     {
@@ -42965,7 +42965,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-06"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "e7741df2c4cf6232ccefcb6f7d20c2bad051577676704563ac434068b8920795"
     },
     {
@@ -43314,7 +43314,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-10-10"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "21a99310af3cddc98e53717d77d11ba0a7a51257e2f9200a91f92809d2ef444c"
     },
     {
@@ -43694,7 +43694,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-01-29"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "2dde490d12b4ba652a692dad44c436831b6b2247f51ec36732e02a9fad3f73dc"
     },
     {
@@ -43928,7 +43928,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2026-12-03"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "4f7d94f3d3872a10b5b7c07c613ac8c7a6ef7bb2b10ef78e93de6022f377941b"
     },
     {
@@ -44090,7 +44090,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2026-12-03"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "7816abc8dcf32d6d82618f22ffb0cb0c4ced6cca98353a7da000fbc7b4898ab9"
     },
     {
@@ -44239,7 +44239,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": "brand-marketing",
+      "jobFamilyId": "sales-services",
       "jdHash": "6a7e06bfeca9641e2ac991251c8f275fb64682dd2532502c3c9b33924c6ca7b0"
     },
     {
@@ -44320,7 +44320,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-28"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "9ebd22aff54a0b694ee127d07c19d1dd38d730003ec6f1f4cfa887528daf773a"
     },
     {
@@ -44479,7 +44479,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": "brand-marketing",
+      "jobFamilyId": "sales-services",
       "jdHash": "e044306eb0624ea56aa639eb56c4f045bf7f1ceacc838ff3cbd59aabff302f85"
     },
     {
@@ -44747,7 +44747,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "process",
       "jdHash": "979b154d2a6fe29cc7e272ca68d5965ef9d47d5f16d8b7633d5ce781f90b030b"
     },
     {
@@ -45145,7 +45145,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "finance-accounting",
       "jdHash": "67c303abca82e84d264acd06d9b78cec4fd7488439d6a93fc0ac2883f6d2f2ad"
     },
     {
@@ -46353,7 +46353,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "systems-development",
       "jdHash": "1b061a7b8ee9ce98f1ecbbef519a2b273eb501a00945c12dcd4301a2fc24278b"
     },
     {
@@ -46538,7 +46538,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "systems-development",
       "jdHash": "3338b7046f40f098777aa6ae76db05c2fa0947ab21669133f419b621940c9971"
     },
     {
@@ -46782,7 +46782,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "software-quality",
       "jdHash": "2195ad427230e716d6958f2995365ed5b876c0392201682f691f92d412800668"
     },
     {
@@ -47157,7 +47157,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "ai-applications",
       "jdHash": "ccd9a8b2f5ea1dbca12ab715ae81b54c792cdc883a44dca976855b63023a64ed"
     },
     {
@@ -47305,7 +47305,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "74fd2fc149fc02cfc070091b711275928c1a630d89560df996983e97c147ec68"
     },
     {
@@ -47369,7 +47369,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "f645b26882c51bac1c33b084e042e358e4de853be10468e21a610ebc68dce6c5"
     },
     {
@@ -47433,7 +47433,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "f645b26882c51bac1c33b084e042e358e4de853be10468e21a610ebc68dce6c5"
     },
     {
@@ -47497,7 +47497,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "f645b26882c51bac1c33b084e042e358e4de853be10468e21a610ebc68dce6c5"
     },
     {
@@ -47561,7 +47561,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "f645b26882c51bac1c33b084e042e358e4de853be10468e21a610ebc68dce6c5"
     },
     {
@@ -47626,7 +47626,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -47691,7 +47691,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "b20c457592c2f43cfa4e14e44ce68bf89a9e87a236be6402144a4d0d698f82de"
     },
     {
@@ -47755,7 +47755,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "30fa7ff9019b10e7268e771450ee1bc0bca52bec5585c755d8d7a198ce8bd277"
     },
     {
@@ -47820,7 +47820,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": "brand-marketing",
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -47885,7 +47885,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -47950,7 +47950,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -48084,7 +48084,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "a225c0e8845ad4436e6e72aeecce01b076bf92c27eaa4a3d38dd235d28799484"
     },
     {
@@ -48149,7 +48149,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-07-31"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "care-delivery",
       "jdHash": "64f7ce78ae5991c6e4574a5b337e506d7e1c068c362ca1f8fb0cbfda36c65fe0"
     },
     {
@@ -48360,7 +48360,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-10-01"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "finance-accounting",
       "jdHash": "b0cb714e9315e97d88c658cebfc144e94b210743129b03e4775e2656b6432dce"
     },
     {
@@ -48576,7 +48576,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-10-01"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "care-delivery",
       "jdHash": "c86542a075f75e33988668c23f6dc3169292b143b45c0d7df083235f1c981ed2"
     },
     {
@@ -48785,7 +48785,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "7380f1587517a99de33be07d5de20ab07af51952c649445ea4d980a5c39abef7"
     },
     {
@@ -48877,7 +48877,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "systems-development",
       "jdHash": "485c1aa5210e00600cab2ab33c9686f3fce0a317379fa445b5c99f747ccaf802"
     },
     {
@@ -49035,7 +49035,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "systems-development",
       "jdHash": "fab1de7274e91cafee5aeaf7b14c5c9272b3a35f7c5ebf149ff4c7dd9e54e1a5"
     },
     {
@@ -49326,7 +49326,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "circuits",
       "jdHash": "7be39dbcd114287e34363866d745b1c21c16388502afc4c894c49348ab5c5fc6"
     },
     {
@@ -49393,7 +49393,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "circuits",
       "jdHash": "42d5e79d371a656c1cc535edd359a253539c31209bb656fe871388d2139bb629"
     },
     {
@@ -49471,7 +49471,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "circuits",
       "jdHash": "9808267d840975e468c025a921fc5838323988d71478d6810e446ba1ab7755c8"
     },
     {
@@ -49536,7 +49536,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "circuits",
       "jdHash": "7200fd37a299269bc8d5159a85e1c8060f2a9dcdf7b54aad12acba7cc8fdd6cd"
     },
     {
@@ -49628,7 +49628,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": "backend",
+      "jobFamilyId": "systems-development",
       "jdHash": "87a941b19f5d72c7396e56b58d0408aab4df5b24aaed6f0703dac7f11dc33f60"
     },
     {
@@ -50125,7 +50125,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "software-quality",
       "jdHash": "8e86e54bc8c057e5fd7356460d67fe9bb0c30a1a94e6c7449f29870d88d68cf6"
     },
     {
@@ -50777,7 +50777,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "1c5639c0bda80ce6d9b9469b83628103c0e1cf3b9160cdf66fe81619803834c0"
     },
     {
@@ -50853,7 +50853,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "bed15282b907cf18289ab5f15014e00a50dcc3004cf89cf47749a3fa3d090b75"
     },
     {
@@ -50929,7 +50929,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "11867c060da37a8cb9f83ff569cf145619998fd01c54c276fcfa09dc7906f81b"
     },
     {
@@ -51009,7 +51009,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "4f8ff78e9f4e02c40c3582e021c04f33e7ce41a42f9fed6c8579f194a1fcd334"
     },
     {
@@ -51166,7 +51166,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "e57a08abde13ab9c707187d21c71c5263b7586c0eaf9b47aac4f5c4da8c53a5c"
     },
     {
@@ -51242,7 +51242,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "e57a08abde13ab9c707187d21c71c5263b7586c0eaf9b47aac4f5c4da8c53a5c"
     },
     {
@@ -51318,7 +51318,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "501b3b11828112a9367d578dfe61edc857f1acd553a84656dd1f431e1b83d587"
     },
     {
@@ -51398,7 +51398,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "2f30783f4779d1bed55943ab94bb4becf4be0e0131cf9d2f865ca25fd7260591"
     },
     {
@@ -51474,7 +51474,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "69fe2610b74dbb0285c1bf825498aa8aeae126ce76af2cc71a78cca8493537e6"
     },
     {
@@ -51554,7 +51554,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "fa6411428aa1d5e45e3cec422688bcd63f3556966c01b012ead7f2497e254021"
     },
     {
@@ -51634,7 +51634,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "08e770924b8353531420550233031fc1d7ee397db4657eca46146df5bfb7acfd"
     },
     {
@@ -51706,7 +51706,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "93a7ed9adfc1e8a114e290e47ada85245cf9726b31498b8fc83f278acb6fcd4b"
     },
     {
@@ -51785,7 +51785,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "1c5639c0bda80ce6d9b9469b83628103c0e1cf3b9160cdf66fe81619803834c0"
     },
     {
@@ -51861,7 +51861,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "bed15282b907cf18289ab5f15014e00a50dcc3004cf89cf47749a3fa3d090b75"
     },
     {
@@ -51937,7 +51937,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "11867c060da37a8cb9f83ff569cf145619998fd01c54c276fcfa09dc7906f81b"
     },
     {
@@ -52017,7 +52017,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "4f8ff78e9f4e02c40c3582e021c04f33e7ce41a42f9fed6c8579f194a1fcd334"
     },
     {
@@ -52174,7 +52174,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "e57a08abde13ab9c707187d21c71c5263b7586c0eaf9b47aac4f5c4da8c53a5c"
     },
     {
@@ -52250,7 +52250,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "e57a08abde13ab9c707187d21c71c5263b7586c0eaf9b47aac4f5c4da8c53a5c"
     },
     {
@@ -52326,7 +52326,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "501b3b11828112a9367d578dfe61edc857f1acd553a84656dd1f431e1b83d587"
     },
     {
@@ -52406,7 +52406,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "2f30783f4779d1bed55943ab94bb4becf4be0e0131cf9d2f865ca25fd7260591"
     },
     {
@@ -52482,7 +52482,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "69fe2610b74dbb0285c1bf825498aa8aeae126ce76af2cc71a78cca8493537e6"
     },
     {
@@ -52562,7 +52562,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "education-training",
       "jdHash": "fa6411428aa1d5e45e3cec422688bcd63f3556966c01b012ead7f2497e254021"
     },
     {
@@ -52637,7 +52637,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "f191c7cc010bba23b2b3ca8f785f2fc4f50e7bb236345ca5b0e92bc2129cde8a"
     },
     {
@@ -52712,7 +52712,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "e415666546de3a0fad36978259dd3f240e087d58c914ed092b0e39f653f0f4ca"
     },
     {
@@ -52787,7 +52787,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "8245f21b78590d3d87f02c403a88d4c868fb78d5039b989abda9ad9834c635a0"
     },
     {
@@ -52862,7 +52862,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "fc806f990402a2fe3b4080bdb62267eabc6825f67aa19dc96de7aa02d5ece61d"
     },
     {
@@ -52937,7 +52937,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "e7c1c4983a43e95083576d943dfe4535be026e7d04ad6d9ebd06cb240872bad7"
     },
     {
@@ -53012,7 +53012,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "f62e587c46ffadf5c778190b2d65a9b26cbb6eae1a09ad557da6fc7ae8b55f98"
     },
     {
@@ -53087,7 +53087,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "54777f74e705a9a2ba672b70997ad4f09abeaeef33b667a7391da7aac8c6d962"
     },
     {
@@ -53162,7 +53162,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "bd092c7294d7304548f5abc33e380b815ac995964dac2d4634788a9962f54ee0"
     },
     {
@@ -53237,7 +53237,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "f978a631558d5141875dc1770706b40002ca9f6375851bc8a9455802db2c948e"
     },
     {
@@ -53312,7 +53312,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "937bffb684ddb3d20a184ab00125d7a39e7c86f7f725da46c3e93e6ab8e8b497"
     },
     {
@@ -53387,7 +53387,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "fb59692b5ffa07c67746939fcf9b722885d46a4d8cba721dedd6fc1556f5a347"
     },
     {
@@ -53462,7 +53462,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "0096b1009423224a803e9f48d7ebc89cc483fd0e54e20efecf7420027f48bfe6"
     },
     {
@@ -53543,7 +53543,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2026-12-20"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "1d4f25cda896cab65d7b57254543b8ed77875a1eedfa271a2958ddd19ca74baa"
     },
     {
@@ -54444,7 +54444,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "24ca4e254d933dfaf7b52519c3df24d0ec11fb7aa6e894f4392e08ebbd10b9dc"
     },
     {
@@ -54750,7 +54750,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "2d9f17dee2ba2c1fd3888f6e2f8a936e186ef97ec0917f14f543ffc101f90b21"
     },
     {
@@ -55055,7 +55055,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "machine-learning",
       "jdHash": "5b65bb6d287b97e066aaf4e4e420f64a35ce91d9a54297bc7f4b2f3637a97de9"
     },
     {
@@ -55225,7 +55225,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "d529934228ef7cda80f94cf87cf9118ad7c6fedcdaf853b3ad9903a803a88d90"
     },
     {
@@ -55290,7 +55290,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "store-retail",
       "jdHash": "6f448796c37eabbdd78910da7ee0f85db37a26cb36de7697c3a7fd9c17365217"
     },
     {
@@ -55591,7 +55591,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "47ffc17b71ead79f4dc8dfd20be188bbcce84719fce0d9a57d8c57b330f51bc7"
     },
     {
@@ -55656,7 +55656,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -55721,7 +55721,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -55786,7 +55786,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -55851,7 +55851,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -55915,7 +55915,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "data-analysis",
       "jdHash": "f51dc2e0ba9df5131afea35d9298dc5848043755b89fc1c3fc07455b33145eba"
     },
     {
@@ -55979,7 +55979,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "software-quality",
       "jdHash": "d04edb96ea6b4b3871792a3a5ebbe75f33b8261a455309cee39f8a87f0653b46"
     },
     {
@@ -56043,7 +56043,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "software-quality",
       "jdHash": "d04edb96ea6b4b3871792a3a5ebbe75f33b8261a455309cee39f8a87f0653b46"
     },
     {
@@ -56108,7 +56108,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "sales-services",
       "jdHash": "efdb369a8df19e34a299fe8c9c680b89d3fc00b57516d4746fdc9a6d2b842190"
     },
     {
@@ -56269,7 +56269,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "finance-investment",
       "jdHash": "850aef1c5751d554e62dcaf553728789b9cefe40dbd34f020b827cfb66ef2250"
     },
     {
@@ -56406,7 +56406,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "people-operations",
       "jdHash": "e8596cb246663e6b586e0fddccf458daea881f428fae313e5d75d3d6379756eb"
     },
     {
@@ -56618,7 +56618,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-31"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "brand-marketing",
       "jdHash": "1ae474f478d045007590c9d951d0f74d07ab47a86b716b78326c08a497d53b22"
     },
     {
@@ -56683,7 +56683,7 @@
         "linkScope": "job_detail",
         "applyEndAt": "2027-05-31"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "care-delivery",
       "jdHash": "907cefeab126d6ae17091393e327696232577e93ba29381e61019912322ff90a"
     },
     {
@@ -56876,7 +56876,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "bank-insurance",
       "jdHash": "eecd15773d8732ed9155011dab551d351737c979b6537a29daa6d89ba293d435"
     },
     {
@@ -57082,7 +57082,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "bank-insurance",
       "jdHash": "08c16db0ee12cb89e596021c2f15fae4c2d5717f416311fea15309a6c5449f88"
     },
     {
@@ -57151,7 +57151,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "bank-insurance",
       "jdHash": "965fd1de8c04c15d4fac970a048aa09b81d17e62fa0f4274d8623cb2dc07fc00"
     },
     {
@@ -57541,7 +57541,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": "backend",
+      "jobFamilyId": "systems-development",
       "jdHash": "d2c5a85b8f677d1906526c98ce65906f57f8fb93f3620d911f68cd5db869ad58"
     },
     {
@@ -57862,7 +57862,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "circuits",
       "jdHash": "56ef565fe83a32a3d19d0ff73cc162fe508f576316312f629d4a6ae0055780bf"
     },
     {
@@ -58116,7 +58116,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "machine-learning",
       "jdHash": "efb5fb186e6d0447fa7bd2673a2e13ae54435128e86042e733b33bbd68c94f82"
     },
     {
@@ -58343,7 +58343,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "f056a5bad09c25388f3ca9a254fd7c978d91abe92f1e70d0414205af42bec419"
     },
     {
@@ -58432,7 +58432,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "ai-applications",
       "jdHash": "4d44e52ea87c11f35c9d98969ed05d22e1324be34306b013cb26857b9dbbe953"
     },
     {
@@ -58496,7 +58496,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "editorial",
       "jdHash": "883075dd99910961bca192b13bd66bc3cc62a06cb548dbb548dc674a4266f63b"
     },
     {
@@ -58565,7 +58565,7 @@
         "status": "observed_active",
         "linkScope": "job_detail"
       },
-      "jobFamilyId": null,
+      "jobFamilyId": "product-operations",
       "jdHash": "4cf6526e599fcfcebdc5e3babcf023282e130e3f49d16a341b0825cf085967c4"
     }
   ],

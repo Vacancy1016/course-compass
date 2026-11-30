@@ -6,7 +6,7 @@
 
 | 维度 | 升级前原型（2026-11-19 基线） | 升级后商业版（2026-11-20 实测） |
 | --- | --- | --- |
-| 内联引擎与浏览器渲染 | HTML 内嵌引擎滞后，`ccJobCard()` 抛异常阻塞 | `_cc-engine.js` (`match-2.0.0`, taxonomy `2026.11.3`) 与 `index.html` 完全同步，零控制台报错 |
+| 内联引擎与浏览器渲染 | HTML 内嵌引擎滞后，`ccJobCard()` 抛异常阻塞 | `_cc-engine.js` (`match-2.0.0`, taxonomy `2026.11.4`) 与 `index.html` 完全同步，零控制台报错 |
 | 外部/Boss直聘手动粘贴 | 存在手动粘贴外部 JD 表单，体验割裂 | **彻底移除** `#cc-import-form` 与导入按钮，历史 `importedJobs` 启动自动清理 |
 | 全网 API 与公开数据规模 | 单一企业 79 条样本，薪资与门槛全空 | **682 条精选岗位 + 8 项竞赛 = 690 需求**；**160 条真实薪资**、257 条届别、567 条学历、489 条行业、**180 条精选校招日历**；直连 **腾讯 / SmartRecruiters / Greenhouse** 实时 API + **318,433 条 SQLite 招聘仓** + **5,611 条校招日历** |
 | 经历与课设权重体系 | 普通成果/作业虚高进入 `evidenced` | **严格单调权重**：`internship > project > competition > research > other > coursework > courseOnly`；未核验课设停留 `learned_unverified` |
@@ -18,7 +18,7 @@
 
 ### 2.1 八维确定性匹配算法（[`_cc-engine.js`](_cc-engine.js)）
 
-- **算法版本与词表**：`MATCH_VERSION = 'match-2.0.0'`、`TAXONOMY_VERSION = '2026.11.3'`，新增 11 项工业级硬技能（`golang`、`cpp_modern`、`redis`、`mq_kafka`、`cloud_k8s`、`computer_vision`、`ros_slam`、`fpga_verilog`、`ai_agent_workflow`、`sql_bi`、`growth_ops`），结构化技能词典共 **83 项**。
+- **算法版本与词表**：`MATCH_VERSION = 'match-2.0.0'`、`TAXONOMY_VERSION = '2026.11.4'`，新增 11 项工业级硬技能（`golang`、`cpp_modern`、`redis`、`mq_kafka`、`cloud_k8s`、`computer_vision`、`ros_slam`、`fpga_verilog`、`ai_agent_workflow`、`sql_bi`、`growth_ops`），结构化技能词典共 **89 项**。
 - **权重配比**：`skills: 0.40`、`project: 0.26`、`internship: 0.10`、`direction: 0.08`、`location: 0.06`、`jobType: 0.04`、`salary: 0.02`、`portfolio: 0.04`。
 - **关键机制**：
   - 同一岗位下仅变更单一经历类型时的严格单调性已通过单测验证：`internship (39) > project (34) > competition (33) > coursework (22) > courseOnly (17)`。

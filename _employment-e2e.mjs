@@ -152,6 +152,9 @@ try {
   const investment=await (await fetch(listUrl+'?direction=finance&family=finance-investment')).json();
   assertEmploymentShape('PublicJobListResponse',investment);
   assert.ok(investment.items.some(item=>item.id==='jr_qzhq8i'&&item.familyId==='finance-investment'));
+  const medical=await (await fetch(listUrl+'?direction=healthcare&family=care-delivery')).json();
+  assertEmploymentShape('PublicJobListResponse',medical);
+  assert.ok(medical.items.length>0 && medical.items.every(item=>item.familyId==='care-delivery'));
   const mirrors=['jr_1l85zdf','jr_1fyrogs'];
   const mirrorSearch=await (await fetch(listUrl+'?q='+encodeURIComponent('Agent 开发工程师—人工智能研究院')+'&family=ai-applications')).json();
   assertEmploymentShape('PublicJobListResponse',mirrorSearch);
@@ -253,7 +256,7 @@ try {
   await jobsTab.click();
   await page.locator('[data-action="cc-persona"]').first().click();
   assert.deepEqual(errors, [], 'Loading a persona should render without an exception');
-  await cards.first().waitFor();
+  await page.locator('.cc-atlas-star').first().waitFor();
   assert.ok((await savedState()).profile.saved, 'Loading a persona should persist the profile');
 
   await page.locator('.cc-employment-nav [data-mode="leads"]').click();
@@ -283,7 +286,7 @@ try {
 
   await page.locator('.nav-item[data-module="dash"]').click();
   await jobsTab.click();
-  await cards.first().waitFor();
+  await page.locator('.cc-atlas-star').first().waitFor();
   await page.locator('.cc-employment-nav [data-mode="list"]').click();
   await page.locator('[data-action="cc-filter"][data-f="exp"][data-k="实习"]').click();
   await page.locator('#cc-job-search').fill('项目');
@@ -468,7 +471,7 @@ try {
   assert.notEqual((await savedState()).jobs.filters.company,'all');
   await page.locator('.cc-employment-nav [data-mode="home"]').click();
   const familyId='backend',directionId='software';
-  await page.getByRole('button',{name:'探索其他方向',exact:true}).click();
+  await page.getByText('调整主方向、次方向和暂不考虑的方向',{exact:true}).click();
   await page.locator(`[data-action="cc-direction"][data-pref="primary"][data-id="${directionId}"]`).click();
   assert.equal((await savedState()).jobs.preferences.primaryDirectionId,directionId);
   assert.equal((await savedState()).jobs.viewMode,'direction');
@@ -478,6 +481,7 @@ try {
   const scopeOf=locator=>locator.evaluateAll(items=>items.map(item=>CC.jobFamilyOf(CC.REQ_BY_ID.get(item.dataset.jobId))));
   assert.ok((await scopeOf(cards)).every(item=>item.directionId===directionId));
   assert.ok(await page.evaluate(()=>window.scrollY<10));
+  await page.getByText('按细分岗位筛选',{exact:true}).click();
   await page.locator(`[data-action="cc-family"][data-id="${familyId}"]`).click();
   assert.equal((await savedState()).jobs.viewMode,'family');
   assert.equal(new URL(page.url()).hash,'#jobs/family/backend');
@@ -506,6 +510,7 @@ try {
     assert.ok((await scopeOf(direct.locator('.cc-job-card'))).every(item=>item.id===familyId));
     await direct.goto(origin+'/#jobs/direction/hardware');
     await direct.getByRole('heading',{name:'硬件与电子电路',exact:true}).waitFor();
+    await direct.getByText('按细分岗位筛选',{exact:true}).click();
     await direct.getByRole('region',{name:'该方向的岗位族'}).getByRole('button',{name:/硬件开发 \/ 电路设计/}).click();
     await direct.waitForURL('**/#jobs/family/circuits');
     await direct.getByRole('heading',{name:'硬件开发 / 电路设计',exact:true}).waitFor();
@@ -535,9 +540,18 @@ try {
   assert.equal((await savedState()).jobs.filters.direction,directionId);
   assert.equal((await savedState()).jobs.filters.family,familyId);
   await page.locator('.cc-employment-nav [data-mode="home"]').click();
-  const featured=page.getByRole('region',{name:'首页推荐岗位'}).locator('.cc-job-card');
-  await featured.first().waitFor();
-  assert.ok((await scopeOf(featured)).every(item=>item.directionId===directionId));
+  const star=page.locator('.cc-atlas-star[data-id="software"]');
+  if(!await star.count()) await page.locator('[data-action="cc-explore-more"]').click();
+  const listedCount=Number((await star.textContent()).match(/已收录 (\d+) 条/)[1]);
+  await page.setViewportSize({width:390,height:800});
+  assert.ok(await star.isVisible());
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1));
+  await star.click();
+  await cards.first().waitFor();
+  assert.ok(await page.getByText(listedCount+' 条真实岗位快照',{exact:false}).isVisible());
+  assert.ok((await scopeOf(cards)).every(item=>item.directionId===directionId));
+  await page.setViewportSize({width:1280,height:800});
+  await page.locator('.cc-employment-nav [data-mode="home"]').click();
   await page.getByRole('button',{name:'查看全部岗位',exact:false}).click();
   assert.equal((await savedState()).jobs.filters.direction,'all');
   assert.equal((await savedState()).jobs.filters.family,'all');
@@ -710,6 +724,30 @@ try {
   await reviewPage.locator('[data-action="gate-defer-all"]').first().click();
   await reviewPage.locator('[data-action="profile-save"]').click();
   await reviewPage.locator('.nav-item[data-module="jobs"]').click();
+  const hrNode=reviewPage.locator('.cc-atlas-star[data-id="people"]');
+  assert.equal(await hrNode.count(),0);
+  await reviewPage.locator('.cc-preferences > summary').click();
+  await reviewPage.getByText('从简历添加经历',{exact:true}).click();
+  await reviewPage.locator('#cc-resume-form select').selectOption('实习实践');
+  await reviewPage.locator('#cc-resume-form textarea').fill('春季校外实习\n协助招聘团队负责简历初筛和面试安排。');
+  await reviewPage.locator('#cc-resume-form [type="submit"]').click();
+  await reviewPage.locator('#cc-resume-confirm [name="confirmVerified"]').check();
+  await reviewPage.locator('#cc-resume-confirm [type="submit"]').click();
+  await hrNode.waitFor();
+  assert.match(await hrNode.textContent(),/简历初筛|面试安排/);
+  await hrNode.click();
+  await reviewPage.locator('.cc-job-card').first().waitFor();
+  await reviewPage.locator('.cc-employment-nav [data-mode="home"]').click();
+  await reviewPage.locator('.cc-preferences > summary').click();
+  await reviewPage.getByText('从简历添加经历',{exact:true}).click();
+  await reviewPage.locator('#cc-resume-form textarea').fill('仓储平台项目\n维护 ETL 流水线与数仓分层。');
+  await reviewPage.locator('#cc-resume-form [type="submit"]').click();
+  await reviewPage.locator('#cc-resume-confirm [name="confirmVerified"]').check();
+  await reviewPage.locator('#cc-resume-confirm [type="submit"]').click();
+  await reviewPage.locator('.cc-atlas-star[data-id="data"]').click();
+  const firstDataCard=reviewPage.locator('.cc-job-card').first();
+  assert.equal(await firstDataCard.getAttribute('data-job-id'),'tx_1283126531220382720');
+  assert.match(await firstDataCard.textContent(),/仓储平台项目.*ETL.*岗位原文/);
   await reviewPage.locator('.cc-employment-nav [data-mode="list"]').click();
   await reviewPage.getByText('招聘来源与快照检查',{exact:true}).click();
   await reviewPage.locator('.cc-source-health').first().waitFor();
@@ -916,21 +954,21 @@ try {
     await vaultPage.locator('[data-action="preview-mode"][data-mode="capability"]').click();
     await vaultPage.locator('[data-action="profile-save"]').click();
 
-    // Open user path exploration -> Consistent direction index in Diagnosis & Employment -> Job Save Write-Back -> Conflict Chart
+    await vaultPage.getByRole('heading',{name:'岗位星图',exact:true}).waitFor();
+    await vaultPage.locator('.nav-item[data-module="paths"]').click();
     assert.deepEqual(await vaultPage.evaluate(() => state.paths), [], 'Paths must remain empty until user freely chooses');
     await vaultPage.locator('[data-action="path-toggle"][data-path="kaoyan"]').click();
     await vaultPage.locator('[data-action="path-toggle"][data-path="jiuye"]').click();
     await vaultPage.locator('[data-action="go-diag"]').click();
     await vaultPage.locator('[data-action="diag-tab"][data-path="jiuye"]').click();
-    const diagDirIndex = (await vaultPage.locator('#diag-jiuye-summary .tag.blue').first().textContent()).trim();
+    const diagDirection = (await vaultPage.locator('#diag-jiuye-summary p b').first().textContent()).trim();
     await vaultPage.locator('[data-action="diag-add-path"][data-path="baoyan"]').click();
     assert.ok(await vaultPage.locator('[data-action="diag-tab"][data-path="baoyan"]').isVisible());
     await vaultPage.locator('.nav-item[data-module="jobs"]').click();
     assert.equal(await vaultPage.locator('.cc-quick-tools').count(), 0, 'Duplicate quick tools bar must be removed');
     assert.equal(await vaultPage.getByText('求职就绪度概览', { exact: false }).count(), 0, 'Fake KPI strip must be removed');
     assert.equal(await vaultPage.getByLabel('31.8万校招仓定向直通车').count(), 0, 'Duplicate warehouse strip must be removed from home');
-    const jobsDirIndex = (await vaultPage.locator('.cc-direction-card .tag.blue').first().textContent()).trim();
-    assert.equal(diagDirIndex, jobsDirIndex, 'Diagnosis direction index must match Employment direction card index');
+    assert.equal(diagDirection, await vaultPage.locator('.cc-atlas-star strong').first().textContent());
     await vaultPage.locator('.cc-employment-nav [data-mode="list"]').click();
     await vaultPage.locator('.cc-job-card [data-action="cc-save-job"]').first().click();
     await vaultPage.locator('.nav-item[data-module="diag"]').click();
@@ -981,8 +1019,8 @@ try {
     await vaultPage.locator('[data-action="profile-save"]').click();
     await vaultPage.locator('.nav-item[data-module="jobs"]').click();
     assert.ok(await vaultPage.locator('.cc-profile-bar').getByText('已继承课设/实验 1 项', { exact: false }).first().isVisible());
-    assert.ok(await vaultPage.getByRole('heading', { name: '方向与岗位族', exact: true }).isVisible());
-    assert.ok(await vaultPage.getByRole('heading', { name: '软件开发', exact: true }).first().isVisible());
+    assert.ok(await vaultPage.getByRole('region', { name: '岗位大类星图' }).isVisible());
+    assert.ok(await vaultPage.locator('.cc-atlas-star[data-id="software"]').isVisible());
   } finally {
     await vaultContext.close();
   }

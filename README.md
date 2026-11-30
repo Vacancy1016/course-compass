@@ -24,7 +24,7 @@
 ## 就业·岗位库（双擎架构 · 离线简历解析 · 四步精简成长路线 · 静态 + 本地双模运行）
 
 支持两种零成本打开方式：
-1. **在线静态网站版（免安装即开即用）**：直接浏览器访问 [https://xxr627.github.io/course-compass/](https://xxr627.github.io/course-compass/)。自动激活纯前端八维引擎 + `expert-copilot-v2` 专家副驾 + 浏览器端离线 PDF/DOCX 简历解析（亦可在「☁️ 云端 API 配置」填入个人免费魔搭/硅基流动/智谱会话 Key 直连大模型）。
+1. **在线静态网站版（免安装即开即用）**：直接浏览器访问 [https://kuchaishi.github.io/course-compass/](https://kuchaishi.github.io/course-compass/)。自动激活纯前端八维引擎 + `expert-copilot-v2` 专家副驾 + 浏览器端离线 PDF/DOCX 简历解析（亦可在「☁️ 云端 API 配置」填入个人免费魔搭/硅基流动/智谱会话 Key 直连大模型）。
 2. **本机全量引擎版（含 31.8 万 SQLite 校招仓 + `.env.local` 多源免费云网关）**：Windows 下双击运行 **`start.bat`**（自动识别便携版 Node 路径并打开 `http://127.0.0.1:8090/`），或在终端运行 `node _serve.mjs`（部署至 **Qoder Sites** 或公网容器时可执行 `HOST=0.0.0.0 PORT=8090 node _serve.mjs`）。服务端内置同源、`127.0.0.1` 与 `X-Forwarded-Host` 安全校验及请求限流保护。**默认严格零本地 GPU 占用**：绝不自动探测或拉起本机 Ollama / 千问权重（避免抢占宿主机训练显存）；仅当显式设置 `CC_ENABLE_LOCAL_LLM=1` 时才启用本地 Ollama。
 
 云端内置 **多源纯免费 OpenAI 兼容瀑布流网关（零付费扣费风险）**：支持在 `.gitignore` 忽略的 `.env.local`、页面「☁️ 云端 API 配置」弹窗一键挂载或通过 `node _setup-modelscope.mjs <Token>` 配置 **`MODELSCOPE_API_KEY`（方案一 · 魔搭 API-Inference 每日免费额度，超额仅返 `429` 绝不自动扣费；内置 7 款实测纯免费模型：`Qwen/Qwen3.8-27B` 首选、`Qwen/Qwen3.8-Flash-Next`、`deepseek-ai/DeepSeek-V4.1-Flash-1017`、`Qwen/Qwen3.5-122B-A10B`、`Qwen/Qwen3.5-397B-A17B`、`deepseek-ai/DeepSeek-V4-Pro-0813`、`Qwen/Qwen3.5-35B-A3B`）→ `SILICONFLOW_API_KEY`（硅基流动永久免费 `Qwen/Qwen3-8B` / `GLM-4-9B`）→ `ZHIPU_API_KEY`（智谱永久免费 `glm-4.7-flash` / `glm-4.5-flash` / `glm-4-flash-250414` 跨平台二顺位自动兜底）→ `DASHSCOPE_API_KEY` / `QIANFAN_API_KEY` → `expert-copilot-v2`（零显存规则兜底）**。网关自动执行 **`3.5s` 首字超时截断（TTFT Guard）+ `120s` 拥塞冷却熔断 + `401/403/429` 跨平台无缝回退 + `enable_thinking: false` / `<think>` 流式净滤 + `30min` 内容哈希内存缓存（秒回 `1ms`）**。
@@ -45,6 +45,40 @@
   - **SVG 三栏溯源图谱**：岗位详情直观渲染 `我的实战/经历证据 → 岗位核心硬技能三态 → JD 原文依据条文` 三栏连线图谱，硬核实证、低权课设与急需缺口一图清晰。
   - **A4 定制定向简历工坊 & 导出**：支持按目标岗位实时重排 STAR 要点、缺失指标标出 `[待补充实测数据]`，提供 Markdown 下载与浏览器 A4 打印排版（`@media print`）。
   - **五阶段投递看板与面试复盘**：提供五阶段状态流转看板，并支持录入高频追问生成专项加练动作与能力映射。
+
+## 实战情报与每周经验采集系统（SDD M0–M4 完整闭环）
+
+围绕「反焦虑 · 零软广 · 同起点对标 · 阅后即行动」原则，系统按 SDD 规范完整落地多源经验采集、反软广蒸馏、`intel-rank-2.0` 个性化精排与四环自我更新（规格文档见 [`docs/sdd/`](docs/sdd/01-PRD-experience-intel.md)）：
+
+- **免 Rust / 免 Docker 开箱即用的本地 Firecrawl v2 兼容底座（[`_firecrawl-local-serve.mjs`](_firecrawl-local-serve.mjs) & [`_firecrawl-client.mjs`](_firecrawl-client.mjs)）**：
+  - 内置完整 SSRF 私网与 DNS 重绑定守卫（兼容 Windows TUN Fake-IP 域名解析，严拦回环/内网/云元数据 IP）、严格遵守目标站点 `robots.txt`、`onlyMainContent` 净版 Markdown 提取、`maxAge` 缓存复用及按需 Playwright/Edge 动态渲染；
+  - 搜索发现（`/v2/search`）自动协同 Firecrawl Cloud / Keyless 索引或自托管 `SEARXNG_ENDPOINT`，同时无缝兼容本机 Rust `firecrawl-local serve`（`127.0.0.1:3002`）与 Docker 自托管服务。
+- **五源合规采集与四重反软广蒸馏（[`_crawl-experiences.mjs`](_crawl-experiences.mjs)）**：
+  - 覆盖 **牛客网、知乎、小红书、GitHub 开源经验仓、B站专栏与高校官方就业网**；遇 `robots.txt` 限制或 `401/403/429` 零对抗优雅降级为公开索引摘要或进入渠道冷却；
+  - 经 **64-bit SimHash 跨平台洗稿合并 → 确定性反软广/引流黑名单 → 多源免费云网关（带零显存纯规则兜底）结构化提炼 → 双层 PII 脱敏与多源交叉印证聚类** 后写入 `_research/experiences.db`。
+- **同构六维精排 `intel-rank-2.0` + MMR 多样性重排 +「一核三嵌」行动闭环**：
+  - 在 [`_cc-engine.js`](_cc-engine.js) 前后端同构计算「路径契合 25% + 同侪起点相似度 22% + 个人技能缺口互补 20% + 指导纯度 15% + 半衰期时效 10% + 学制窗口共振 8%」，输出可解释 `why[]` 标签；
+  - 触达 **海图首页 4 槽位防焦虑周报**、**核心导航「实战情报」库**、**路径与诊断同起点破局卡** 与 **岗位详情同方向面经栏**，支持一键 `⚡ 采纳进本周行动`（联动冲突海图重算工时）、`🎯 收入面试复盘题库`、`🛠️ 去经历工坊参考`。
+- **四环自我更新**：动态 `QueryPlanner`（联动岗位仓新兴热门技能）+ **UCB1 多臂老虎机**渠道预算自愈 + 存量死链/跨届归档巡检 + 本地 `AES-GCM` 零知识反馈学习，并由 [`.github/workflows/weekly-intel-sync.yml`](.github/workflows/weekly-intel-sync.yml) 每周日自动巡航同步静态站快照。
+
+```powershell
+# 1. 运行离线契约 + 真实在线搜索与抓取端到端冒烟（自动拉起本机 Firecrawl v2 服务）
+node --env-file=.env.local _experience-contract-test.mjs --live
+
+# 2. 手动执行一轮多渠道增量经验采集并更新内联快照
+node --env-file=.env.local _crawl-experiences.mjs --budget 18 --llm
+node _enrich-catalog.mjs --experiences-only
+node _build-inline.mjs
+```
+
+## 🌏 留学·选校与开源案例库（`abroad-match-1.0` + `case-sim-1.0`）
+
+完整 SDD 规格书见 [`docs/sdd/study-abroad/`](docs/sdd/study-abroad/)（PRD、技术与架构合一设计、演进路线图）：
+- **零重填课表级先修核验 + 八维选校精算（`abroad-match-1.0`）**：自动继承个人档案学校（自动识别 985/211/双一流/双非/中外合作/海本梯度）、专业、均分、已录课程与已核实成果，按「院校 List 准入 · 均分竞争力 · 课表先修覆盖率 · 语言总分/小分与 Con-Offer 机制 · GRE/GMAT · 软背景 · 年总预算 · 申请轮次」八维定档 `冲刺 / 稳妥 / 保底参考 / 资格受限`，内置 **SVG 三栏准入溯源图**。
+- **Offer + Reject 双样本开源对标库（`case-sim-1.0`）**：覆盖全球 7 大热门地区 32 所名校（含欧陆免学费/低学费公立与日本 SGU 英语项目）、70 个代表性硕士/MPhil 项目与 156+ 条录取/拒信双样本案例，破除只报喜不报忧的幸存者偏差，零手机号留资弹窗。
+- **五维 DIY 闭环与火爬自更新**：涵盖「项目库 · Offer/Rej 案例库 · 跨国横向对比台 · 冲稳保六阶段看板（自动写回《冲突海图》语言与网申死线） · 绑定 `evidenceId` 的有据 SOP/CV 文书弹药库」。
+- 本机采集使用已审核的 JSON 清单（如 [`docs/sdd/study-abroad/reviewed-programs.json`](docs/sdd/study-abroad/reviewed-programs.json)），包含 `universities`、`programs` 及可选 `reviewedFeiyueSources`、`reviewedOfficialCases`、`communitySearches`（知乎/小红书周度公开索引摘要 + 反保录黑产网关）。先用 `node _crawl-abroad.mjs --manifest <清单路径> --dry-run` 预检，再移除 `--dry-run` 写入 `_research/abroad.db`，并通过 `node _export-abroad.mjs && node _build-inline.mjs` 刷新静态快照（严格受控 `< 320KB`）。
+- 启动服务前将 `CC_ABROAD_MANIFEST` 设为该清单路径，即可从本机向 `POST /api/abroad/crawl/trigger` 提交 JSON 请求；GitHub Actions 使用仓库变量 `ABROAD_MANIFEST_JSON` 和密钥 `FIRECRAWL_API_KEY` 执行每周更新，全部门禁通过后自动发布快照。
 
 ## 更新与构建快照
 
@@ -67,6 +101,7 @@ node _build-inline.mjs --check
 - `GET /api/employment/calendar`：检索 `5,611` 条校招日历及官网直投入口（按企业去重与批次排序）。
 - `POST /api/employment/llm/*`：零本地显存 `expert-copilot-v2` 或远程 Cloud OpenAI-Compatible API 诊断。
 - `GET /employment/jobs`、`GET /employment/jobs/{jobId}`、`POST /employment/matches/query`：只读公开快照与去标识画像服务端对表契约（见 `employment.schema.json`）。
+- `GET /api/abroad/programs`、`GET /api/abroad/cases`、`POST /api/abroad/evaluate`、`POST /api/abroad/llm/compare`、`POST /api/abroad/llm/sop-outline`、`POST /api/abroad/crawl/trigger`：留学全量 SQLite 检索、八维选校评估、SSE 混申排程参谋、有据文书提纲与本机回环专属增量更新接口（见 `study-abroad.schema.json`）。
 
 ### 全量自动检查（Node.js >= 22.5.0）
 

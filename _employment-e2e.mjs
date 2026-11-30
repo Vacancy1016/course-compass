@@ -1009,8 +1009,102 @@ try {
     assert.ok(await vaultPage.locator('.cc-profile-bar').getByText('已继承课设/实验 1 项', { exact: false }).first().isVisible());
     assert.ok(await vaultPage.getByRole('heading', { name: '方向与岗位族', exact: true }).isVisible());
     assert.ok(await vaultPage.getByRole('heading', { name: '软件开发', exact: true }).first().isVisible());
+
+    // Verify Experience Intel M0-M4 full UX loop: Home 4-slot digest -> Diagnosis peer cards -> Adopt to Conflict workload -> Import interview questions -> Zero-knowledge feedback
+    await vaultPage.locator('.nav-item[data-module="dash"]').click();
+    const digestCards = vaultPage.locator('#weekly-exp-digest .exp-digest-card');
+    const digestCount = await digestCards.count();
+    assert.ok(digestCount >= 3 && digestCount <= 4, `Expected 3-4 anti-anxiety weekly digest cards, got ${digestCount}`);
+
+    await vaultPage.locator('[data-action="path-toggle"][data-path="jiuye"]').count();
+    await vaultPage.locator('.nav-item[data-module="paths"]').click();
+    await vaultPage.locator('[data-action="path-toggle"][data-path="jiuye"]').click();
+    await vaultPage.locator('[data-action="go-diag"]').click();
+    assert.ok(await vaultPage.locator('#diag-peer-experiences .exp-digest-card').first().isVisible(), 'Diagnosis view must embed peer-baseline experience cards');
+
+    // Adopt experience action task and verify Conflict Chart load immediately increases
+    await vaultPage.locator('#diag-peer-experiences [data-action="intel-adopt-task"]').first().click();
+    assert.ok(await vaultPage.locator('#global-action-plan').getByText('实战经验采纳', { exact: false }).first().isVisible());
+    await vaultPage.locator('.nav-item[data-module="conflict"]').click();
+    assert.ok(await vaultPage.getByText('已采纳实战经验行动', { exact: false }).first().isVisible());
+    assert.ok(await vaultPage.getByText('实战经验行动', { exact: false }).first().isVisible());
+
+    // Navigate to promoted core sidebar item "实战情报", import interview questions, and verify negative feedback reranking
+    const navTexts = await vaultPage.locator('#nav .nav-item').allTextContents();
+    const jobsNavIdx = navTexts.findIndex(t => t.includes('就业·岗位库'));
+    const intelNavIdx = navTexts.findIndex(t => t.includes('实战情报'));
+    const conflictNavIdx = navTexts.findIndex(t => t.includes('冲突海图'));
+    assert.ok(intelNavIdx > jobsNavIdx && intelNavIdx < conflictNavIdx, '实战情报 must sit in the core exploration group between 就业·岗位库 and 冲突海图');
+
+    await vaultPage.locator('.nav-item[data-module="intel"]').click();
+    await vaultPage.locator('[data-action="intel-cat"][data-cat="interview_exp"]').click();
+    assert.ok(await vaultPage.locator('.intel-card').first().isVisible());
+    await vaultPage.locator('.intel-card [data-action="intel-import-questions"]').first().click();
+    await vaultPage.locator('.intel-card [data-action="intel-not-peer"]').first().click();
+    const hasNegWeight = await vaultPage.evaluate(() => Object.values(state.intelPrefs?.tagWeights || {}).some(v => v < 0));
+    assert.equal(hasNegWeight, true, 'Local zero-knowledge tagWeights must record negative peer preference');
+
+    // Verify imported interview questions appear on Employment Kanban postmortem board
+    await vaultPage.locator('.nav-item[data-module="jobs"]').click();
+    await vaultPage.locator('.cc-employment-nav [data-mode="saved"]').click();
+    assert.ok(await vaultPage.getByText('实战面经', { exact: false }).first().isVisible());
   } finally {
     await vaultContext.close();
+  }
+
+  const abroadPage = await browser.newPage();
+  try {
+    const fixture = {
+      id:'e2e_program', universityId:'e2e_university', titleZh:'留学联调项目',
+      titleEn:'Test MSc', officialUrl:'https://example.com/program', requirementQuote:'Programming is required.',
+      verifiedAt:'2026-11-27', langPolicy:'required_at_submit', prereqCourseTags:['prog_basic'],
+      rounds:[{round:'Round 1',deadline:'2099-01-20'}],
+    };
+    const sourceCases = ['offer','reject'].map(outcome => ({
+      id:'e2e_' + outcome, programId:fixture.id, outcome, intakeTerm:'2026Fall',
+      undergradTier:'211', majorFamily:'cs', gpaPercent:86, sourceUrl:'https://example.com/' + outcome,
+    }));
+    await abroadPage.route('**/*', route => {
+      const address = new URL(route.request().url());
+      if (address.origin !== origin) return route.abort();
+      if (address.pathname === '/api/abroad/programs') return route.fulfill({
+        json:{source:'warehouse',total:1,items:[fixture]},
+      });
+      if (address.pathname === '/api/abroad/cases') return route.fulfill({
+        json:{source:'warehouse',total:sourceCases.length,items:sourceCases},
+      });
+      return route.continue();
+    });
+    await abroadPage.goto(origin);
+    await abroadPage.evaluate(() => {
+      state.profile.courses.push({ name:'程序设计基础', status:'已修' });
+      state.paths = ['liuxue'];
+      state.diagIndex = 0;
+    });
+    const nav = module => abroadPage.locator('.nav-item[data-module="' + module + '"]').click();
+    await nav('abroad');
+    await abroadPage.locator('[data-action="abroad-detail"][data-id="e2e_program"]').click();
+    await abroadPage.locator('[data-abroad-offers] li').waitFor();
+    await abroadPage.locator('[data-abroad-cautions] li').waitFor();
+    assert.ok(await abroadPage.locator('#abroad-trace-svg').isVisible(), 'Expected 3-column SVG provenance trace graph in abroad detail');
+    assert.ok(await abroadPage.locator('#abroad-detail').getByText('已修 程序设计基础', { exact:false }).isVisible());
+    await abroadPage.locator('[data-action="abroad-save"][data-id="e2e_program"]').click();
+    await abroadPage.locator('[data-abroad-stage="e2e_program"]').selectOption('submitted');
+    await abroadPage.locator('[data-action="abroad-open-outline"][data-id="e2e_program"]').click();
+    assert.ok(await abroadPage.locator('#abroad-outline-preview').getByText('程序设计基础', { exact:false }).isVisible());
+    await abroadPage.locator('[data-action="abroad-tab"][data-tab="shortlist"]').click();
+    assert.equal(await abroadPage.locator('[data-abroad-stage="e2e_program"]').inputValue(), 'submitted');
+    await nav('conflict');
+    const deadlines = abroadPage.locator('[data-abroad-deadline]');
+    assert.equal(await deadlines.count(), 2);
+    assert.match(await deadlines.first().textContent(), /2099-01-20/);
+    await nav('paths');
+    assert.ok(await abroadPage.getByText('留学·选校同源评估', { exact:true }).isVisible());
+    await abroadPage.reload();
+    await nav('abroad');
+    assert.equal(await abroadPage.locator('[data-abroad-stage="e2e_program"]').inputValue(), 'submitted');
+  } finally {
+    await abroadPage.close();
   }
 
   assert.deepEqual(errors, []);
